@@ -188,7 +188,7 @@
      "name": "run-llama/llama_index",
      "kind": "same job",
      "why": "Library with connectors, you build the sync yourself.",
-     "stars": 53421,
+     "stars": 53423,
      "changed": "2026-12-30"
     }
    ],
@@ -247,7 +247,7 @@
      "name": "aristocratos/btop",
      "kind": "same job",
      "why": "Same terminal resource dashboard for developers and sysadmins.",
-     "stars": 35917,
+     "stars": 35918,
      "changed": "2026-12-30"
     },
     {
@@ -306,7 +306,7 @@
    "category": "Web and interface parts",
    "state": "archived",
    "changed": "2025-05-21",
-   "stars": 10443,
+   "stars": 10444,
    "lic": "MIT",
    "packages": [
     "npm:lax.js"
@@ -330,7 +330,7 @@
      "name": "darkroomengineering/lenis",
      "kind": "same job",
      "why": "Smooth scrolling to build your own effects on.",
-     "stars": 18112,
+     "stars": 18113,
      "changed": "2026-12-30"
     }
    ],
@@ -787,7 +787,7 @@
      "name": "GeorgeXie2333/usque-app",
      "kind": "same job",
      "why": "Unofficial WARP client for the same desktop platforms, with system VPN.",
-     "stars": 2439,
+     "stars": 2440,
      "changed": "2026-12-31"
     }
    ],
@@ -962,14 +962,14 @@
      "name": "trycua/cua",
      "kind": "same job",
      "why": "Sandboxes across operating systems and computer use drivers for AI agents.",
-     "stars": 37493,
+     "stars": 37494,
      "changed": "2026-12-31"
     },
     {
      "name": "NVIDIA/NOCA",
      "kind": "same job",
      "why": "Computer use agent on isolated machines, controlling desktop and browser.",
-     "stars": 15111,
+     "stars": 15114,
      "changed": "2026-12-31"
     },
     {
@@ -1020,7 +1020,7 @@
    "name": "bytedance/UI-TARS-desktop",
    "what": "Lets AI agents control computers and browsers to complete tasks.",
    "category": "AI and language models",
-   "state": "archived",
+   "state": "gone",
    "changed": "2026-10-09",
    "stars": 39587,
    "lic": "Apache-2.0",
@@ -1032,7 +1032,7 @@
      "name": "trycua/cua",
      "kind": "same job",
      "why": "Agents that use a whole desktop, in a sandbox.",
-     "stars": 37493,
+     "stars": 37494,
      "changed": "2026-12-31"
     },
     {
@@ -1110,7 +1110,7 @@
      "name": "datalab-to/marker",
      "kind": "same job",
      "why": "PDF to Markdown or JSON with OCR, though without PII anonymization.",
-     "stars": 41380,
+     "stars": 41379,
      "changed": "2026-12-28"
     },
     {
@@ -1239,14 +1239,14 @@
      "name": "unclecode/crawl4ai",
      "kind": "same job",
      "why": "Python crawler that outputs LLM ready markdown for AI scraping.",
-     "stars": 89621,
+     "stars": 89622,
      "changed": "2026-12-25"
     },
     {
      "name": "firecrawl/firecrawl",
      "kind": "same job",
      "why": "Web to markdown scraping for AI agents, as a TypeScript service.",
-     "stars": 226810,
+     "stars": 226823,
      "changed": "2026-12-31"
     },
     {
@@ -1498,7 +1498,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2026-12-30",
-   "stars": 71022,
+   "stars": 71021,
    "lic": null,
    "packages": [],
    "heirs": [
@@ -1641,7 +1641,7 @@
      "name": "trinodb/trino",
      "kind": "same job",
      "why": "Distributed SQL engine querying many sources, written in Java for analytics.",
-     "stars": 13634,
+     "stars": 13635,
      "changed": "2026-12-31"
     },
     {
@@ -1814,7 +1814,7 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Trains and tunes sequence models with a far broader scope.",
-     "stars": 170551,
+     "stars": 170550,
      "changed": "2026-12-31"
     }
    ],
@@ -1950,21 +1950,21 @@
      "name": "langflow-ai/langflow",
      "kind": "same job",
      "why": "Visual builder for AI agents and workflows with drag and drop.",
-     "stars": 157610,
+     "stars": 157611,
      "changed": "2026-12-31"
     },
     {
      "name": "langgenius/dify",
      "kind": "same job",
      "why": "Visual agentic workflow builder with RAG and model support.",
-     "stars": 164026,
+     "stars": 164025,
      "changed": "2026-12-31"
     },
     {
      "name": "n8n-io/n8n",
      "kind": "same job",
      "why": "Visual workflow automation with native AI agent nodes.",
-     "stars": 216111,
+     "stars": 216112,
      "changed": "2026-12-31"
     }
    ],
@@ -2112,7 +2112,7 @@
    "category": "Data and databases",
    "state": "quiet",
    "changed": "2025-12-24",
-   "stars": 14185,
+   "stars": 14186,
    "lic": "Apache-2.0",
    "packages": [
     "npm:gel",
@@ -2123,14 +2123,14 @@
      "name": "supabase/supabase",
      "kind": "same job",
      "why": "Postgres with an API and sign-in, plain SQL instead of EdgeQL.",
-     "stars": 116678,
+     "stars": 116680,
      "changed": "2026-12-31"
     },
     {
      "name": "surrealdb/surrealdb",
      "kind": "same job",
      "why": "One database for tables and graphs with its own query language.",
-     "stars": 33483,
+     "stars": 33484,
      "changed": "2026-12-06"
     }
    ]
@@ -2156,7 +2156,7 @@
      "name": "ast-grep/ast-grep",
      "kind": "same job",
      "why": "Structural search and rewrite across many languages via ASTs.",
-     "stars": 17302,
+     "stars": 17303,
      "changed": "2026-12-31"
     }
    ],
@@ -2197,7 +2197,7 @@
      "name": "duckdb/duckdb",
      "kind": "same job",
      "why": "SQL analytics inside your own program, one small library.",
-     "stars": 44706,
+     "stars": 44708,
      "changed": "2026-12-31"
     },
     {
@@ -2283,21 +2283,21 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Python library loading and running Gemma models for inference.",
-     "stars": 170551,
+     "stars": 170550,
      "changed": "2026-12-31"
     },
     {
      "name": "ggml-org/llama.cpp",
      "kind": "same job",
      "why": "Runs Gemma inference on CPU or GPU, written in C and C++.",
-     "stars": 141387,
+     "stars": 141388,
      "changed": "2026-12-31"
     },
     {
      "name": "vllm-project/vllm",
      "kind": "same job",
      "why": "Python inference engine serving Gemma models at higher throughput.",
-     "stars": 99955,
+     "stars": 99956,
      "changed": "2026-12-31"
     }
    ],
@@ -2433,7 +2433,7 @@
      "kind": "same job",
      "why": "Static type checker, different inference engine, much the same workflow.",
      "stars": 20799,
-     "changed": "2026-12-28"
+     "changed": "2026-12-31"
     },
     {
      "name": "microsoft/pyright",
@@ -2487,7 +2487,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2025-08-22",
-   "stars": 14355,
+   "stars": 14354,
    "lic": "Apache-2.0",
    "packages": [],
    "heirs": [
@@ -2514,7 +2514,7 @@
    "category": "Automation and scraping",
    "state": "archived",
    "changed": "2026-12-11",
-   "stars": 45893,
+   "stars": 45894,
    "lic": "Apache-2.0",
    "packages": [
     "npm:zx"
@@ -2801,7 +2801,7 @@
      "name": "bluenviron/mediamtx",
      "kind": "same job",
      "why": "Go server that takes RTMP in and serves HLS and WebRTC.",
-     "stars": 21052,
+     "stars": 21053,
      "changed": "2026-12-31"
     },
     {
@@ -2848,7 +2848,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat interface for local models, with less focus on documents.",
-     "stars": 162581,
+     "stars": 162580,
      "changed": "2026-12-30"
     }
    ],
@@ -2937,7 +2937,7 @@
      "name": "deepspeedai/DeepSpeed",
      "kind": "same job",
      "why": "Distributed training library for very large models across GPUs.",
-     "stars": 43532,
+     "stars": 43531,
      "changed": "2026-12-31"
     },
     {
@@ -2986,7 +2986,7 @@
      "name": "deepspeedai/DeepSpeed",
      "kind": "same job",
      "why": "PyTorch only, with a different API and no TensorFlow, Keras, or MXNet.",
-     "stars": 43532,
+     "stars": 43531,
      "changed": "2026-12-31"
     },
     {
@@ -3035,7 +3035,7 @@
      "name": "vllm-project/vllm",
      "kind": "successor",
      "why": "Named in the README, a server for most open models.",
-     "stars": 99955,
+     "stars": 99956,
      "changed": "2026-12-31"
     },
     {
@@ -3117,7 +3117,7 @@
      "name": "shadcn-ui/ui",
      "kind": "same job",
      "why": "General UI components only, with no wallet connection included.",
-     "stars": 132119,
+     "stars": 132123,
      "changed": "2026-12-31"
     }
    ],
@@ -3166,7 +3166,7 @@
      "name": "vitejs/vite",
      "kind": "successor",
      "why": "Named in the README as the best implementation of nwb's goal.",
-     "stars": 85181,
+     "stars": 85183,
      "changed": "2026-12-31"
     },
     {
@@ -3210,7 +3210,7 @@
      "name": "ggml-org/llama.cpp",
      "kind": "same job",
      "why": "Runs LLM inference locally, including Intel GPU and CPU backends.",
-     "stars": 141387,
+     "stars": 141388,
      "changed": "2026-12-31"
     }
    ],
@@ -3558,7 +3558,7 @@
      "name": "ComposioHQ/composio",
      "kind": "same job",
      "why": "Ready connections to hundreds of apps for agents.",
-     "stars": 31833,
+     "stars": 31834,
      "changed": "2026-12-30"
     }
    ],
@@ -3724,7 +3724,7 @@
      "name": "langgenius/dify",
      "kind": "same job",
      "why": "Builds assistants with tools and documents in a web page.",
-     "stars": 164026,
+     "stars": 164025,
      "changed": "2026-12-31"
     },
     {
@@ -3751,7 +3751,7 @@
      "name": "Raphire/Win11Debloat",
      "kind": "same job",
      "why": "Interactive PowerShell script removing apps, telemetry and ads.",
-     "stars": 67827,
+     "stars": 67828,
      "changed": "2026-12-29"
     },
     {
@@ -3799,7 +3799,7 @@
      "name": "Comfy-Org/ComfyUI",
      "kind": "same job",
      "why": "Runs the current video models on consumer cards.",
-     "stars": 154060,
+     "stars": 154061,
      "changed": "2026-12-31"
     },
     {
@@ -3936,7 +3936,7 @@
      "name": "meilisearch/meilisearch",
      "kind": "same job",
      "why": "Search by words and by meaning for shops and sites.",
-     "stars": 60383,
+     "stars": 60384,
      "changed": "2026-12-29"
     },
     {
@@ -3955,7 +3955,7 @@
    "category": "Web and interface parts",
    "state": "archived",
    "changed": "2025-01-13",
-   "stars": 17013,
+   "stars": 17014,
    "lic": "MIT",
    "packages": [
     "npm:@material/textfield",
@@ -3986,14 +3986,14 @@
      "name": "2dust/v2rayNG",
      "kind": "same job",
      "why": "Android proxy client using Xray or v2fly cores, not the original engine.",
-     "stars": 68896,
+     "stars": 68897,
      "changed": "2026-12-31"
     },
     {
      "name": "MetaCubeX/ClashMetaForAndroid",
      "kind": "same job",
      "why": "Android tunnel client with rule routing, different core and config style.",
-     "stars": 52730,
+     "stars": 52731,
      "changed": "2026-12-31"
     }
    ],
@@ -4087,7 +4087,7 @@
      "name": "zauberzeug/nicegui",
      "kind": "same job",
      "why": "Web pages in plain Python, good for tools and devices.",
-     "stars": 16434,
+     "stars": 16435,
      "changed": "2026-12-30"
     }
    ],
@@ -4150,7 +4150,7 @@
      "kind": "same job",
      "why": "The long established type checker for Python.",
      "stars": 20799,
-     "changed": "2026-12-28"
+     "changed": "2026-12-31"
     }
    ],
    "archived_on": "2026-06-26"
@@ -4171,7 +4171,7 @@
      "name": "microsoft/agent-framework",
      "kind": "successor",
      "why": "Microsoft names it the successor with Python and .NET support for enterprises.",
-     "stars": 565,
+     "stars": 566,
      "changed": "2026-12-31"
     },
     {
@@ -4205,14 +4205,14 @@
      "name": "microsoft/vscode",
      "kind": "successor",
      "why": "Microsoft points users to VS Code with database extensions instead.",
-     "stars": 194895,
+     "stars": 194897,
      "changed": "2026-12-31"
     },
     {
      "name": "dbeaver/dbeaver",
      "kind": "same job",
      "why": "Cross-platform SQL client connecting to SQL Server and cloud databases.",
-     "stars": 52866,
+     "stars": 52867,
      "changed": "2026-12-31"
     },
     {
@@ -4246,7 +4246,7 @@
      "name": "botpress/botpress",
      "kind": "same job",
      "why": "TypeScript platform for building conversational agents and integrations.",
-     "stars": 15042,
+     "stars": 15043,
      "changed": "2026-12-29"
     }
    ],
@@ -4385,7 +4385,7 @@
      "name": "microsoft/vscode",
      "kind": "successor",
      "why": "The extension is part of VS Code itself now.",
-     "stars": 194895,
+     "stars": 194897,
      "changed": "2026-12-31"
     },
     {
@@ -4470,7 +4470,7 @@
      "name": "pgsty/silo",
      "kind": "fork",
      "why": "MinIO carried on, with new releases.",
-     "stars": 5178,
+     "stars": 5179,
      "changed": "2026-12-31"
     },
     {
@@ -4484,7 +4484,7 @@
      "name": "rustfs/rustfs",
      "kind": "same job",
      "why": "S3 storage in Rust, close to MinIO in use.",
-     "stars": 37729,
+     "stars": 37730,
      "changed": "2026-12-31"
     }
    ],
@@ -4526,14 +4526,14 @@
      "name": "vllm-project/vllm",
      "kind": "successor",
      "why": "Named in the README, serves the Mistral models.",
-     "stars": 99955,
+     "stars": 99956,
      "changed": "2026-12-31"
     },
     {
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Runs the Mistral models in Python.",
-     "stars": 170551,
+     "stars": 170550,
      "changed": "2026-12-31"
     }
    ],
@@ -4584,7 +4584,7 @@
      "name": "google-gemini/gemini-cli",
      "kind": "same job",
      "why": "Terminal agent for shell and code tasks, from the google-gemini project.",
-     "stars": 110474,
+     "stars": 110476,
      "changed": "2026-12-31"
     }
    ],
@@ -4621,7 +4621,7 @@
      "name": "deepspeedai/DeepSpeed",
      "kind": "same job",
      "why": "Distributed training optimization library for PyTorch users.",
-     "stars": 43532,
+     "stars": 43531,
      "changed": "2026-12-31"
     }
    ],
@@ -4658,7 +4658,7 @@
      "name": "openai/whisper",
      "kind": "same job",
      "why": "Offline speech recognition in Python, heavier and not aimed at embedded devices.",
-     "stars": 117085,
+     "stars": 117086,
      "changed": "2026-08-31"
     }
    ],
@@ -4692,7 +4692,7 @@
      "name": "langgenius/dify",
      "kind": "same job",
      "why": "Chatbot builder you host yourself, with knowledge base and LLM support.",
-     "stars": 164026,
+     "stars": 164025,
      "changed": "2026-12-31"
     },
     {
@@ -4706,7 +4706,7 @@
      "name": "infiniflow/ragflow",
      "kind": "same job",
      "why": "Chat over your documents, strong at reading PDFs.",
-     "stars": 97414,
+     "stars": 97424,
      "changed": "2026-12-31"
     }
    ],
@@ -4799,7 +4799,7 @@
    "category": "Documents and notes",
    "state": "archived",
    "changed": "2026-11-15",
-   "stars": 17968,
+   "stars": 17969,
    "lic": "MIT",
    "packages": [
     "npm:@toast-ui/editor",
@@ -4824,13 +4824,13 @@
      "kind": "same job",
      "why": "React Markdown rich text editor component for embedding in apps.",
      "stars": 3741,
-     "changed": "2026-12-28"
+     "changed": "2026-12-31"
     },
     {
      "name": "ueberdosis/tiptap",
      "kind": "same job",
      "why": "Headless rich text editor, Markdown through an extension.",
-     "stars": 39428,
+     "stars": 39429,
      "changed": "2026-12-31"
     }
    ],
@@ -4863,7 +4863,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat with local models that can search the web.",
-     "stars": 162581,
+     "stars": 162580,
      "changed": "2026-12-30"
     },
     {
@@ -5017,7 +5017,7 @@
      "name": "Farama-Foundation/Gymnasium",
      "kind": "successor",
      "why": "Official continuation of Gym's API and environments.",
-     "stars": 12973,
+     "stars": 12974,
      "changed": "2026-12-28"
     }
    ],
@@ -5101,7 +5101,7 @@
      "name": "anomalyco/opencode",
      "kind": "same job",
      "why": "Another agent with the same name, written in TypeScript.",
-     "stars": 238140,
+     "stars": 238144,
      "changed": "2026-12-31"
     }
    ],
@@ -5154,7 +5154,7 @@
      "name": "meta/docusaurus",
      "kind": "same job",
      "why": "Documentation sites from MDX files.",
-     "stars": 67033,
+     "stars": 67034,
      "changed": "2026-12-30"
     },
     {
@@ -5214,7 +5214,7 @@
    "category": "Web and interface parts",
    "state": "archived",
    "changed": "2026-10-04",
-   "stars": 16781,
+   "stars": 16782,
    "lic": "MIT",
    "packages": [
     "npm:@picocss/pico"
@@ -5224,7 +5224,7 @@
      "name": "milligram/milligram",
      "kind": "same job",
      "why": "Minimal CSS framework for semantic HTML, with a classless approach.",
-     "stars": 10214,
+     "stars": 10215,
      "changed": "2026-09-01"
     },
     {
@@ -5394,7 +5394,7 @@
      "name": "directus/directus",
      "kind": "same job",
      "why": "Headless CMS with instant APIs and admin UI, TypeScript not Go.",
-     "stars": 39740,
+     "stars": 39741,
      "changed": "2026-12-28"
     },
     {
@@ -5550,7 +5550,7 @@
      "name": "apache/kafka",
      "kind": "same job",
      "why": "Same Kafka API and protocol, but brokers run on the JVM.",
-     "stars": 34576,
+     "stars": 34577,
      "changed": "2026-12-31"
     },
     {
@@ -5599,7 +5599,7 @@
      "name": "material-components/material-components-android",
      "kind": "same job",
      "why": "Google's own text fields with floating labels, in maintenance mode.",
-     "stars": 17519,
+     "stars": 17520,
      "changed": "2026-12-28"
     }
    ],
@@ -5665,7 +5665,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2025-08-26",
-   "stars": 11364,
+   "stars": 11365,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -5673,7 +5673,7 @@
      "name": "OHF-Voice/piper1-gpl",
      "kind": "successor",
      "why": "Named as the successor, the same C++ local neural speech engine.",
-     "stars": 6844,
+     "stars": 6845,
      "changed": "2026-12-31"
     },
     {
@@ -5707,7 +5707,7 @@
      "name": "khoj-ai/khoj",
      "kind": "same job",
      "why": "Schedules agents, automations, and research reports for personal use.",
-     "stars": 38579,
+     "stars": 38578,
      "changed": "2026-12-20"
     },
     {
@@ -5807,7 +5807,7 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Contains the BLIP models, ready to run and train.",
-     "stars": 170551,
+     "stars": 170550,
      "changed": "2026-12-31"
     },
     {
@@ -5836,7 +5836,7 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Offers vision language models and inference tooling in Python.",
-     "stars": 170551,
+     "stars": 170550,
      "changed": "2026-12-31"
     },
     {
@@ -5865,7 +5865,7 @@
      "name": "Comfy-Org/ComfyUI",
      "kind": "same job",
      "why": "Uses current inpainting models in ComfyUI, with more setup needed.",
-     "stars": 154060,
+     "stars": 154061,
      "changed": "2026-12-31"
     }
    ],
@@ -5901,7 +5901,7 @@
      "name": "RocketChat/Rocket.Chat",
      "kind": "same job",
      "why": "Team chat you host yourself, with rooms, uploads, and LDAP.",
-     "stars": 46937,
+     "stars": 46938,
      "changed": "2026-12-31"
     }
    ],
@@ -5913,7 +5913,7 @@
    "category": "Web and interface parts",
    "state": "archived",
    "changed": "2026-04-15",
-   "stars": 12992,
+   "stars": 12993,
    "lic": "Apache-2.0",
    "packages": [
     "npm:@selectize/selectize",
@@ -5960,7 +5960,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat UI you host for local models, in Docker, built with Svelte.",
-     "stars": 162581,
+     "stars": 162580,
      "changed": "2026-12-30"
     },
     {
@@ -5979,7 +5979,7 @@
    "category": "Web and interface parts",
    "state": "archived",
    "changed": "2026-05-14",
-   "stars": 13809,
+   "stars": 13810,
    "lic": "MIT",
    "packages": [
     "npm:@shoelace-style/shoelace"
@@ -6072,7 +6072,7 @@
      "name": "coollabsio/coolify",
      "kind": "same job",
      "why": "Deploys apps and databases to your own server, in any language.",
-     "stars": 68871,
+     "stars": 68870,
      "changed": "2026-12-31"
     }
    ],
@@ -6278,7 +6278,7 @@
      "name": "binwiederhier/ntfy",
      "kind": "same job",
      "why": "Push server you host yourself, with an HTTP API and many clients.",
-     "stars": 36480,
+     "stars": 36481,
      "changed": "2026-12-30"
     },
     {
@@ -6348,7 +6348,7 @@
      "name": "keycloak/keycloak",
      "kind": "same job",
      "why": "A finished identity server that runs on its own.",
-     "stars": 38829,
+     "stars": 38828,
      "changed": "2026-12-31"
     }
    ],
@@ -6450,7 +6450,7 @@
      "name": "callstack/linaria",
      "kind": "same job",
      "why": "Zero-runtime CSS-in-JS with colocated styles for React.",
-     "stars": 12364,
+     "stars": 12365,
      "changed": "2026-12-30"
     }
    ],
@@ -6529,7 +6529,7 @@
      "name": "CopilotKit/CopilotKit",
      "kind": "same job",
      "why": "React generative UI for agents with a different API.",
-     "stars": 39478,
+     "stars": 39479,
      "changed": "2026-12-31"
     },
     {
@@ -6667,7 +6667,7 @@
      "name": "dcloudio/uni-app",
      "kind": "same job",
      "why": "Framework based on Vue also targets WeChat mini programs and more platforms.",
-     "stars": 41712,
+     "stars": 41713,
      "changed": "2026-12-31"
     },
     {
@@ -6703,14 +6703,14 @@
      "name": "huggingface/candle",
      "kind": "same job",
      "why": "Machine learning in Rust itself, no TensorFlow models.",
-     "stars": 21622,
+     "stars": 21623,
      "changed": "2026-12-17"
     },
     {
      "name": "LaurentMazare/tch-rs",
      "kind": "same job",
      "why": "Bindings to PyTorch instead of TensorFlow.",
-     "stars": 5542,
+     "stars": 5539,
      "changed": "2026-12-22"
     }
    ],
@@ -6807,7 +6807,7 @@
      "name": "vitejs/vite",
      "kind": "same job",
      "why": "Create React App itself is retired, most projects move here.",
-     "stars": 85181,
+     "stars": 85183,
      "changed": "2026-12-31"
     }
    ],
@@ -6949,7 +6949,7 @@
    "category": "Data and databases",
    "state": "archived",
    "changed": "2026-02-02",
-   "stars": 23759,
+   "stars": 23760,
    "lic": "MIT",
    "packages": [
     "pypi:vanna"
@@ -6966,7 +6966,7 @@
      "name": "eosphoros-ai/DB-GPT",
      "kind": "same job",
      "why": "Python data agents turning questions into SQL over databases.",
-     "stars": 20468,
+     "stars": 20469,
      "changed": "2026-12-28"
     },
     {
@@ -6993,14 +6993,14 @@
      "name": "Eugeny/tabby",
      "kind": "same job",
      "why": "Terminal built with web technology too, for all systems.",
-     "stars": 76023,
+     "stars": 76024,
      "changed": "2026-12-23"
     },
     {
      "name": "ghostty-org/ghostty",
      "kind": "same job",
      "why": "Fast native terminal for macOS and Linux.",
-     "stars": 65622,
+     "stars": 65621,
      "changed": "2026-12-31"
     },
     {
@@ -7096,7 +7096,7 @@
      "name": "meteor/meteor",
      "kind": "same job",
      "why": "Same Meteor platform, but you rebuild the app structure yourself.",
-     "stars": 44776,
+     "stars": 44777,
      "changed": "2026-12-30"
     }
    ],
@@ -7137,7 +7137,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat UI with RAG over documents, self-hosted, many models.",
-     "stars": 162581,
+     "stars": 162580,
      "changed": "2026-12-30"
     },
     {
@@ -7151,7 +7151,7 @@
      "name": "infiniflow/ragflow",
      "kind": "same job",
      "why": "Chat over your documents, strong at reading PDFs.",
-     "stars": 97414,
+     "stars": 97424,
      "changed": "2026-12-31"
     }
    ],
@@ -7279,7 +7279,7 @@
      "name": "binwiederhier/ntfy",
      "kind": "same job",
      "why": "Mail server built in turns incoming mail into push messages.",
-     "stars": 36480,
+     "stars": 36481,
      "changed": "2026-12-30"
     }
    ]
@@ -7342,7 +7342,7 @@
      "name": "meilisearch/meilisearch",
      "kind": "same job",
      "why": "Lightweight search API for apps, not compatible with Elasticsearch.",
-     "stars": 60383,
+     "stars": 60384,
      "changed": "2026-12-29"
     },
     {
