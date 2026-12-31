@@ -49,7 +49,8 @@
      "stars": 402,
      "changed": "2026-12-17"
     }
-   ]
+   ],
+   "archived_on": "2026-07-07"
   },
   {
    "name": "501351981/vue-office",
@@ -120,7 +121,7 @@
      "name": "BerriAI/litellm",
      "kind": "same job",
      "why": "Its price table and cost functions cover the same models.",
-     "stars": 66459,
+     "stars": 66461,
      "changed": "2026-12-31"
     }
    ]
@@ -136,7 +137,8 @@
    "packages": [
     "npm:tauri-controls"
    ],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2026-09-20"
   },
   {
    "name": "ai-shifu/ChatALL",
@@ -162,7 +164,8 @@
      "stars": 78,
      "changed": "2026-12-24"
     }
-   ]
+   ],
+   "archived_on": "2026-10-26"
   },
   {
    "name": "airweave-ai/airweave",
@@ -185,10 +188,11 @@
      "name": "run-llama/llama_index",
      "kind": "same job",
      "why": "Library with connectors, you build the sync yourself.",
-     "stars": 53418,
+     "stars": 53421,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-08-29"
   },
   {
    "name": "ajnart/homarr",
@@ -221,10 +225,11 @@
      "name": "lissy93/dashy",
      "kind": "same job",
      "why": "Self-hostable personal dashboard with status checks, widgets and UI editor.",
-     "stars": 27335,
+     "stars": 27336,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-06-03"
   },
   {
    "name": "aksakalli/gtop",
@@ -280,7 +285,8 @@
      "stars": 617,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-12-07"
   },
   {
    "name": "alephjs/aleph.js",
@@ -291,7 +297,8 @@
    "stars": 5166,
    "lic": "MIT",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2025-07-06"
   },
   {
    "name": "alexfoxy/lax.js",
@@ -326,7 +333,8 @@
      "stars": 18112,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-05-21"
   },
   {
    "name": "alibaba/fastjson",
@@ -349,7 +357,7 @@
      "name": "google/gson",
      "kind": "same job",
      "why": "Google's JSON library for Java.",
-     "stars": 24244,
+     "stars": 24243,
      "changed": "2026-12-15"
     },
     {
@@ -359,7 +367,8 @@
      "stars": 3756,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-07-29"
   },
   {
    "name": "alteryx/featuretools",
@@ -387,7 +396,8 @@
      "stars": 2306,
      "changed": "2026-12-22"
     }
-   ]
+   ],
+   "archived_on": "2026-12-08"
   },
   {
    "name": "AnswerDotAI/nbdev",
@@ -405,8 +415,8 @@
      "name": "quarto-dev/quarto-cli",
      "kind": "same job",
      "why": "Turns notebooks into documentation and sites, no packages.",
-     "stars": 6323,
-     "changed": "2026-12-28"
+     "stars": 6324,
+     "changed": "2026-12-31"
     },
     {
      "name": "marimo-team/marimo",
@@ -415,7 +425,8 @@
      "stars": 24106,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-12-24"
   },
   {
    "name": "AntonOsika/gpt-engineer",
@@ -423,7 +434,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2025-05-14",
-   "stars": 54884,
+   "stars": 54883,
    "lic": "MIT",
    "packages": [
     "pypi:gpt-engineer",
@@ -437,7 +448,8 @@
      "stars": 50657,
      "changed": "2026-05-22"
     }
-   ]
+   ],
+   "archived_on": "2026-04-22"
   },
   {
    "name": "arthenica/ffmpeg-kit",
@@ -470,7 +482,8 @@
      "stars": 69,
      "changed": "2026-12-15"
     }
-   ]
+   ],
+   "archived_on": "2026-07-02"
   },
   {
    "name": "astral-sh/rye",
@@ -489,7 +502,8 @@
      "stars": 94102,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-02-05"
   },
   {
    "name": "atlassian/react-beautiful-dnd",
@@ -521,10 +535,11 @@
      "name": "clauderic/dnd-kit",
      "kind": "same job",
      "why": "Different React toolkit with sortable lists and drag and drop interfaces.",
-     "stars": 18274,
+     "stars": 18275,
      "changed": "2026-12-21"
     }
-   ]
+   ],
+   "archived_on": "2025-08-18"
   },
   {
    "name": "AutoGPTQ/AutoGPTQ",
@@ -543,17 +558,18 @@
      "name": "ModelCloud/GPTQModel",
      "kind": "successor",
      "why": "Named in the README as the successor, same quantization job, more hardware.",
-     "stars": 1327,
+     "stars": 1328,
      "changed": "2026-12-31"
     },
     {
      "name": "intel/neural-compressor",
      "kind": "same job",
      "why": "Broader quantization toolkit with a different API, not a simple swap.",
-     "stars": 2750,
+     "stars": 2749,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-04-11"
   },
   {
    "name": "autokitteh/autokitteh",
@@ -569,17 +585,18 @@
      "name": "temporalio/temporal",
      "kind": "same job",
      "why": "Workflows in code that survive crashes, and you run the server.",
-     "stars": 25362,
+     "stars": 25364,
      "changed": "2026-12-31"
     },
     {
      "name": "windmill-labs/windmill",
      "kind": "same job",
      "why": "Scripts in Python, TypeScript and more as workflows and small apps.",
-     "stars": 19318,
+     "stars": 19319,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-07-08"
   },
   {
    "name": "avgupta456/github-trends",
@@ -612,7 +629,8 @@
      "stars": 3725,
      "changed": "2026-12-24"
     }
-   ]
+   ],
+   "archived_on": "2025-08-15"
   },
   {
    "name": "aws/aws-sdk-go",
@@ -631,7 +649,8 @@
      "stars": 3704,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-07-31"
   },
   {
    "name": "aws/aws-sdk-js",
@@ -652,7 +671,8 @@
      "stars": 3691,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-03-09"
   },
   {
    "name": "BartoszCichecki/LenovoLegionToolkit",
@@ -678,7 +698,8 @@
      "stars": 3669,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-07-24"
   },
   {
    "name": "base/node",
@@ -697,7 +718,8 @@
      "stars": 960,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-09-08"
   },
   {
    "name": "bcakmakoglu/vue-flow",
@@ -715,10 +737,11 @@
      "name": "xyflow/xyflow",
      "kind": "successor",
      "why": "Vue Flow goes on here, together with React Flow.",
-     "stars": 39558,
+     "stars": 39559,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-11-17"
   },
   {
    "name": "benbusby/whoogle-search",
@@ -737,10 +760,11 @@
      "name": "searxng/searxng",
      "kind": "same job",
      "why": "Self hosted private metasearch that combines many engines, not only Google.",
-     "stars": 41002,
+     "stars": 41005,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-08-14"
   },
   {
    "name": "bepass-org/oblivion-desktop",
@@ -756,17 +780,18 @@
      "name": "UnboundTechCo/defyxVPN",
      "kind": "successor",
      "why": "Named as the successor, a free VPN app for the same platforms.",
-     "stars": 1048,
+     "stars": 1049,
      "changed": "2026-12-31"
     },
     {
      "name": "GeorgeXie2333/usque-app",
      "kind": "same job",
      "why": "Unofficial WARP client for the same desktop platforms, with system VPN.",
-     "stars": 2436,
+     "stars": 2439,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-12-19"
   },
   {
    "name": "BewlyBewly/BewlyBewly",
@@ -789,10 +814,11 @@
      "name": "the1812/Bilibili-Evolved",
      "kind": "same job",
      "why": "A broader userscript suite for Bilibili, beyond the homepage alone.",
-     "stars": 31535,
+     "stars": 31536,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2025-02-26"
   },
   {
    "name": "blitz-js/blitz",
@@ -800,7 +826,7 @@
    "category": "Developer tools",
    "state": "quiet",
    "changed": "2025-11-21",
-   "stars": 14107,
+   "stars": 14108,
    "lic": "MIT",
    "packages": [
     "npm:blitz"
@@ -811,13 +837,13 @@
      "kind": "same job",
      "why": "A React full stack with sign in and typed server calls.",
      "stars": 18855,
-     "changed": "2026-12-30"
+     "changed": "2026-12-31"
     },
     {
      "name": "payloadcms/payload",
      "kind": "same job",
      "why": "Fullstack Next.js backend with auth and admin, but different data model.",
-     "stars": 46423,
+     "stars": 46424,
      "changed": "2026-12-30"
     }
    ]
@@ -828,7 +854,7 @@
    "category": "Web and interface parts",
    "state": "archived",
    "changed": "2026-04-08",
-   "stars": 30654,
+   "stars": 30653,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -846,7 +872,8 @@
      "stars": 16405,
      "changed": "2026-12-22"
     }
-   ]
+   ],
+   "archived_on": "2026-04-08"
   },
   {
    "name": "bootstrap-email/bootstrap-email",
@@ -916,7 +943,8 @@
      "stars": 10081,
      "changed": "2026-12-23"
     }
-   ]
+   ],
+   "archived_on": "2025-04-24"
   },
   {
    "name": "bytebot-ai/bytebot",
@@ -934,24 +962,25 @@
      "name": "trycua/cua",
      "kind": "same job",
      "why": "Sandboxes across operating systems and computer use drivers for AI agents.",
-     "stars": 37484,
+     "stars": 37493,
      "changed": "2026-12-31"
     },
     {
      "name": "NVIDIA/NOCA",
      "kind": "same job",
      "why": "Computer use agent on isolated machines, controlling desktop and browser.",
-     "stars": 15087,
+     "stars": 15111,
      "changed": "2026-12-31"
     },
     {
      "name": "OthersideAI/self-operating-computer",
      "kind": "same job",
      "why": "Screenshot based agent that controls the desktop with mouse and keyboard.",
-     "stars": 10343,
+     "stars": 10344,
      "changed": "2026-12-21"
     }
-   ]
+   ],
+   "archived_on": "2026-03-07"
   },
   {
    "name": "bytedance/monolith",
@@ -984,7 +1013,8 @@
      "stars": 22057,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-10-13"
   },
   {
    "name": "bytedance/UI-TARS-desktop",
@@ -992,7 +1022,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-10-09",
-   "stars": 39588,
+   "stars": 39587,
    "lic": "Apache-2.0",
    "packages": [
     "npm:@ui-tars/sdk"
@@ -1002,7 +1032,7 @@
      "name": "trycua/cua",
      "kind": "same job",
      "why": "Agents that use a whole desktop, in a sandbox.",
-     "stars": 37484,
+     "stars": 37493,
      "changed": "2026-12-31"
     },
     {
@@ -1012,7 +1042,8 @@
      "stars": 6392,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-11-09"
   },
   {
    "name": "callmecavs/layzr.js",
@@ -1033,7 +1064,8 @@
      "stars": 7848,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-08-30"
   },
   {
    "name": "canton7/SyncTrayzor",
@@ -1052,7 +1084,8 @@
      "stars": 2395,
      "changed": "2026-12-09"
     }
-   ]
+   ],
+   "archived_on": "2025-08-24"
   },
   {
    "name": "CatchTheTornado/text-extract-api",
@@ -1070,7 +1103,7 @@
      "name": "docling-project/docling",
      "kind": "same job",
      "why": "Python library that converts PDFs and Office docs to Markdown or JSON.",
-     "stars": 72619,
+     "stars": 72622,
      "changed": "2026-12-31"
     },
     {
@@ -1087,7 +1120,8 @@
      "stars": 16061,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-12-28"
   },
   {
    "name": "Chainlit/chainlit",
@@ -1112,10 +1146,11 @@
      "name": "streamlit/streamlit",
      "kind": "same job",
      "why": "Python UI framework where chat is one pattern among many.",
-     "stars": 47110,
+     "stars": 47111,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-10-15"
   },
   {
    "name": "charmbracelet/soft-serve",
@@ -1133,14 +1168,14 @@
      "name": "go-gitea/gitea",
      "kind": "same job",
      "why": "Self hosted Git service with web interface, not an SSH terminal.",
-     "stars": 59948,
+     "stars": 59952,
      "changed": "2026-12-31"
     },
     {
      "name": "gogs/gogs",
      "kind": "same job",
      "why": "Lightweight Git hosting with a web interface, not a terminal.",
-     "stars": 48099,
+     "stars": 48098,
      "changed": "2026-12-30"
     },
     {
@@ -1150,7 +1185,8 @@
      "stars": 8600,
      "changed": "2026-12-22"
     }
-   ]
+   ],
+   "archived_on": "2026-10-26"
   },
   {
    "name": "chronotruck/vue-ctk-date-time-picker",
@@ -1203,14 +1239,14 @@
      "name": "unclecode/crawl4ai",
      "kind": "same job",
      "why": "Python crawler that outputs LLM ready markdown for AI scraping.",
-     "stars": 89619,
+     "stars": 89621,
      "changed": "2026-12-25"
     },
     {
      "name": "firecrawl/firecrawl",
      "kind": "same job",
      "why": "Web to markdown scraping for AI agents, as a TypeScript service.",
-     "stars": 226741,
+     "stars": 226810,
      "changed": "2026-12-31"
     },
     {
@@ -1238,7 +1274,7 @@
      "name": "k3d-io/k3d",
      "kind": "same job",
      "why": "Runs K3s clusters in Docker, local only and not cloud.",
-     "stars": 6664,
+     "stars": 6665,
      "changed": "2026-12-30"
     },
     {
@@ -1299,11 +1335,12 @@
      "name": "microsoft/monaco-editor",
      "kind": "same job",
      "why": "The editor inside VS Code, for web pages, heavier.",
-     "stars": 47104,
+     "stars": 47105,
      "changed": "2026-12-31"
     }
    ],
-   "note": "Lives on as CodeMirror 6 at [code.haverbeke.berlin](https://code.haverbeke.berlin/codemirror/codemirror5)."
+   "note": "Lives on as CodeMirror 6 at [code.haverbeke.berlin](https://code.haverbeke.berlin/codemirror/codemirror5).",
+   "archived_on": "2026-04-16"
   },
   {
    "name": "CodeSeven/toastr",
@@ -1331,7 +1368,8 @@
      "stars": 693,
      "changed": "2026-10-21"
     }
-   ]
+   ],
+   "archived_on": "2026-12-21"
   },
   {
    "name": "codota/TabNine",
@@ -1357,7 +1395,8 @@
      "stars": 3733,
      "changed": "2026-12-02"
     }
-   ]
+   ],
+   "archived_on": "2026-09-02"
   },
   {
    "name": "containrrr/watchtower",
@@ -1393,7 +1432,8 @@
      "stars": 91,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2025-12-17"
   },
   {
    "name": "cool-RR/PySnooper",
@@ -1421,7 +1461,8 @@
      "stars": 10110,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-11-17"
   },
   {
    "name": "ctripcorp/flybirds",
@@ -1457,7 +1498,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2026-12-30",
-   "stars": 71023,
+   "stars": 71022,
    "lic": null,
    "packages": [],
    "heirs": [
@@ -1472,7 +1513,7 @@
      "name": "e2b-dev/E2B",
      "kind": "same job",
      "why": "Secure sandboxed environments with tools for agent code execution.",
-     "stars": 15442,
+     "stars": 15443,
      "changed": "2026-12-29"
     },
     {
@@ -1482,7 +1523,8 @@
      "stars": 2214,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-12-30"
   },
   {
    "name": "denoland/celld",
@@ -1498,10 +1540,11 @@
      "name": "cloudflare/workerd",
      "kind": "same job",
      "why": "The runtime underneath, on one machine only.",
-     "stars": 9959,
+     "stars": 9960,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-12-10"
   },
   {
    "name": "dip/cmdk",
@@ -1509,7 +1552,7 @@
    "category": "Web and interface parts",
    "state": "quiet",
    "changed": "2025-10-29",
-   "stars": 13619,
+   "stars": 13620,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -1539,7 +1582,8 @@
    "lic": "BSD-3-Clause",
    "packages": [],
    "heirs": [],
-   "note": "ChromeOS has its own Linux environment built in."
+   "note": "ChromeOS has its own Linux environment built in.",
+   "archived_on": "2025-08-02"
   },
   {
    "name": "doctrine/common",
@@ -1551,7 +1595,8 @@
    "lic": "MIT",
    "packages": [],
    "heirs": [],
-   "note": "Split into smaller packages: doctrine/persistence, doctrine/event-manager, doctrine/collections."
+   "note": "Split into smaller packages: doctrine/persistence, doctrine/event-manager, doctrine/collections.",
+   "archived_on": "2026-12-14"
   },
   {
    "name": "dream-num/Luckysheet",
@@ -1577,7 +1622,8 @@
      "stars": 22090,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-10-30"
   },
   {
    "name": "dremio/dremio-oss",
@@ -1623,7 +1669,8 @@
    "stars": 5335,
    "lic": "Apache-2.0",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2026-06-01"
   },
   {
    "name": "EmbarkStudios/rust-gpu",
@@ -1642,7 +1689,8 @@
      "stars": 3507,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-10-31"
   },
   {
    "name": "enzymejs/enzyme",
@@ -1691,7 +1739,7 @@
      "name": "QwenLM/qwen-code",
      "kind": "same job",
      "why": "Terminal and IDE coding agent with MCP, subagents, and many models.",
-     "stars": 31726,
+     "stars": 31728,
      "changed": "2026-12-31"
     },
     {
@@ -1701,7 +1749,8 @@
      "stars": 36760,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-11-12"
   },
   {
    "name": "Exafunction/windsurf.vim",
@@ -1720,7 +1769,8 @@
      "stars": 11737,
      "changed": "2026-08-11"
     }
-   ]
+   ],
+   "archived_on": "2026-10-13"
   },
   {
    "name": "facebookresearch/AnimatedDrawings",
@@ -1731,7 +1781,8 @@
    "stars": 12816,
    "lic": "MIT",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2025-09-03"
   },
   {
    "name": "facebookresearch/fairseq",
@@ -1763,10 +1814,11 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Trains and tunes sequence models with a far broader scope.",
-     "stars": 170544,
+     "stars": 170551,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-20"
   },
   {
    "name": "facebookresearch/moco",
@@ -1799,7 +1851,8 @@
      "stars": 3852,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-12-15"
   },
   {
    "name": "facebookresearch/ParlAI",
@@ -1820,7 +1873,8 @@
      "stars": 21426,
      "changed": "2026-12-13"
     }
-   ]
+   ],
+   "archived_on": "2026-07-30"
   },
   {
    "name": "faustomorales/keras-ocr",
@@ -1838,7 +1892,7 @@
      "name": "PaddlePaddle/PaddleOCR",
      "kind": "same job",
      "why": "Python OCR toolkit for images and PDFs, broader language support.",
-     "stars": 95226,
+     "stars": 95228,
      "changed": "2026-12-03"
     },
     {
@@ -1876,7 +1930,8 @@
      "stars": 15004,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-08-31"
   },
   {
    "name": "FlowiseAI/Flowise",
@@ -1884,7 +1939,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-08-13",
-   "stars": 55636,
+   "stars": 55637,
    "lic": "NOASSERTION",
    "packages": [
     "docker:flowiseai/flowise",
@@ -1895,14 +1950,14 @@
      "name": "langflow-ai/langflow",
      "kind": "same job",
      "why": "Visual builder for AI agents and workflows with drag and drop.",
-     "stars": 157609,
+     "stars": 157610,
      "changed": "2026-12-31"
     },
     {
      "name": "langgenius/dify",
      "kind": "same job",
      "why": "Visual agentic workflow builder with RAG and model support.",
-     "stars": 164024,
+     "stars": 164026,
      "changed": "2026-12-31"
     },
     {
@@ -1912,7 +1967,8 @@
      "stars": 216111,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-08-13"
   },
   {
    "name": "fluent-ffmpeg/node-fluent-ffmpeg",
@@ -1942,7 +1998,8 @@
      "changed": "2026-12-30"
     }
    ],
-   "note": "Its README says it no longer works with recent ffmpeg versions."
+   "note": "Its README says it no longer works with recent ffmpeg versions.",
+   "archived_on": "2025-05-22"
   },
   {
    "name": "flutter-team-archive/engine",
@@ -1958,10 +2015,11 @@
      "name": "flutter/flutter",
      "kind": "successor",
      "why": "The engine now lives inside this repository.",
-     "stars": 181940,
-     "changed": "2026-12-30"
+     "stars": 181941,
+     "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-02-25"
   },
   {
    "name": "foundation/foundation-emails",
@@ -1989,7 +2047,8 @@
      "stars": 18333,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-12-18"
   },
   {
    "name": "frappe/books",
@@ -2022,7 +2081,8 @@
      "stars": 6094,
      "changed": "2026-12-27"
     }
-   ]
+   ],
+   "archived_on": "2026-10-02"
   },
   {
    "name": "gaia-pipeline/gaia",
@@ -2043,7 +2103,8 @@
      "stars": 16890,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-01-10"
   },
   {
    "name": "geldata/gel",
@@ -2062,7 +2123,7 @@
      "name": "supabase/supabase",
      "kind": "same job",
      "why": "Postgres with an API and sign-in, plain SQL instead of EdgeQL.",
-     "stars": 116676,
+     "stars": 116678,
      "changed": "2026-12-31"
     },
     {
@@ -2095,10 +2156,11 @@
      "name": "ast-grep/ast-grep",
      "kind": "same job",
      "why": "Structural search and rewrite across many languages via ASTs.",
-     "stars": 17294,
+     "stars": 17302,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-04-01"
   },
   {
    "name": "gjTool/pdfh5",
@@ -2135,8 +2197,8 @@
      "name": "duckdb/duckdb",
      "kind": "same job",
      "why": "SQL analytics inside your own program, one small library.",
-     "stars": 44698,
-     "changed": "2026-12-30"
+     "stars": 44706,
+     "changed": "2026-12-31"
     },
     {
      "name": "apache/datafusion",
@@ -2178,7 +2240,8 @@
      "stars": 2250,
      "changed": "2026-04-11"
     }
-   ]
+   ],
+   "archived_on": "2025-04-01"
   },
   {
    "name": "gomodule/redigo",
@@ -2220,24 +2283,25 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Python library loading and running Gemma models for inference.",
-     "stars": 170544,
+     "stars": 170551,
      "changed": "2026-12-31"
     },
     {
      "name": "ggml-org/llama.cpp",
      "kind": "same job",
      "why": "Runs Gemma inference on CPU or GPU, written in C and C++.",
-     "stars": 141380,
+     "stars": 141387,
      "changed": "2026-12-31"
     },
     {
      "name": "vllm-project/vllm",
      "kind": "same job",
      "why": "Python inference engine serving Gemma models at higher throughput.",
-     "stars": 99950,
+     "stars": 99955,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-08-04"
   },
   {
    "name": "google/glog",
@@ -2270,7 +2334,8 @@
      "stars": 3119,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-06-30"
   },
   {
    "name": "google/gumbo-parser",
@@ -2290,7 +2355,8 @@
      "changed": "2026-12-29"
     }
    ],
-   "note": "Goes on at [Codeberg](https://codeberg.org/gumbo-parser/gumbo-parser)."
+   "note": "Goes on at [Codeberg](https://codeberg.org/gumbo-parser/gumbo-parser).",
+   "archived_on": "2026-01-21"
   },
   {
    "name": "google/latexify_py",
@@ -2311,7 +2377,8 @@
      "stars": 5819,
      "changed": "2026-12-23"
     }
-   ]
+   ],
+   "archived_on": "2026-04-18"
   },
   {
    "name": "google/mtail",
@@ -2336,7 +2403,7 @@
      "name": "open-telemetry/opentelemetry-collector",
      "kind": "same job",
      "why": "Log receiver with processors and metric exporters, broader config.",
-     "stars": 7935,
+     "stars": 7936,
      "changed": "2026-12-30"
     },
     {
@@ -2346,7 +2413,8 @@
      "stars": 23236,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-10-23"
   },
   {
    "name": "google/pytype",
@@ -2381,7 +2449,8 @@
      "stars": 7313,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-09-03"
   },
   {
    "name": "google/trax",
@@ -2406,10 +2475,11 @@
      "name": "pytorch/pytorch",
      "kind": "same job",
      "why": "Python deep learning framework for defining and training networks.",
-     "stars": 106587,
+     "stars": 106590,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-10-31"
   },
   {
    "name": "google/wire",
@@ -2435,7 +2505,8 @@
      "stars": 144,
      "changed": "2026-12-22"
     }
-   ]
+   ],
+   "archived_on": "2025-08-25"
   },
   {
    "name": "google/zx",
@@ -2463,7 +2534,8 @@
      "stars": 14393,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-12-21"
   },
   {
    "name": "GoogleChromeLabs/ProjectVisBug",
@@ -2474,7 +2546,8 @@
    "stars": 5764,
    "lic": "Apache-2.0",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2026-09-15"
   },
   {
    "name": "GoogleCloudPlatform/agent-starter-pack",
@@ -2495,7 +2568,8 @@
      "stars": 6673,
      "changed": "2026-12-23"
     }
-   ]
+   ],
+   "archived_on": "2026-11-15"
   },
   {
    "name": "GoogleCloudPlatform/terraformer",
@@ -2507,7 +2581,8 @@
    "lic": "Apache-2.0",
    "packages": [],
    "heirs": [],
-   "note": "Terraform imports existing resources itself, with `import` blocks and `-generate-config-out`."
+   "note": "Terraform imports existing resources itself, with `import` blocks and `-generate-config-out`.",
+   "archived_on": "2026-03-16"
   },
   {
    "name": "GoogleContainerTools/kaniko",
@@ -2542,7 +2617,8 @@
      "stars": 10512,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-06-03"
   },
   {
    "name": "googlecreativelab/anypixel",
@@ -2553,7 +2629,8 @@
    "stars": 6424,
    "lic": "Apache-2.0",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2025-08-18"
   },
   {
    "name": "googollee/go-socket.io",
@@ -2586,7 +2663,8 @@
      "stars": 554,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-12-07"
   },
   {
    "name": "graphql/graphql-playground",
@@ -2608,7 +2686,7 @@
      "kind": "successor",
      "why": "Named as the place where the GraphQL IDE goes on.",
      "stars": 16966,
-     "changed": "2026-12-30"
+     "changed": "2026-12-31"
     },
     {
      "name": "altair-graphql/altair",
@@ -2617,7 +2695,8 @@
      "stars": 5440,
      "changed": "2026-12-15"
     }
-   ]
+   ],
+   "archived_on": "2026-05-04"
   },
   {
    "name": "gsd-build/get-shit-done",
@@ -2625,7 +2704,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-05-31",
-   "stars": 63980,
+   "stars": 63981,
    "lic": "MIT",
    "packages": [
     "npm:get-shit-done-cc"
@@ -2645,7 +2724,8 @@
      "stars": 78128,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-06-26"
   },
   {
    "name": "gsd-build/gsd-2",
@@ -2666,7 +2746,8 @@
      "stars": 1463,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-10-04"
   },
   {
    "name": "guardrails-ai/guardrails",
@@ -2684,7 +2765,7 @@
      "name": "NVIDIA-NeMo/Guardrails",
      "kind": "same job",
      "why": "Python library adding programmable safety controls to LLM apps.",
-     "stars": 7904,
+     "stars": 7905,
      "changed": "2026-12-30"
     },
     {
@@ -2701,7 +2782,8 @@
      "stars": 14233,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-12-30"
   },
   {
    "name": "gwuhaolin/livego",
@@ -2719,7 +2801,7 @@
      "name": "bluenviron/mediamtx",
      "kind": "same job",
      "why": "Go server that takes RTMP in and serves HLS and WebRTC.",
-     "stars": 21049,
+     "stars": 21052,
      "changed": "2026-12-31"
     },
     {
@@ -2733,7 +2815,7 @@
      "name": "ZLMediaKit/ZLMediaKit",
      "kind": "same job",
      "why": "C++ server with RTMP, HLS, HTTP FLV and WebRTC support.",
-     "stars": 17882,
+     "stars": 17883,
      "changed": "2026-12-29"
     }
    ]
@@ -2766,10 +2848,11 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat interface for local models, with less focus on documents.",
-     "stars": 162576,
+     "stars": 162581,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-02-26"
   },
   {
    "name": "Hammerspoon/hammerspoon",
@@ -2788,7 +2871,8 @@
      "stars": 364,
      "changed": "2026-12-26"
     }
-   ]
+   ],
+   "archived_on": "2026-12-26"
   },
   {
    "name": "harshjv/github-repo-size",
@@ -2799,7 +2883,8 @@
    "stars": 1314,
    "lic": "MIT",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2025-08-17"
   },
   {
    "name": "hashicorp/terraform-cdk",
@@ -2825,10 +2910,11 @@
      "name": "pulumi/pulumi",
      "kind": "same job",
      "why": "Infrastructure defined in real languages, using its own engine.",
-     "stars": 26049,
+     "stars": 26050,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-18"
   },
   {
    "name": "higgsfield-ai/higgsfield",
@@ -2851,7 +2937,7 @@
      "name": "deepspeedai/DeepSpeed",
      "kind": "same job",
      "why": "Distributed training library for very large models across GPUs.",
-     "stars": 43531,
+     "stars": 43532,
      "changed": "2026-12-31"
     },
     {
@@ -2861,7 +2947,8 @@
      "stars": 18943,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-10-26"
   },
   {
    "name": "Homebrew/homebrew-bundle",
@@ -2877,10 +2964,11 @@
      "name": "Homebrew/brew",
      "kind": "successor",
      "why": "Brewfile support merged into brew itself, with the same commands.",
-     "stars": 50682,
+     "stars": 50683,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-04-22"
   },
   {
    "name": "horovod/horovod",
@@ -2898,17 +2986,18 @@
      "name": "deepspeedai/DeepSpeed",
      "kind": "same job",
      "why": "PyTorch only, with a different API and no TensorFlow, Keras, or MXNet.",
-     "stars": 43531,
+     "stars": 43532,
      "changed": "2026-12-31"
     },
     {
      "name": "pytorch/pytorch",
      "kind": "same job",
      "why": "Native DDP and FSDP for PyTorch users, not TensorFlow or Keras.",
-     "stars": 106587,
+     "stars": 106590,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-09-17"
   },
   {
    "name": "huggingface/ml-intern",
@@ -2927,7 +3016,8 @@
      "stars": 11100,
      "changed": "2026-12-26"
     }
-   ]
+   ],
+   "archived_on": "2026-10-22"
   },
   {
    "name": "huggingface/text-generation-inference",
@@ -2935,7 +3025,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-03-21",
-   "stars": 10856,
+   "stars": 10857,
    "lic": "Apache-2.0",
    "packages": [
     "docker:ghcr.io/huggingface/text-generation-inference"
@@ -2945,17 +3035,18 @@
      "name": "vllm-project/vllm",
      "kind": "successor",
      "why": "Named in the README, a server for most open models.",
-     "stars": 99950,
+     "stars": 99955,
      "changed": "2026-12-31"
     },
     {
      "name": "sgl-project/sglang",
      "kind": "same job",
      "why": "Fast server for large models that also spans many machines.",
-     "stars": 40346,
+     "stars": 40351,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-21"
   },
   {
    "name": "idootop/mi-gpt",
@@ -2984,7 +3075,8 @@
      "stars": 134,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-04-04"
   },
   {
    "name": "IndieKKY/bilibili-subtitle",
@@ -3025,10 +3117,11 @@
      "name": "shadcn-ui/ui",
      "kind": "same job",
      "why": "General UI components only, with no wallet connection included.",
-     "stars": 132117,
+     "stars": 132119,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-10-20"
   },
   {
    "name": "input-leap/input-leap",
@@ -3054,7 +3147,8 @@
      "stars": 5632,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-07-26"
   },
   {
    "name": "insin/nwb",
@@ -3072,24 +3166,25 @@
      "name": "vitejs/vite",
      "kind": "successor",
      "why": "Named in the README as the best implementation of nwb's goal.",
-     "stars": 85180,
+     "stars": 85181,
      "changed": "2026-12-31"
     },
     {
      "name": "parcel-bundler/parcel",
      "kind": "same job",
      "why": "Zero-configuration web build tool for apps and libraries.",
-     "stars": 44037,
+     "stars": 44038,
      "changed": "2026-12-30"
     },
     {
      "name": "webpack/webpack",
      "kind": "same job",
      "why": "Bundles JavaScript apps and libraries, but needs configuration.",
-     "stars": 66017,
+     "stars": 66018,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-02-15"
   },
   {
    "name": "intel/ipex-llm",
@@ -3097,7 +3192,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-01-28",
-   "stars": 8844,
+   "stars": 8843,
    "lic": "Apache-2.0",
    "packages": [
     "pypi:ipex-llm",
@@ -3108,17 +3203,18 @@
      "name": "openvinotoolkit/openvino",
      "kind": "same job",
      "why": "Intel's own toolkit for its CPUs, GPUs and NPUs.",
-     "stars": 13968,
+     "stars": 13969,
      "changed": "2026-12-31"
     },
     {
      "name": "ggml-org/llama.cpp",
      "kind": "same job",
      "why": "Runs LLM inference locally, including Intel GPU and CPU backends.",
-     "stars": 141380,
+     "stars": 141387,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-01-28"
   },
   {
    "name": "iotsound/iotsound",
@@ -3177,7 +3273,8 @@
      "stars": 145,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-07-14"
   },
   {
    "name": "jamesstringer90/Easy-GPU-PV",
@@ -3196,7 +3293,8 @@
      "stars": 1293,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-17"
   },
   {
    "name": "jianchang512/clone-voice",
@@ -3212,7 +3310,7 @@
      "name": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
      "kind": "same job",
      "why": "Changes one voice into another, without text to speech.",
-     "stars": 39879,
+     "stars": 39881,
      "changed": "2026-12-28"
     },
     {
@@ -3222,7 +3320,8 @@
      "stars": 519,
      "changed": "2026-12-26"
     }
-   ]
+   ],
+   "archived_on": "2025-09-13"
   },
   {
    "name": "jina-ai/serve",
@@ -3248,7 +3347,7 @@
      "name": "kserve/kserve",
      "kind": "same job",
      "why": "Kubernetes inference platform, but Go and cluster-oriented.",
-     "stars": 6360,
+     "stars": 6361,
      "changed": "2026-12-30"
     },
     {
@@ -3258,7 +3357,8 @@
      "stars": 11228,
      "changed": "2026-12-24"
     }
-   ]
+   ],
+   "archived_on": "2026-12-19"
   },
   {
    "name": "jopohl/urh",
@@ -3279,7 +3379,8 @@
      "stars": 172,
      "changed": "2026-07-10"
     }
-   ]
+   ],
+   "archived_on": "2026-03-29"
   },
   {
    "name": "Jounce/Surge",
@@ -3298,7 +3399,8 @@
      "stars": 149,
      "changed": "2026-11-19"
     }
-   ]
+   ],
+   "archived_on": "2026-12-10"
   },
   {
    "name": "jupyterlab/jupyterlab-latex",
@@ -3341,7 +3443,8 @@
     "npm:cross-env"
    ],
    "heirs": [],
-   "note": "Finished rather than broken: it still works. Node reads variables from a file with `--env-file`."
+   "note": "Finished rather than broken: it still works. Node reads variables from a file with `--env-file`.",
+   "archived_on": "2025-11-19"
   },
   {
    "name": "kevinshen56714/SkyOffice",
@@ -3385,17 +3488,18 @@
      "name": "strapi/strapi",
      "kind": "same job",
      "why": "Node.js headless CMS with admin UI and custom content types.",
-     "stars": 73660,
+     "stars": 73662,
      "changed": "2026-12-30"
     },
     {
      "name": "payloadcms/payload",
      "kind": "same job",
      "why": "Node.js CMS with admin panel and code-first content modeling.",
-     "stars": 46423,
+     "stars": 46424,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-09-14"
   },
   {
    "name": "klange/toaruos",
@@ -3418,17 +3522,18 @@
      "name": "SerenityOS/serenity",
      "kind": "same job",
      "why": "Hobby OS with own kernel, drivers, and GUI, actively developed.",
-     "stars": 34134,
+     "stars": 34133,
      "changed": "2026-12-30"
     },
     {
      "name": "redox-os/redox",
      "kind": "same job",
      "why": "Hobby OS with own kernel and userland, Rust instead of C.",
-     "stars": 16873,
+     "stars": 16872,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-11-09"
   },
   {
    "name": "Klavis-AI/klavis",
@@ -3453,10 +3558,11 @@
      "name": "ComposioHQ/composio",
      "kind": "same job",
      "why": "Ready connections to hundreds of apps for agents.",
-     "stars": 31832,
+     "stars": 31833,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-11-05"
   },
   {
    "name": "kubernetes-retired/dashboard",
@@ -3477,7 +3583,8 @@
      "stars": 7849,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-01-21"
   },
   {
    "name": "kubernetes/ingress-nginx",
@@ -3509,10 +3616,11 @@
      "name": "traefik/traefik",
      "kind": "same job",
      "why": "Supports Ingress and Gateway API, and reads many nginx annotations.",
-     "stars": 66278,
+     "stars": 66279,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-03-24"
   },
   {
    "name": "langchain-ai/local-deep-researcher",
@@ -3538,7 +3646,8 @@
      "stars": 20029,
      "changed": "2026-12-24"
     }
-   ]
+   ],
+   "archived_on": "2026-12-14"
   },
   {
    "name": "langchain-ai/open-canvas",
@@ -3557,7 +3666,8 @@
      "stars": 566,
      "changed": "2026-12-26"
     }
-   ]
+   ],
+   "archived_on": "2026-02-26"
   },
   {
    "name": "langchain-ai/open_deep_research",
@@ -3590,7 +3700,8 @@
      "stars": 383,
      "changed": "2026-10-31"
     }
-   ]
+   ],
+   "archived_on": "2026-08-21"
   },
   {
    "name": "langchain-ai/opengpts",
@@ -3606,24 +3717,25 @@
      "name": "LibreChat-AI/LibreChat",
      "kind": "same job",
      "why": "Self-hosted chat with your own assistants and tools.",
-     "stars": 48785,
+     "stars": 48786,
      "changed": "2026-12-31"
     },
     {
      "name": "langgenius/dify",
      "kind": "same job",
      "why": "Builds assistants with tools and documents in a web page.",
-     "stars": 164024,
+     "stars": 164026,
      "changed": "2026-12-31"
     },
     {
      "name": "langchain-ai/langgraph",
      "kind": "same job",
      "why": "The library underneath, no ready app.",
-     "stars": 47053,
+     "stars": 47059,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-02-24"
   },
   {
    "name": "LeDragoX/Win-Debloat-Tools",
@@ -3639,17 +3751,18 @@
      "name": "Raphire/Win11Debloat",
      "kind": "same job",
      "why": "Interactive PowerShell script removing apps, telemetry and ads.",
-     "stars": 67810,
+     "stars": 67827,
      "changed": "2026-12-29"
     },
     {
      "name": "ChrisTitusTech/winutil",
      "kind": "same job",
      "why": "More interactive PowerShell utility for tweaks, debloat and installs.",
-     "stars": 69432,
+     "stars": 69435,
      "changed": "2026-12-23"
     }
-   ]
+   ],
+   "archived_on": "2026-10-29"
   },
   {
    "name": "linkedin/oncall",
@@ -3686,14 +3799,14 @@
      "name": "Comfy-Org/ComfyUI",
      "kind": "same job",
      "why": "Runs the current video models on consumer cards.",
-     "stars": 154057,
+     "stars": 154060,
      "changed": "2026-12-31"
     },
     {
      "name": "huggingface/diffusers",
      "kind": "same job",
      "why": "Python library with video models, no ready app.",
-     "stars": 35213,
+     "stars": 35212,
      "changed": "2026-12-30"
     }
    ]
@@ -3725,7 +3838,8 @@
      "stars": 434,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-23"
   },
   {
    "name": "LonamiWebs/Telethon",
@@ -3745,7 +3859,8 @@
      "changed": "2026-10-29"
     }
    ],
-   "note": "Goes on at [Codeberg](https://codeberg.org/Lonami/Telethon)."
+   "note": "Goes on at [Codeberg](https://codeberg.org/Lonami/Telethon).",
+   "archived_on": "2026-02-21"
   },
   {
    "name": "lost-pixel/lost-pixel",
@@ -3773,7 +3888,8 @@
      "stars": 1914,
      "changed": "2026-10-29"
     }
-   ]
+   ],
+   "archived_on": "2026-04-22"
   },
   {
    "name": "magenta/magenta",
@@ -3801,7 +3917,8 @@
      "stars": 3419,
      "changed": "2026-10-19"
     }
-   ]
+   ],
+   "archived_on": "2026-01-06"
   },
   {
    "name": "marqo-ai/marqo",
@@ -3819,7 +3936,7 @@
      "name": "meilisearch/meilisearch",
      "kind": "same job",
      "why": "Search by words and by meaning for shops and sites.",
-     "stars": 60382,
+     "stars": 60383,
      "changed": "2026-12-29"
     },
     {
@@ -3829,7 +3946,8 @@
      "stars": 27310,
      "changed": "2026-12-14"
     }
-   ]
+   ],
+   "archived_on": "2026-11-26"
   },
   {
    "name": "material-components/material-components-web",
@@ -3851,7 +3969,8 @@
      "stars": 11582,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-01-13"
   },
   {
    "name": "MatsuriDayo/NekoBoxForAndroid",
@@ -3867,17 +3986,18 @@
      "name": "2dust/v2rayNG",
      "kind": "same job",
      "why": "Android proxy client using Xray or v2fly cores, not the original engine.",
-     "stars": 68895,
+     "stars": 68896,
      "changed": "2026-12-31"
     },
     {
      "name": "MetaCubeX/ClashMetaForAndroid",
      "kind": "same job",
      "why": "Android tunnel client with rule routing, different core and config style.",
-     "stars": 52723,
+     "stars": 52730,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-21"
   },
   {
    "name": "MauricioRobayo/nextjs-google-analytics",
@@ -3898,7 +4018,8 @@
      "stars": 144200,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-08-03"
   },
   {
    "name": "maybe-finance/maybe",
@@ -3930,10 +4051,11 @@
      "name": "firefly-iii/firefly-iii",
      "kind": "same job",
      "why": "Personal finances manager you host yourself, with budgets and accounts.",
-     "stars": 25625,
+     "stars": 25626,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-07-27"
   },
   {
    "name": "mesop-dev/mesop",
@@ -3951,14 +4073,14 @@
      "name": "reflex-dev/reflex",
      "kind": "same job",
      "why": "Reactive web apps written only in Python, with components and state.",
-     "stars": 29128,
+     "stars": 29131,
      "changed": "2026-12-31"
     },
     {
      "name": "streamlit/streamlit",
      "kind": "same job",
      "why": "Apps written only in Python, with simpler scripting and less component control.",
-     "stars": 47110,
+     "stars": 47111,
      "changed": "2026-12-31"
     },
     {
@@ -3968,7 +4090,8 @@
      "stars": 16434,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-10-02"
   },
   {
    "name": "meta/flipper",
@@ -3992,7 +4115,8 @@
      "changed": "2026-12-31"
     }
    ],
-   "note": "React Native has its own DevTools built in."
+   "note": "React Native has its own DevTools built in.",
+   "archived_on": "2026-10-26"
   },
   {
    "name": "meta/pyre-check",
@@ -4000,7 +4124,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2026-06-26",
-   "stars": 7179,
+   "stars": 7180,
    "lic": "MIT",
    "packages": [
     "pypi:pyre-check",
@@ -4028,7 +4152,8 @@
      "stars": 20799,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-06-26"
   },
   {
    "name": "microsoft/autogen",
@@ -4036,7 +4161,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-11-12",
-   "stars": 62032,
+   "stars": 62031,
    "lic": "CC-BY-4.0",
    "packages": [
     "pypi:autogenstudio"
@@ -4053,17 +4178,18 @@
      "name": "openai/openai-agents-python",
      "kind": "same job",
      "why": "Lightweight Python framework for multi agent workflows and orchestration.",
-     "stars": 31703,
+     "stars": 31707,
      "changed": "2026-12-31"
     },
     {
      "name": "crewAIInc/crewAI",
      "kind": "same job",
      "why": "Python framework for orchestrating several agents.",
-     "stars": 62433,
-     "changed": "2026-12-30"
+     "stars": 62434,
+     "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-20"
   },
   {
    "name": "microsoft/azuredatastudio",
@@ -4079,14 +4205,14 @@
      "name": "microsoft/vscode",
      "kind": "successor",
      "why": "Microsoft points users to VS Code with database extensions instead.",
-     "stars": 194892,
+     "stars": 194895,
      "changed": "2026-12-31"
     },
     {
      "name": "dbeaver/dbeaver",
      "kind": "same job",
      "why": "Cross-platform SQL client connecting to SQL Server and cloud databases.",
-     "stars": 52865,
+     "stars": 52866,
      "changed": "2026-12-31"
     },
     {
@@ -4096,7 +4222,8 @@
      "stars": 24024,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-02-28"
   },
   {
    "name": "microsoft/botframework-sdk",
@@ -4122,7 +4249,8 @@
      "stars": 15042,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-01-05"
   },
   {
    "name": "microsoft/cpprestsdk",
@@ -4138,7 +4266,7 @@
      "name": "libcpr/cpr",
      "kind": "same job",
      "why": "C++ HTTP client library with simple synchronous and async API.",
-     "stars": 7502,
+     "stars": 7504,
      "changed": "2026-12-29"
     },
     {
@@ -4155,7 +4283,8 @@
      "stars": 4845,
      "changed": "2026-12-11"
     }
-   ]
+   ],
+   "archived_on": "2026-06-01"
   },
   {
    "name": "microsoft/react-native-code-push",
@@ -4190,7 +4319,8 @@
      "stars": 1984,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-05-20"
   },
   {
    "name": "microsoft/TaskWeaver",
@@ -4216,7 +4346,8 @@
      "stars": 446,
      "changed": "2026-12-20"
     }
-   ]
+   ],
+   "archived_on": "2026-03-23"
   },
   {
    "name": "microsoft/typescript-go",
@@ -4234,10 +4365,11 @@
      "name": "microsoft/TypeScript",
      "kind": "successor",
      "why": "The Go port became TypeScript itself.",
-     "stars": 112290,
+     "stars": 112296,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-09-01"
   },
   {
    "name": "microsoft/vscode-copilot-chat",
@@ -4253,7 +4385,7 @@
      "name": "microsoft/vscode",
      "kind": "successor",
      "why": "The extension is part of VS Code itself now.",
-     "stars": 194892,
+     "stars": 194895,
      "changed": "2026-12-31"
     },
     {
@@ -4263,7 +4395,8 @@
      "stars": 36760,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-05-20"
   },
   {
    "name": "microsoft/winfile",
@@ -4279,7 +4412,7 @@
      "name": "files-community/Files",
      "kind": "same job",
      "why": "Modern file manager with tabs.",
-     "stars": 47634,
+     "stars": 47635,
      "changed": "2026-12-31"
     },
     {
@@ -4296,7 +4429,8 @@
      "stars": 5001,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-03-04"
   },
   {
    "name": "Midnight-Lizard/Midnight-Lizard",
@@ -4312,7 +4446,7 @@
      "name": "darkreader/darkreader",
      "kind": "same job",
      "why": "Applies dark and custom themes to all websites in browsers.",
-     "stars": 22729,
+     "stars": 22730,
      "changed": "2026-12-31"
     }
    ]
@@ -4323,7 +4457,7 @@
    "category": "Data and databases",
    "state": "archived",
    "changed": "2026-04-24",
-   "stars": 61299,
+   "stars": 61300,
    "lic": "AGPL-3.0",
    "packages": [
     "docker:minio/minio",
@@ -4336,24 +4470,25 @@
      "name": "pgsty/silo",
      "kind": "fork",
      "why": "MinIO carried on, with new releases.",
-     "stars": 5177,
+     "stars": 5178,
      "changed": "2026-12-31"
     },
     {
      "name": "seaweedfs/seaweedfs",
      "kind": "same job",
      "why": "Go S3-compatible object store for billions of files.",
-     "stars": 36863,
+     "stars": 36865,
      "changed": "2026-12-31"
     },
     {
      "name": "rustfs/rustfs",
      "kind": "same job",
      "why": "S3 storage in Rust, close to MinIO in use.",
-     "stars": 37727,
+     "stars": 37729,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-04-25"
   },
   {
    "name": "mintlify/writer",
@@ -4372,7 +4507,8 @@
      "stars": 36760,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-06-12"
   },
   {
    "name": "mistralai/mistral-inference",
@@ -4380,7 +4516,7 @@
    "category": "AI and language models",
    "state": "archived",
    "changed": "2026-06-16",
-   "stars": 10827,
+   "stars": 10826,
    "lic": "Apache-2.0",
    "packages": [
     "pypi:mistral-inference"
@@ -4390,17 +4526,18 @@
      "name": "vllm-project/vllm",
      "kind": "successor",
      "why": "Named in the README, serves the Mistral models.",
-     "stars": 99950,
+     "stars": 99955,
      "changed": "2026-12-31"
     },
     {
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Runs the Mistral models in Python.",
-     "stars": 170544,
+     "stars": 170551,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-06-16"
   },
   {
    "name": "modelscope/facechain",
@@ -4413,7 +4550,8 @@
    "packages": [
     "pypi:facechain"
    ],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2026-11-02"
   },
   {
    "name": "MoonshotAI/kimi-cli",
@@ -4439,17 +4577,18 @@
      "name": "openai/codex",
      "kind": "same job",
      "why": "Terminal coding agent that reads code and runs commands.",
-     "stars": 140781,
+     "stars": 140789,
      "changed": "2026-12-28"
     },
     {
      "name": "google-gemini/gemini-cli",
      "kind": "same job",
      "why": "Terminal agent for shell and code tasks, from the google-gemini project.",
-     "stars": 110472,
+     "stars": 110474,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-09-23"
   },
   {
    "name": "mosaicml/composer",
@@ -4482,10 +4621,11 @@
      "name": "deepspeedai/DeepSpeed",
      "kind": "same job",
      "why": "Distributed training optimization library for PyTorch users.",
-     "stars": 43531,
+     "stars": 43532,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-10-23"
   },
   {
    "name": "mozilla/DeepSpeech",
@@ -4518,10 +4658,11 @@
      "name": "openai/whisper",
      "kind": "same job",
      "why": "Offline speech recognition in Python, heavier and not aimed at embedded devices.",
-     "stars": 117073,
+     "stars": 117085,
      "changed": "2026-08-31"
     }
-   ]
+   ],
+   "archived_on": "2025-06-19"
   },
   {
    "name": "myreader-io/myGPTReader",
@@ -4532,7 +4673,8 @@
    "stars": 4389,
    "lic": "MIT",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2026-09-12"
   },
   {
    "name": "n4ze3m/dialoqbase",
@@ -4550,7 +4692,7 @@
      "name": "langgenius/dify",
      "kind": "same job",
      "why": "Chatbot builder you host yourself, with knowledge base and LLM support.",
-     "stars": 164024,
+     "stars": 164026,
      "changed": "2026-12-31"
     },
     {
@@ -4564,10 +4706,11 @@
      "name": "infiniflow/ragflow",
      "kind": "same job",
      "why": "Chat over your documents, strong at reading PDFs.",
-     "stars": 97406,
+     "stars": 97414,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-07-08"
   },
   {
    "name": "Netflix/dispatch",
@@ -4580,7 +4723,8 @@
    "packages": [
     "docker:netflix/dispatch"
    ],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2025-09-03"
   },
   {
    "name": "nginx/unit",
@@ -4608,7 +4752,8 @@
      "stars": 11619,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-10-08"
   },
   {
    "name": "nhn/tui.chart",
@@ -4629,23 +4774,24 @@
      "kind": "same job",
      "why": "Charts on top of D3 with a simple API.",
      "stars": 6032,
-     "changed": "2026-12-29"
+     "changed": "2026-12-31"
     },
     {
      "name": "apache/echarts",
      "kind": "same job",
      "why": "TypeScript browser charting library covering the same statistical chart types.",
-     "stars": 68173,
+     "stars": 68176,
      "changed": "2026-12-31"
     },
     {
      "name": "chartjs/Chart.js",
      "kind": "same job",
      "why": "Simple canvas charts, easy to start with.",
-     "stars": 67930,
+     "stars": 67931,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-13"
   },
   {
    "name": "nhn/tui.editor",
@@ -4670,7 +4816,7 @@
      "name": "Milkdown/milkdown",
      "kind": "same job",
      "why": "TypeScript WYSIWYG Markdown editor framework for web apps.",
-     "stars": 12164,
+     "stars": 12165,
      "changed": "2026-12-31"
     },
     {
@@ -4687,7 +4833,8 @@
      "stars": 39428,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-15"
   },
   {
    "name": "nilbuild/pennywise",
@@ -4716,7 +4863,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat with local models that can search the web.",
-     "stars": 162576,
+     "stars": 162581,
      "changed": "2026-12-30"
     },
     {
@@ -4726,7 +4873,8 @@
      "stars": 38734,
      "changed": "2026-12-01"
     }
-   ]
+   ],
+   "archived_on": "2026-06-01"
   },
   {
    "name": "nodegit/nodegit",
@@ -4761,7 +4909,8 @@
      "stars": 3863,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-12-02"
   },
   {
    "name": "nvie/gitflow",
@@ -4769,7 +4918,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2025-10-14",
-   "stars": 26735,
+   "stars": 26734,
    "lic": "NOASSERTION",
    "packages": [],
    "heirs": [
@@ -4780,7 +4929,8 @@
      "stars": 499,
      "changed": "2026-09-08"
     }
-   ]
+   ],
+   "archived_on": "2025-10-14"
   },
   {
    "name": "nylas/nylas-mail",
@@ -4788,7 +4938,7 @@
    "category": "Messages, mail and chat",
    "state": "archived",
    "changed": "2026-06-25",
-   "stars": 24705,
+   "stars": 24704,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -4806,7 +4956,8 @@
      "stars": 1129,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-06-25"
   },
   {
    "name": "oakserver/oak",
@@ -4824,10 +4975,11 @@
      "name": "honojs/hono",
      "kind": "same job",
      "why": "Web-standards HTTP framework running on Deno, Node, Bun and Workers.",
-     "stars": 33748,
+     "stars": 33754,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-02"
   },
   {
    "name": "omacom/omakub",
@@ -4843,10 +4995,11 @@
      "name": "omacom/omarchy",
      "kind": "successor",
      "why": "The same idea by the same maker, on Arch Linux.",
-     "stars": 49246,
+     "stars": 49247,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-08-30"
   },
   {
    "name": "openai/gym",
@@ -4867,7 +5020,8 @@
      "stars": 12973,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-04-08"
   },
   {
    "name": "openapi-ts/openapi-typescript",
@@ -4903,7 +5057,8 @@
      "stars": 4128,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-12-30"
   },
   {
    "name": "openark/orchestrator",
@@ -4922,7 +5077,8 @@
      "stars": 278,
      "changed": "2026-12-23"
     }
-   ]
+   ],
+   "archived_on": "2025-02-18"
   },
   {
    "name": "opencode-ai/opencode",
@@ -4945,10 +5101,11 @@
      "name": "anomalyco/opencode",
      "kind": "same job",
      "why": "Another agent with the same name, written in TypeScript.",
-     "stars": 238122,
+     "stars": 238140,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-09-18"
   },
   {
    "name": "parcelvoy/platform",
@@ -4973,10 +5130,11 @@
      "name": "novuhq/novu",
      "kind": "same job",
      "why": "Notification infrastructure for email, SMS, push across channels.",
-     "stars": 40564,
+     "stars": 40565,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-02-18"
   },
   {
    "name": "pedronauck/docz",
@@ -5004,9 +5162,10 @@
      "kind": "same job",
      "why": "Shows components live, documentation in MDX possible.",
      "stars": 92117,
-     "changed": "2026-12-30"
+     "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-11-21"
   },
   {
    "name": "peripheryapp/periphery",
@@ -5014,7 +5173,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2026-08-12",
-   "stars": 6173,
+   "stars": 6172,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -5026,7 +5185,8 @@
      "changed": "2026-12-30"
     }
    ],
-   "note": "A commercial product now."
+   "note": "A commercial product now.",
+   "archived_on": "2026-08-12"
   },
   {
    "name": "phw/peek",
@@ -5045,7 +5205,8 @@
      "stars": 3598,
      "changed": "2026-12-17"
     }
-   ]
+   ],
+   "archived_on": "2025-09-24"
   },
   {
    "name": "picocss/pico",
@@ -5080,7 +5241,8 @@
      "stars": 4044,
      "changed": "2026-11-10"
     }
-   ]
+   ],
+   "archived_on": "2026-10-04"
   },
   {
    "name": "Pikaday/Pikaday",
@@ -5108,7 +5270,8 @@
      "stars": 11331,
      "changed": "2026-09-13"
     }
-   ]
+   ],
+   "archived_on": "2025-08-11"
   },
   {
    "name": "plandex-ai/plandex",
@@ -5124,7 +5287,7 @@
      "name": "QwenLM/qwen-code",
      "kind": "same job",
      "why": "Same terminal coding job with subagents, MCP and multiple model support.",
-     "stars": 31726,
+     "stars": 31728,
      "changed": "2026-12-31"
     },
     {
@@ -5167,7 +5330,8 @@
      "stars": 524,
      "changed": "2026-10-21"
     }
-   ]
+   ],
+   "archived_on": "2026-09-10"
   },
   {
    "name": "pocketbase/pocketbase",
@@ -5175,11 +5339,12 @@
    "category": "Servers, hosting and monitoring",
    "state": "archived",
    "changed": "2026-10-26",
-   "stars": 61674,
+   "stars": 61675,
    "lic": "MIT",
    "packages": [],
    "heirs": [],
-   "note": "Not stopped, only moved: [ganigeorgiev.com](https://ganigeorgiev.com/pocketbase/pocketbase)."
+   "note": "Not stopped, only moved: [ganigeorgiev.com](https://ganigeorgiev.com/pocketbase/pocketbase).",
+   "archived_on": "2026-10-26"
   },
   {
    "name": "PojavLauncherTeam/PojavLauncher",
@@ -5209,10 +5374,11 @@
      "name": "ZalithLauncher/ZalithLauncher2",
      "kind": "same job",
      "why": "Another launcher for Java Edition on Android, own code.",
-     "stars": 2549,
+     "stars": 2551,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-09-23"
   },
   {
    "name": "ponzu-cms/ponzu",
@@ -5228,14 +5394,14 @@
      "name": "directus/directus",
      "kind": "same job",
      "why": "Headless CMS with instant APIs and admin UI, TypeScript not Go.",
-     "stars": 39734,
+     "stars": 39740,
      "changed": "2026-12-28"
     },
     {
      "name": "strapi/strapi",
      "kind": "same job",
      "why": "Headless CMS with admin dashboard and JSON APIs, TypeScript stack.",
-     "stars": 73660,
+     "stars": 73662,
      "changed": "2026-12-30"
     }
    ]
@@ -5264,7 +5430,8 @@
      "stars": 1325,
      "changed": "2026-09-02"
     }
-   ]
+   ],
+   "archived_on": "2026-09-07"
   },
   {
    "name": "processing/p5.js-sound",
@@ -5287,7 +5454,7 @@
      "name": "Tonejs/Tone.js",
      "kind": "same job",
      "why": "Web Audio framework for interactive music, not tied to p5.js.",
-     "stars": 15222,
+     "stars": 15223,
      "changed": "2026-12-31"
     }
    ]
@@ -5302,7 +5469,8 @@
    "lic": "MIT",
    "packages": [],
    "heirs": [],
-   "note": "Not stopped, only moved: [code.haverbeke.berlin](https://code.haverbeke.berlin/prosemirror/prosemirror)."
+   "note": "Not stopped, only moved: [code.haverbeke.berlin](https://code.haverbeke.berlin/prosemirror/prosemirror).",
+   "archived_on": "2026-04-07"
   },
   {
    "name": "pydantic/FastUI",
@@ -5323,14 +5491,14 @@
      "name": "reflex-dev/reflex",
      "kind": "same job",
      "why": "Whole web apps written in Python only.",
-     "stars": 29128,
+     "stars": 29131,
      "changed": "2026-12-31"
     },
     {
      "name": "streamlit/streamlit",
      "kind": "same job",
      "why": "Python only UI building with scripts, not model based declarations.",
-     "stars": 47110,
+     "stars": 47111,
      "changed": "2026-12-31"
     },
     {
@@ -5340,7 +5508,8 @@
      "stars": 44450,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-06-07"
   },
   {
    "name": "python-eel/Eel",
@@ -5361,7 +5530,8 @@
      "stars": 6214,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-06-22"
   },
   {
    "name": "redpanda-data/redpanda",
@@ -5380,7 +5550,7 @@
      "name": "apache/kafka",
      "kind": "same job",
      "why": "Same Kafka API and protocol, but brokers run on the JVM.",
-     "stars": 34575,
+     "stars": 34576,
      "changed": "2026-12-31"
     },
     {
@@ -5390,7 +5560,8 @@
      "stars": 15432,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-12"
   },
   {
    "name": "redux-offline/redux-offline",
@@ -5408,10 +5579,11 @@
      "name": "TanStack/query",
      "kind": "same job",
      "why": "Keeps server data and queues changes while offline.",
-     "stars": 50941,
+     "stars": 50942,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-04-01"
   },
   {
    "name": "rengwuxian/MaterialEditText",
@@ -5430,7 +5602,8 @@
      "stars": 17519,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-03-28"
   },
   {
    "name": "reorproject/reor",
@@ -5446,7 +5619,7 @@
      "name": "siyuan-note/siyuan",
      "kind": "same job",
      "why": "Self hosted privacy first knowledge workspace with AI agents.",
-     "stars": 47921,
+     "stars": 47922,
      "changed": "2026-12-31"
     },
     {
@@ -5460,10 +5633,11 @@
      "name": "logseq/logseq",
      "kind": "same job",
      "why": "Linked local notes, AI through plugins.",
-     "stars": 46114,
+     "stars": 46116,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-07"
   },
   {
    "name": "reworkd/AgentGPT",
@@ -5479,10 +5653,11 @@
      "name": "Significant-Gravitas/AutoGPT",
      "kind": "same job",
      "why": "Builds and runs agents in a web page you host yourself.",
-     "stars": 188842,
+     "stars": 188846,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-01-28"
   },
   {
    "name": "rhasspy/piper",
@@ -5498,7 +5673,7 @@
      "name": "OHF-Voice/piper1-gpl",
      "kind": "successor",
      "why": "Named as the successor, the same C++ local neural speech engine.",
-     "stars": 6842,
+     "stars": 6844,
      "changed": "2026-12-31"
     },
     {
@@ -5515,7 +5690,8 @@
      "stars": 240,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-10-06"
   },
   {
    "name": "RightNow-AI/openfang",
@@ -5531,7 +5707,7 @@
      "name": "khoj-ai/khoj",
      "kind": "same job",
      "why": "Schedules agents, automations, and research reports for personal use.",
-     "stars": 38577,
+     "stars": 38579,
      "changed": "2026-12-20"
     },
     {
@@ -5541,7 +5717,8 @@
      "stars": 10657,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-12-22"
   },
   {
    "name": "ROCm/legacy-rocm-build",
@@ -5560,7 +5737,8 @@
      "stars": 1523,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-10-19"
   },
   {
    "name": "RooCodeInc/Roo-Code",
@@ -5593,7 +5771,8 @@
      "stars": 36760,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-05-15"
   },
   {
    "name": "RyotaUshio/obsidian-pdf-plus",
@@ -5601,7 +5780,7 @@
    "category": "Documents and notes",
    "state": "quiet",
    "changed": "2025-08-30",
-   "stars": 2592,
+   "stars": 2593,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -5628,7 +5807,7 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Contains the BLIP models, ready to run and train.",
-     "stars": 170544,
+     "stars": 170551,
      "changed": "2026-12-31"
     },
     {
@@ -5638,7 +5817,8 @@
      "stars": 14347,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-03"
   },
   {
    "name": "salesforce/LAVIS",
@@ -5656,7 +5836,7 @@
      "name": "huggingface/transformers",
      "kind": "same job",
      "why": "Offers vision language models and inference tooling in Python.",
-     "stars": 170544,
+     "stars": 170551,
      "changed": "2026-12-31"
     },
     {
@@ -5666,7 +5846,8 @@
      "stars": 14347,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-09-18"
   },
   {
    "name": "Sanster/IOPaint",
@@ -5674,7 +5855,7 @@
    "category": "Audio, video and images",
    "state": "archived",
    "changed": "2025-04-29",
-   "stars": 23266,
+   "stars": 23265,
    "lic": "Apache-2.0",
    "packages": [
     "pypi:iopaint"
@@ -5684,10 +5865,11 @@
      "name": "Comfy-Org/ComfyUI",
      "kind": "same job",
      "why": "Uses current inpainting models in ComfyUI, with more setup needed.",
-     "stars": 154057,
+     "stars": 154060,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-08-13"
   },
   {
    "name": "sdelements/lets-chat",
@@ -5722,7 +5904,8 @@
      "stars": 46937,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-12-01"
   },
   {
    "name": "selectize/selectize.js",
@@ -5758,7 +5941,8 @@
      "stars": 25887,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2026-04-18"
   },
   {
    "name": "serge-chat/serge",
@@ -5776,7 +5960,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat UI you host for local models, in Docker, built with Svelte.",
-     "stars": 162576,
+     "stars": 162581,
      "changed": "2026-12-30"
     },
     {
@@ -5786,7 +5970,8 @@
      "stars": 47777,
      "changed": "2026-08-17"
     }
-   ]
+   ],
+   "archived_on": "2026-07-20"
   },
   {
    "name": "shoelace-style/shoelace",
@@ -5821,7 +6006,8 @@
      "stars": 396,
      "changed": "2026-12-20"
     }
-   ]
+   ],
+   "archived_on": "2026-05-14"
   },
   {
    "name": "Shopify/draggable",
@@ -5846,7 +6032,7 @@
      "name": "clauderic/dnd-kit",
      "kind": "same job",
      "why": "Drag and drop toolkit, mostly used with React.",
-     "stars": 18274,
+     "stars": 18275,
      "changed": "2026-12-21"
     },
     {
@@ -5856,7 +6042,8 @@
      "stars": 31204,
      "changed": "2026-03-24"
     }
-   ]
+   ],
+   "archived_on": "2026-10-01"
   },
   {
    "name": "Shopify/polaris-react-archive",
@@ -5868,7 +6055,8 @@
    "lic": "NOASSERTION",
    "packages": [],
    "heirs": [],
-   "note": "Deprecated by Shopify, no React version follows."
+   "note": "Deprecated by Shopify, no React version follows.",
+   "archived_on": "2026-09-11"
   },
   {
    "name": "shuttle-hq/shuttle",
@@ -5884,10 +6072,11 @@
      "name": "coollabsio/coolify",
      "kind": "same job",
      "why": "Deploys apps and databases to your own server, in any language.",
-     "stars": 68868,
+     "stars": 68871,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-04-25"
   },
   {
    "name": "siddharthvaddem/openscreen",
@@ -5903,10 +6092,11 @@
      "name": "getopenscreen/openscreen",
      "kind": "successor",
      "why": "Named as the successor, same TypeScript demo recorder and editor.",
-     "stars": 10302,
+     "stars": 10303,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-10-17"
   },
   {
    "name": "siglens/siglens",
@@ -5924,7 +6114,7 @@
      "name": "SigNoz/signoz",
      "kind": "same job",
      "why": "OpenTelemetry native logs, metrics and traces, but a different stack.",
-     "stars": 32924,
+     "stars": 32926,
      "changed": "2026-12-31"
     },
     {
@@ -5941,7 +6131,8 @@
      "stars": 10200,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-03-12"
   },
   {
    "name": "simov/markdown-viewer",
@@ -6005,7 +6196,7 @@
      "kind": "same job",
      "why": "Watches hosts and flows, but has no topology map.",
      "stars": 8445,
-     "changed": "2026-12-30"
+     "changed": "2026-12-31"
     },
     {
      "name": "cilium/hubble",
@@ -6047,7 +6238,8 @@
      "stars": 31626,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-02-04"
   },
   {
    "name": "solana-labs/solana",
@@ -6066,7 +6258,8 @@
      "stars": 2029,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2025-01-22"
   },
   {
    "name": "songquanpeng/message-pusher",
@@ -6085,14 +6278,14 @@
      "name": "binwiederhier/ntfy",
      "kind": "same job",
      "why": "Push server you host yourself, with an HTTP API and many clients.",
-     "stars": 36477,
+     "stars": 36480,
      "changed": "2026-12-30"
     },
     {
      "name": "gotify/server",
      "kind": "same job",
      "why": "Server you host yourself, pushing messages to apps over WebSocket.",
-     "stars": 16658,
+     "stars": 16659,
      "changed": "2026-12-26"
     },
     {
@@ -6131,7 +6324,8 @@
      "stars": 635,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-07-17"
   },
   {
    "name": "spring-attic/spring-authorization-server",
@@ -6154,10 +6348,11 @@
      "name": "keycloak/keycloak",
      "kind": "same job",
      "why": "A finished identity server that runs on its own.",
-     "stars": 38827,
+     "stars": 38829,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-08-26"
   },
   {
    "name": "sqlpad/sqlpad",
@@ -6175,17 +6370,18 @@
      "name": "apache/superset",
      "kind": "same job",
      "why": "Web SQL editor and dashboarding across many databases.",
-     "stars": 76157,
+     "stars": 76158,
      "changed": "2026-12-31"
     },
     {
      "name": "metabase/metabase",
      "kind": "same job",
      "why": "Web BI tool for querying databases and building charts.",
-     "stars": 51193,
+     "stars": 51194,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-08-23"
   },
   {
    "name": "StackExchange/blackbox",
@@ -6209,9 +6405,10 @@
      "kind": "same job",
      "why": "Manages secrets in git with a different format and GPG support.",
      "stars": 24198,
-     "changed": "2026-12-30"
+     "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-11-05"
   },
   {
    "name": "steipete/Aspects",
@@ -6222,7 +6419,8 @@
    "stars": 8404,
    "lic": "MIT",
    "packages": [],
-   "heirs": []
+   "heirs": [],
+   "archived_on": "2025-12-27"
   },
   {
    "name": "stitchesjs/stitches",
@@ -6255,7 +6453,8 @@
      "stars": 12364,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-04-25"
   },
   {
    "name": "supertone-oss-archive/supertonic",
@@ -6274,7 +6473,8 @@
      "stars": 17050,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-09-09"
   },
   {
    "name": "TabbyML/tabby",
@@ -6309,7 +6509,8 @@
      "stars": 3733,
      "changed": "2026-12-02"
     }
-   ]
+   ],
+   "archived_on": "2026-12-09"
   },
   {
    "name": "tambo-ai/tambo",
@@ -6328,7 +6529,7 @@
      "name": "CopilotKit/CopilotKit",
      "kind": "same job",
      "why": "React generative UI for agents with a different API.",
-     "stars": 39477,
+     "stars": 39478,
      "changed": "2026-12-31"
     },
     {
@@ -6338,7 +6539,8 @@
      "stars": 20631,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-12-22"
   },
   {
    "name": "taoshihan1991/goflylivechat",
@@ -6354,7 +6556,7 @@
      "name": "chatwoot/chatwoot",
      "kind": "same job",
      "why": "Live chat and support desk across channels, written in Ruby, not Go.",
-     "stars": 42137,
+     "stars": 42139,
      "changed": "2026-12-30"
     },
     {
@@ -6390,7 +6592,8 @@
      "stars": 4952,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2025-08-13"
   },
   {
    "name": "TechEmpower/FrameworkBenchmarks",
@@ -6411,7 +6614,8 @@
      "stars": 7104,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-24"
   },
   {
    "name": "tenable/terrascan",
@@ -6446,7 +6650,8 @@
      "stars": 3330,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2025-11-20"
   },
   {
    "name": "Tencent/wepy",
@@ -6469,10 +6674,11 @@
      "name": "NervJS/taro",
      "kind": "same job",
      "why": "Mini program framework using React or Vue, not just Vue style.",
-     "stars": 37787,
+     "stars": 37789,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-18"
   },
   {
    "name": "tensorflow/rust",
@@ -6507,7 +6713,8 @@
      "stars": 5542,
      "changed": "2026-12-22"
     }
-   ]
+   ],
+   "archived_on": "2026-03-17"
   },
   {
    "name": "tensorzero/tensorzero",
@@ -6526,17 +6733,18 @@
      "name": "langfuse/langfuse",
      "kind": "same job",
      "why": "Gateway, observability, evals and prompt management in one platform.",
-     "stars": 39253,
+     "stars": 39254,
      "changed": "2026-12-31"
     },
     {
      "name": "mlflow/mlflow",
      "kind": "same job",
      "why": "Debug, evaluate, monitor and optimize LLM apps in one platform.",
-     "stars": 30916,
+     "stars": 30918,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-06-12"
   },
   {
    "name": "testing-library/testing-playground",
@@ -6563,7 +6771,7 @@
      "name": "filamentphp/filament",
      "kind": "same job",
      "why": "Laravel admin framework with CRUD resources.",
-     "stars": 32816,
+     "stars": 32818,
      "changed": "2026-12-31"
     },
     {
@@ -6580,7 +6788,8 @@
      "stars": 4792,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-02-07"
   },
   {
    "name": "timarney/react-app-rewired",
@@ -6598,10 +6807,11 @@
      "name": "vitejs/vite",
      "kind": "same job",
      "why": "Create React App itself is retired, most projects move here.",
-     "stars": 85180,
+     "stars": 85181,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-11-19"
   },
   {
    "name": "timescale/pgai",
@@ -6619,10 +6829,11 @@
      "name": "pgvector/pgvector",
      "kind": "same job",
      "why": "Stores and searches the vectors, you compute them yourself.",
-     "stars": 24161,
+     "stars": 24160,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-05-27"
   },
   {
    "name": "transformerlab/transformerlab-app",
@@ -6640,7 +6851,7 @@
      "name": "hiyouga/LlamaFactory",
      "kind": "same job",
      "why": "Trains, tests and chats with models in a web page.",
-     "stars": 76758,
+     "stars": 76757,
      "changed": "2026-12-31"
     },
     {
@@ -6650,7 +6861,8 @@
      "stars": 12838,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-12-13"
   },
   {
    "name": "transitive-bullshit/agentic",
@@ -6679,7 +6891,8 @@
      "stars": 3296,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-02-11"
   },
   {
    "name": "triggerdotdev/jsonhero-web",
@@ -6727,7 +6940,8 @@
      "changed": "2026-11-14"
     }
    ],
-   "note": "Node has its own `node:sqlite` module now."
+   "note": "Node has its own `node:sqlite` module now.",
+   "archived_on": "2026-07-01"
   },
   {
    "name": "vanna-ai/vanna",
@@ -6735,7 +6949,7 @@
    "category": "Data and databases",
    "state": "archived",
    "changed": "2026-02-02",
-   "stars": 23760,
+   "stars": 23759,
    "lic": "MIT",
    "packages": [
     "pypi:vanna"
@@ -6762,7 +6976,8 @@
      "stars": 7383,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-03-29"
   },
   {
    "name": "vercel/hyper",
@@ -6770,7 +6985,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2026-11-04",
-   "stars": 44702,
+   "stars": 44703,
    "lic": "MIT",
    "packages": [],
    "heirs": [
@@ -6795,7 +7010,8 @@
      "stars": 30182,
      "changed": "2026-12-28"
     }
-   ]
+   ],
+   "archived_on": "2026-11-04"
   },
   {
    "name": "versotile-org/verso",
@@ -6811,10 +7027,11 @@
      "name": "servo/servo",
      "kind": "same job",
      "why": "The engine itself, with a small example browser.",
-     "stars": 39301,
+     "stars": 39304,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2025-10-08"
   },
   {
    "name": "vmware-tanzu/kubeapps",
@@ -6842,7 +7059,8 @@
      "stars": 5881,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2026-01-13"
   },
   {
    "name": "volatilityfoundation/volatility",
@@ -6861,7 +7079,8 @@
      "stars": 4735,
      "changed": "2026-12-29"
     }
-   ]
+   ],
+   "archived_on": "2025-05-16"
   },
   {
    "name": "VulcanJS/Vulcan",
@@ -6880,7 +7099,8 @@
      "stars": 44776,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-07-22"
   },
   {
    "name": "weaveworks/grafanalib",
@@ -6917,7 +7137,7 @@
      "name": "open-webui/open-webui",
      "kind": "same job",
      "why": "Chat UI with RAG over documents, self-hosted, many models.",
-     "stars": 162576,
+     "stars": 162581,
      "changed": "2026-12-30"
     },
     {
@@ -6931,10 +7151,11 @@
      "name": "infiniflow/ragflow",
      "kind": "same job",
      "why": "Chat over your documents, strong at reading PDFs.",
-     "stars": 97406,
+     "stars": 97414,
      "changed": "2026-12-31"
     }
-   ]
+   ],
+   "archived_on": "2026-06-08"
   },
   {
    "name": "web3/web3.js",
@@ -6942,7 +7163,7 @@
    "category": "Developer tools",
    "state": "archived",
    "changed": "2025-03-05",
-   "stars": 19873,
+   "stars": 19874,
    "lic": "NOASSERTION",
    "packages": [
     "npm:web3",
@@ -6963,7 +7184,8 @@
      "stars": 8733,
      "changed": "2026-12-19"
     }
-   ]
+   ],
+   "archived_on": "2025-03-05"
   },
   {
    "name": "welldone-software/why-did-you-render",
@@ -6984,7 +7206,8 @@
      "stars": 21883,
      "changed": "2026-12-11"
     }
-   ]
+   ],
+   "archived_on": "2026-11-27"
   },
   {
    "name": "Whisky-App/Whisky",
@@ -7010,7 +7233,8 @@
      "stars": 2587,
      "changed": "2026-12-30"
     }
-   ]
+   ],
+   "archived_on": "2025-05-11"
   },
   {
    "name": "wsdjeg/SpaceVim",
@@ -7026,7 +7250,7 @@
      "name": "LazyVim/LazyVim",
      "kind": "same job",
      "why": "Ready setup for Neovim with extras to switch on.",
-     "stars": 28127,
+     "stars": 28126,
      "changed": "2026-12-26"
     },
     {
@@ -7036,7 +7260,8 @@
      "stars": 14505,
      "changed": "2026-12-23"
     }
-   ]
+   ],
+   "archived_on": "2025-02-20"
   },
   {
    "name": "YoRyan/mailrise",
@@ -7054,7 +7279,7 @@
      "name": "binwiederhier/ntfy",
      "kind": "same job",
      "why": "Mail server built in turns incoming mail into push messages.",
-     "stars": 36477,
+     "stars": 36480,
      "changed": "2026-12-30"
     }
    ]
@@ -7065,7 +7290,7 @@
    "category": "Servers, hosting and monitoring",
    "state": "archived",
    "changed": "2026-07-19",
-   "stars": 5499,
+   "stars": 5498,
    "lic": "NOASSERTION",
    "packages": [
     "docker:electriccoinco/zcashd"
@@ -7078,7 +7303,8 @@
      "stars": 650,
      "changed": "2026-12-24"
     }
-   ]
+   ],
+   "archived_on": "2026-07-19"
   },
   {
    "name": "zedeus/nitter",
@@ -7090,7 +7316,8 @@
    "lic": "AGPL-3.0",
    "packages": [],
    "heirs": [],
-   "note": "Archived after legal letters from X Corp. in August 2026."
+   "note": "Archived after legal letters from X Corp. in August 2026.",
+   "archived_on": "2026-10-09"
   },
   {
    "name": "zincsearch/zincsearch",
@@ -7115,7 +7342,7 @@
      "name": "meilisearch/meilisearch",
      "kind": "same job",
      "why": "Lightweight search API for apps, not compatible with Elasticsearch.",
-     "stars": 60382,
+     "stars": 60383,
      "changed": "2026-12-29"
     },
     {
@@ -7125,7 +7352,8 @@
      "stars": 27310,
      "changed": "2026-12-14"
     }
-   ]
+   ],
+   "archived_on": "2026-11-24"
   }
  ]
 }
