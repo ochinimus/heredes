@@ -1,0 +1,22 @@
+name: weekly
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 refresh.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: python3 tests/test_heredes.py && python3 tests/test_refresh.py
+      - run: |
+          git config user.name ochinimus
+          git config user.email 192457286+ochinimus@users.noreply.github.com
+          git add heredes.json README.md
+          git diff --cached --quiet || git commit -m "Weekly check"
+          git push
