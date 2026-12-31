@@ -1,0 +1,7131 @@
+{
+ "about": "Popular open source projects that are archived or quiet, and the living ones to switch to. https://github.com/ochinimus/heredes",
+ "checked": "2026-12-31",
+ "start": [
+  "minio/minio",
+  "kubernetes/ingress-nginx",
+  "containrrr/watchtower",
+  "localstack/localstack",
+  "FlowiseAI/Flowise",
+  "maybe-finance/maybe",
+  "atlassian/react-beautiful-dnd",
+  "google/zx",
+  "vercel/hyper",
+  "GoogleContainerTools/kaniko",
+  "filebrowser/filebrowser",
+  "rhasspy/piper",
+  "microsoft/autogen",
+  "web3/web3.js"
+ ],
+ "projects": [
+  {
+   "name": "21st-dev/1code",
+   "what": "Runs Claude Code and Codex agents in isolated worktrees from a desktop or web client.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-03-06",
+   "stars": 5543,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "siteboon/claudecodeui",
+     "kind": "same job",
+     "why": "Web GUI to run Claude Code and Codex sessions on projects.",
+     "stars": 15179,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "winfunc/opcode",
+     "kind": "same job",
+     "why": "Desktop GUI for managing Claude Code sessions and agents.",
+     "stars": 22497,
+     "changed": "2026-11-06"
+    },
+    {
+     "name": "OpenSource03/harnss",
+     "kind": "same job",
+     "why": "Desktop client running Claude Code and Codex side by side.",
+     "stars": 402,
+     "changed": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "501351981/vue-office",
+   "what": "Previews Word, Excel, PDF and PowerPoint files in web apps.",
+   "category": "Documents and notes",
+   "state": "quiet",
+   "changed": "2025-10-09",
+   "stars": 5764,
+   "lic": "MIT",
+   "packages": [
+    "npm:@vue-office/docx",
+    "npm:@vue-office/excel",
+    "npm:@vue-office/pdf",
+    "npm:@vue-office/pptx",
+    "npm:vue-office"
+   ],
+   "heirs": [
+    {
+     "name": "flyfish-dev/file-viewer",
+     "kind": "same job",
+     "why": "Previews Office, PDF and many formats in Vue, React, Svelte.",
+     "stars": 3381,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "sweetwisdom/onlyoffice-web-local",
+     "kind": "same job",
+     "why": "Office preview and editing in Vue.",
+     "stars": 390,
+     "changed": "2026-09-23"
+    }
+   ]
+  },
+  {
+   "name": "aceberg/WatchYourLAN",
+   "what": "Scans local networks for hosts and tracks their online history.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-09-10",
+   "stars": 7687,
+   "lic": "MIT",
+   "packages": [
+    "docker:aceberg/watchyourlan"
+   ],
+   "heirs": [
+    {
+     "name": "netalertx/NetAlertX",
+     "kind": "same job",
+     "why": "Finds devices on the network, keeps history, sends alerts.",
+     "stars": 7574,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "AgentOps-AI/tokencost",
+   "what": "Estimates token counts and USD costs for prompts across many LLM APIs.",
+   "category": "AI and language models",
+   "state": "quiet",
+   "changed": "2025-09-05",
+   "stars": 2008,
+   "lic": "MIT",
+   "packages": [
+    "pypi:tokencost"
+   ],
+   "heirs": [
+    {
+     "name": "BerriAI/litellm",
+     "kind": "same job",
+     "why": "Its price table and cost functions cover the same models.",
+     "stars": 66459,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "agmmnn/tauri-controls",
+   "what": "Draws native-looking window buttons for Tauri 2 apps in four web frameworks.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-02-27",
+   "stars": 973,
+   "lic": "MIT",
+   "packages": [
+    "npm:tauri-controls"
+   ],
+   "heirs": []
+  },
+  {
+   "name": "ai-shifu/ChatALL",
+   "what": "Sends one prompt to many AI chatbots and compares answers.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-10-25",
+   "stars": 16486,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "chathub-dev/chathub",
+     "kind": "same job",
+     "why": "Browser extension comparing multiple chatbots in one interface.",
+     "stars": 10660,
+     "changed": "2026-10-20"
+    },
+    {
+     "name": "hqzqaq/chatAllAI2",
+     "kind": "same job",
+     "why": "Electron desktop app querying many AI models side by side.",
+     "stars": 78,
+     "changed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "name": "airweave-ai/airweave",
+   "what": "Connects apps and databases so AI agents search synced context.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-06-05",
+   "stars": 6539,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "onyx-dot-app/onyx",
+     "kind": "same job",
+     "why": "Search and chat over connected apps, self-hosted.",
+     "stars": 33977,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "run-llama/llama_index",
+     "kind": "same job",
+     "why": "Library with connectors, you build the sync yourself.",
+     "stars": 53418,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "ajnart/homarr",
+   "what": "Provides a customizable dashboard to manage and access self-hosted apps and Docker containers.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-06-01",
+   "stars": 7178,
+   "lic": "MIT",
+   "packages": [
+    "docker:ajnart/homarr",
+    "docker:ghcr.io/ajnart/homarr"
+   ],
+   "heirs": [
+    {
+     "name": "homarr-labs/homarr",
+     "kind": "successor",
+     "why": "Named in the README as the official continuation with the same dashboard.",
+     "stars": 5651,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "gethomepage/homepage",
+     "kind": "same job",
+     "why": "Customizable homepage dashboard with Docker and service API integrations.",
+     "stars": 34346,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "lissy93/dashy",
+     "kind": "same job",
+     "why": "Self-hostable personal dashboard with status checks, widgets and UI editor.",
+     "stars": 27335,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "aksakalli/gtop",
+   "what": "Shows a live system monitoring dashboard in the terminal.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-11-06",
+   "stars": 9923,
+   "lic": "MIT",
+   "packages": [
+    "npm:gtop"
+   ],
+   "heirs": [
+    {
+     "name": "aristocratos/btop",
+     "kind": "same job",
+     "why": "Same terminal resource dashboard for developers and sysadmins.",
+     "stars": 35917,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "ClementTsang/bottom",
+     "kind": "same job",
+     "why": "Cross-platform terminal system monitor with graphs like the original.",
+     "stars": 14490,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "htop-dev/htop",
+     "kind": "same job",
+     "why": "Interactive process viewer, less of a dashboard.",
+     "stars": 8540,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "albumentations-team/albumentations",
+   "what": "Augments images for deep learning and computer vision training.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2026-12-07",
+   "stars": 15289,
+   "lic": "MIT",
+   "packages": [
+    "pypi:albumentationsx"
+   ],
+   "heirs": [
+    {
+     "name": "albumentations-team/AlbumentationsX",
+     "kind": "successor",
+     "why": "The same team goes on here, free under AGPL or with a paid licence.",
+     "stars": 617,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "alephjs/aleph.js",
+   "what": "Builds Deno web apps with React and server-side rendering.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-07-06",
+   "stars": 5166,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "alexfoxy/lax.js",
+   "what": "Animates page elements smoothly as the user scrolls.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-05-21",
+   "stars": 10443,
+   "lic": "MIT",
+   "packages": [
+    "npm:lax.js"
+   ],
+   "heirs": [
+    {
+     "name": "janpaepke/ScrollMagic",
+     "kind": "same job",
+     "why": "Scroll-driven animation library, heavier but widely used.",
+     "stars": 14965,
+     "changed": "2026-12-21"
+    },
+    {
+     "name": "locomotivemtl/locomotive-scroll",
+     "kind": "same job",
+     "why": "Smooth scrolling with parallax, but opinionated and heavier.",
+     "stars": 8911,
+     "changed": "2026-12-12"
+    },
+    {
+     "name": "darkroomengineering/lenis",
+     "kind": "same job",
+     "why": "Smooth scrolling to build your own effects on.",
+     "stars": 18112,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "alibaba/fastjson",
+   "what": "Converts Java objects to and from JSON for server and Android developers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-07-29",
+   "stars": 25524,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "alibaba/fastjson2",
+     "kind": "successor",
+     "why": "Official upgrade path from the same maker, faster and more secure.",
+     "stars": 4442,
+     "changed": "2026-12-22"
+    },
+    {
+     "name": "google/gson",
+     "kind": "same job",
+     "why": "Google's JSON library for Java.",
+     "stars": 24244,
+     "changed": "2026-12-15"
+    },
+    {
+     "name": "FasterXML/jackson-databind",
+     "kind": "same job",
+     "why": "Standard Java JSON data-binding library for object conversion.",
+     "stars": 3756,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "alteryx/featuretools",
+   "what": "Generates machine learning features automatically from multi-table datasets.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-12-08",
+   "stars": 7696,
+   "lic": "BSD-3-Clause",
+   "packages": [
+    "pypi:featuretools"
+   ],
+   "heirs": [
+    {
+     "name": "blue-yonder/tsfresh",
+     "kind": "same job",
+     "why": "Features from time series, not from related tables.",
+     "stars": 9516,
+     "changed": "2026-12-20"
+    },
+    {
+     "name": "feature-engine/feature_engine",
+     "kind": "same job",
+     "why": "Features from single tables, scikit-learn style.",
+     "stars": 2306,
+     "changed": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "AnswerDotAI/nbdev",
+   "what": "Turns Jupyter notebooks into documented Python libraries and websites.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-12-24",
+   "stars": 5314,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:nbdev"
+   ],
+   "heirs": [
+    {
+     "name": "quarto-dev/quarto-cli",
+     "kind": "same job",
+     "why": "Turns notebooks into documentation and sites, no packages.",
+     "stars": 6323,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "marimo-team/marimo",
+     "kind": "same job",
+     "why": "Notebooks that are plain Python files you can import.",
+     "stars": 24106,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "AntonOsika/gpt-engineer",
+   "what": "Turns plain-English software descriptions into AI-written, runnable code.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-05-14",
+   "stars": 54884,
+   "lic": "MIT",
+   "packages": [
+    "pypi:gpt-engineer",
+    "repo:gpt-engineer-org/gpt-engineer"
+   ],
+   "heirs": [
+    {
+     "name": "Aider-AI/aider",
+     "kind": "same job",
+     "why": "Edits code in the terminal and commits every change.",
+     "stars": 50657,
+     "changed": "2026-05-22"
+    }
+   ]
+  },
+  {
+   "name": "arthenica/ffmpeg-kit",
+   "what": "Runs FFmpeg and FFprobe commands inside mobile and desktop apps.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2026-07-02",
+   "stars": 5859,
+   "lic": "LGPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "arthenica/ffmpeg-kit-next",
+     "kind": "successor",
+     "why": "Original author's continuation with the same API, more platforms, source only.",
+     "stars": 231,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "sk3llo/ffmpeg_kit_flutter",
+     "kind": "fork",
+     "why": "Flutter fork updated for Android V2 bindings and Flutter 3+.",
+     "stars": 185,
+     "changed": "2026-12-24"
+    },
+    {
+     "name": "akashskypatel/ffmpeg-kit-extended",
+     "kind": "same job",
+     "why": "Plugin for Flutter and React Native that runs FFmpeg, FFprobe and FFplay.",
+     "stars": 69,
+     "changed": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "name": "astral-sh/rye",
+   "what": "Manages Python installations, projects, dependencies and virtualenvs for Python developers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-02-05",
+   "stars": 14154,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "astral-sh/uv",
+     "kind": "successor",
+     "why": "Same team names it successor, replacing Rye's whole workflow.",
+     "stars": 94102,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "atlassian/react-beautiful-dnd",
+   "what": "Provides accessible drag-and-drop list reordering for React applications.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-08-18",
+   "stars": 33845,
+   "lic": "NOASSERTION",
+   "packages": [
+    "npm:react-beautiful-dnd"
+   ],
+   "heirs": [
+    {
+     "name": "hello-pangea/dnd",
+     "kind": "fork",
+     "why": "The same API for current React, replace the import.",
+     "stars": 4060,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "atlassian/pragmatic-drag-and-drop",
+     "kind": "same job",
+     "why": "Atlassian's own successor, a different API.",
+     "stars": 12810,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "clauderic/dnd-kit",
+     "kind": "same job",
+     "why": "Different React toolkit with sortable lists and drag and drop interfaces.",
+     "stars": 18274,
+     "changed": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "name": "AutoGPTQ/AutoGPTQ",
+   "what": "Compresses large language models to 4-bit for faster, cheaper inference.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-04-11",
+   "stars": 5063,
+   "lic": "MIT",
+   "packages": [
+    "pypi:auto-gptq",
+    "repo:panqiwei/autogptq"
+   ],
+   "heirs": [
+    {
+     "name": "ModelCloud/GPTQModel",
+     "kind": "successor",
+     "why": "Named in the README as the successor, same quantization job, more hardware.",
+     "stars": 1327,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "intel/neural-compressor",
+     "kind": "same job",
+     "why": "Broader quantization toolkit with a different API, not a simple swap.",
+     "stars": 2750,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "autokitteh/autokitteh",
+   "what": "Lets developers build durable, code-based workflow automation with built-in integrations.",
+   "category": "Automation and scraping",
+   "state": "archived",
+   "changed": "2026-05-14",
+   "stars": 1139,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "temporalio/temporal",
+     "kind": "same job",
+     "why": "Workflows in code that survive crashes, and you run the server.",
+     "stars": 25362,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "windmill-labs/windmill",
+     "kind": "same job",
+     "why": "Scripts in Python, TypeScript and more as workflows and small apps.",
+     "stars": 19318,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "avgupta456/github-trends",
+   "what": "Generates GitHub profile README cards showing lines of code by language.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-01-25",
+   "stars": 15890,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "anuraghazra/github-readme-stats",
+     "kind": "successor",
+     "why": "Named as successor, shows stats and top languages, not lines of code.",
+     "stars": 79838,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "Pranesh-2005/github-readme-stats-fast",
+     "kind": "fork",
+     "why": "Based on github-readme-stats, same card style and URL usage.",
+     "stars": 324,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "vn7n24fzkq/github-profile-summary-cards",
+     "kind": "same job",
+     "why": "Profile summary cards with language stats, using the same embed workflow.",
+     "stars": 3725,
+     "changed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "name": "aws/aws-sdk-go",
+   "what": "Lets Go developers call AWS services like S3 from their programs.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-07-31",
+   "stars": 8651,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "aws/aws-sdk-go-v2",
+     "kind": "successor",
+     "why": "Official AWS replacement with the same services and a new API.",
+     "stars": 3704,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "aws/aws-sdk-js",
+   "what": "Lets JavaScript developers call AWS services from Node.js and browsers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-12-09",
+   "stars": 7597,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:aws-sdk"
+   ],
+   "heirs": [
+    {
+     "name": "aws/aws-sdk-js-v3",
+     "kind": "successor",
+     "why": "Official replacement, split into one package per service.",
+     "stars": 3691,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "BartoszCichecki/LenovoLegionToolkit",
+   "what": "Replaces Lenovo Vantage to control power, battery, display, and keyboard on Legion laptops.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-07-24",
+   "stars": 7499,
+   "lic": "GPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "LenovoLegionToolkit-Team/LenovoLegionToolkit",
+     "kind": "successor",
+     "why": "Same C# Windows app and features, now run by a new team.",
+     "stars": 2974,
+     "changed": "2026-12-25"
+    },
+    {
+     "name": "johnfanv2/LenovoLegionLinux",
+     "kind": "same job",
+     "why": "Same job for Linux machines, a separate project.",
+     "stars": 3669,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "base/node",
+   "what": "Runs a Base L2 node with execution and consensus clients via Docker.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-09-08",
+   "stars": 68199,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "base/base",
+     "kind": "successor",
+     "why": "Named in the old repository as the official replacement.",
+     "stars": 960,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "bcakmakoglu/vue-flow",
+   "what": "Builds customizable node-and-edge flowchart diagrams in Vue 3 applications.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-11-17",
+   "stars": 6921,
+   "lic": "MIT",
+   "packages": [
+    "npm:@vue-flow/core"
+   ],
+   "heirs": [
+    {
+     "name": "xyflow/xyflow",
+     "kind": "successor",
+     "why": "Vue Flow goes on here, together with React Flow.",
+     "stars": 39558,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "benbusby/whoogle-search",
+   "what": "Runs a self-hosted private search page that shows Google results without ads or tracking.",
+   "category": "Automation and scraping",
+   "state": "archived",
+   "changed": "2026-08-14",
+   "stars": 11537,
+   "lic": "MIT",
+   "packages": [
+    "docker:benbusby/whoogle-search",
+    "pypi:whoogle-search"
+   ],
+   "heirs": [
+    {
+     "name": "searxng/searxng",
+     "kind": "same job",
+     "why": "Self hosted private metasearch that combines many engines, not only Google.",
+     "stars": 41002,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "bepass-org/oblivion-desktop",
+   "what": "Connects Windows, Mac and Linux users to Cloudflare WARP for private internet access.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-12-19",
+   "stars": 8355,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "UnboundTechCo/defyxVPN",
+     "kind": "successor",
+     "why": "Named as the successor, a free VPN app for the same platforms.",
+     "stars": 1048,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "GeorgeXie2333/usque-app",
+     "kind": "same job",
+     "why": "Unofficial WARP client for the same desktop platforms, with system VPN.",
+     "stars": 2436,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "BewlyBewly/BewlyBewly",
+   "what": "Redesigns Bilibili's homepage interface for a cleaner browsing experience.",
+   "category": "Browser extensions",
+   "state": "archived",
+   "changed": "2025-02-26",
+   "stars": 8709,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "keleus/BewlyCat",
+     "kind": "fork",
+     "why": "A community fork that carries on BewlyBewly.",
+     "stars": 4938,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "the1812/Bilibili-Evolved",
+     "kind": "same job",
+     "why": "A broader userscript suite for Bilibili, beyond the homepage alone.",
+     "stars": 31535,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "blitz-js/blitz",
+   "what": "Builds Next.js apps with a zero-API data layer and auth.",
+   "category": "Developer tools",
+   "state": "quiet",
+   "changed": "2025-11-21",
+   "stars": 14107,
+   "lic": "MIT",
+   "packages": [
+    "npm:blitz"
+   ],
+   "heirs": [
+    {
+     "name": "wasp-lang/wasp",
+     "kind": "same job",
+     "why": "A React full stack with sign in and typed server calls.",
+     "stars": 18855,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "payloadcms/payload",
+     "kind": "same job",
+     "why": "Fullstack Next.js backend with auth and admin, but different data model.",
+     "stars": 46423,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "blueimp/jQuery-File-Upload",
+   "what": "Adds drag-and-drop file uploads with progress, previews and resumable chunks to jQuery apps.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-04-08",
+   "stars": 30654,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "transloadit/uppy",
+     "kind": "same job",
+     "why": "Modern JavaScript uploader with drag and drop, progress, previews and resumable uploads.",
+     "stars": 31141,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "pqina/filepond",
+     "kind": "same job",
+     "why": "Framework independent JavaScript uploader with previews, validation and progress.",
+     "stars": 16405,
+     "changed": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "bootstrap-email/bootstrap-email",
+   "what": "Compiles Bootstrap-style HTML into responsive, consistent HTML emails for developers.",
+   "category": "Messages, mail and chat",
+   "state": "quiet",
+   "changed": "2025-12-19",
+   "stars": 1214,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "mjmlio/mjml",
+     "kind": "same job",
+     "why": "Different markup, but same responsive email compilation job.",
+     "stars": 18333,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "foundation/inky",
+     "kind": "same job",
+     "why": "Converts simple HTML into responsive HTML ready for email.",
+     "stars": 713,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "BuilderIO/figma-html",
+   "what": "Converts websites into editable Figma designs for designers and developers.",
+   "category": "Web and interface parts",
+   "state": "quiet",
+   "changed": "2025-08-19",
+   "stars": 3732,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "BurntSushi/xsv",
+   "what": "Indexes, slices, analyzes, splits and joins CSV files from the command line.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2025-04-24",
+   "stars": 10819,
+   "lic": "Unlicense",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "dathere/qsv",
+     "kind": "successor",
+     "why": "Named in the README, a Rust CSV toolkit with mostly matching commands.",
+     "stars": 3942,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "medialab/xan",
+     "kind": "same job",
+     "why": "Rust CSV command line toolkit with slicing, joining and analysis.",
+     "stars": 4603,
+     "changed": "2026-12-18"
+    },
+    {
+     "name": "johnkerl/miller",
+     "kind": "same job",
+     "why": "Go CLI for CSV/TSV cut, join, sort and analysis.",
+     "stars": 10081,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "bytebot-ai/bytebot",
+   "what": "Lets an AI control a virtual Linux desktop to complete computer tasks from natural language.",
+   "category": "Automation and scraping",
+   "state": "archived",
+   "changed": "2025-09-12",
+   "stars": 11089,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:bytebot-ai/bytebot"
+   ],
+   "heirs": [
+    {
+     "name": "trycua/cua",
+     "kind": "same job",
+     "why": "Sandboxes across operating systems and computer use drivers for AI agents.",
+     "stars": 37484,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "NVIDIA/NOCA",
+     "kind": "same job",
+     "why": "Computer use agent on isolated machines, controlling desktop and browser.",
+     "stars": 15087,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "OthersideAI/self-operating-computer",
+     "kind": "same job",
+     "why": "Screenshot based agent that controls the desktop with mouse and keyboard.",
+     "stars": 10343,
+     "changed": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "name": "bytedance/monolith",
+   "what": "Trains large-scale recommendation models with embeddings and real-time updates.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-10-13",
+   "stars": 9279,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "shenweichen/DeepCTR",
+     "kind": "same job",
+     "why": "Python deep learning CTR and recommendation models, but no real time updates.",
+     "stars": 8048,
+     "changed": "2026-10-11"
+    },
+    {
+     "name": "tensorflow/recommenders",
+     "kind": "same job",
+     "why": "Python library for recommender models, but built on TensorFlow.",
+     "stars": 2039,
+     "changed": "2026-12-21"
+    },
+    {
+     "name": "recommenders-team/recommenders",
+     "kind": "same job",
+     "why": "Many recommendation methods with examples.",
+     "stars": 22057,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "bytedance/UI-TARS-desktop",
+   "what": "Lets AI agents control computers and browsers to complete tasks.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-10-09",
+   "stars": 39588,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:@ui-tars/sdk"
+   ],
+   "heirs": [
+    {
+     "name": "trycua/cua",
+     "kind": "same job",
+     "why": "Agents that use a whole desktop, in a sandbox.",
+     "stars": 37484,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "KunAgent/Kun",
+     "kind": "same job",
+     "why": "TypeScript local agent workspace with desktop GUI automation.",
+     "stars": 6392,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "callmecavs/layzr.js",
+   "what": "Lazy loads images on web pages using data attributes.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-08-30",
+   "stars": 5480,
+   "lic": null,
+   "packages": [
+    "npm:layzr.js"
+   ],
+   "heirs": [
+    {
+     "name": "verlok/vanilla-lazyload",
+     "kind": "same job",
+     "why": "Same lazy loading job for images and more, in plain JavaScript.",
+     "stars": 7848,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "canton7/SyncTrayzor",
+   "what": "Wraps Syncthing in a Windows tray app with browser and alerts.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-08-24",
+   "stars": 6165,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "GermanCoding/SyncTrayzor",
+     "kind": "successor",
+     "why": "Named as the successor, a continued fork of the same tray app.",
+     "stars": 2395,
+     "changed": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "name": "CatchTheTornado/text-extract-api",
+   "what": "Turns documents and images into Markdown or JSON using OCR and LLMs.",
+   "category": "Documents and notes",
+   "state": "archived",
+   "changed": "2025-12-08",
+   "stars": 3195,
+   "lic": "MIT",
+   "packages": [
+    "docker:catchthetornado/text-extract-api"
+   ],
+   "heirs": [
+    {
+     "name": "docling-project/docling",
+     "kind": "same job",
+     "why": "Python library that converts PDFs and Office docs to Markdown or JSON.",
+     "stars": 72619,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "datalab-to/marker",
+     "kind": "same job",
+     "why": "PDF to Markdown or JSON with OCR, though without PII anonymization.",
+     "stars": 41380,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "Unstructured-IO/unstructured",
+     "kind": "same job",
+     "why": "Document ETL to structured output, with no anonymization included.",
+     "stars": 16061,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "Chainlit/chainlit",
+   "what": "Builds conversational AI chat interfaces in Python for developers.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-09-18",
+   "stars": 12480,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:chainlit"
+   ],
+   "heirs": [
+    {
+     "name": "gradio-app/gradio",
+     "kind": "same job",
+     "why": "Python framework for ML apps generally, not centered on chat.",
+     "stars": 44450,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "streamlit/streamlit",
+     "kind": "same job",
+     "why": "Python UI framework where chat is one pattern among many.",
+     "stars": 47110,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "charmbracelet/soft-serve",
+   "what": "Hosts Git repositories with an SSH terminal interface for browsing and managing them.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-10-26",
+   "stars": 7255,
+   "lic": "MIT",
+   "packages": [
+    "docker:charmcli/soft-serve"
+   ],
+   "heirs": [
+    {
+     "name": "go-gitea/gitea",
+     "kind": "same job",
+     "why": "Self hosted Git service with web interface, not an SSH terminal.",
+     "stars": 59948,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "gogs/gogs",
+     "kind": "same job",
+     "why": "Lightweight Git hosting with a web interface, not a terminal.",
+     "stars": 48099,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "sitaramc/gitolite",
+     "kind": "same job",
+     "why": "SSH Git hosting with access control and no terminal browser.",
+     "stars": 8600,
+     "changed": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "chronotruck/vue-ctk-date-time-picker",
+   "what": "Lets Vue apps pick dates, times, and date ranges.",
+   "category": "Web and interface parts",
+   "state": "quiet",
+   "changed": "2025-11-25",
+   "stars": 869,
+   "lic": "MIT",
+   "packages": [
+    "npm:vue-ctk-date-time-picker"
+   ],
+   "heirs": [
+    {
+     "name": "Vuepic/vue-datepicker",
+     "kind": "same job",
+     "why": "Vue 3 datepicker with range and time support that differs.",
+     "stars": 1769,
+     "changed": "2026-11-23"
+    },
+    {
+     "name": "ManukMinasyan/vue-functional-calendar",
+     "kind": "same job",
+     "why": "Vue calendar with date and range selection.",
+     "stars": 472,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "revolist/revo-ui",
+     "kind": "same job",
+     "why": "Works with any framework, offering date and time range pickers.",
+     "stars": 126,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "clemlesne/scrape-it-now",
+   "what": "Scrapes websites into clean markdown for AI pipelines via parallel CLI.",
+   "category": "Automation and scraping",
+   "state": "quiet",
+   "changed": "2025-11-03",
+   "stars": 540,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:scrape-it-now"
+   ],
+   "heirs": [
+    {
+     "name": "unclecode/crawl4ai",
+     "kind": "same job",
+     "why": "Python crawler that outputs LLM ready markdown for AI scraping.",
+     "stars": 89619,
+     "changed": "2026-12-25"
+    },
+    {
+     "name": "firecrawl/firecrawl",
+     "kind": "same job",
+     "why": "Web to markdown scraping for AI agents, as a TypeScript service.",
+     "stars": 226741,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "scrapy/scrapy",
+     "kind": "same job",
+     "why": "Python scraping framework where you build the markdown output yourself.",
+     "stars": 66075,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "cnrancher/autok3s",
+   "what": "Manages K3s Kubernetes clusters across cloud and local providers.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-11-25",
+   "stars": 958,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:cnrancher/autok3s"
+   ],
+   "heirs": [
+    {
+     "name": "k3d-io/k3d",
+     "kind": "same job",
+     "why": "Runs K3s clusters in Docker, local only and not cloud.",
+     "stars": 6664,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "alexellis/k3sup",
+     "kind": "same job",
+     "why": "Sets up K3s on any machine over SSH.",
+     "stars": 7470,
+     "changed": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "name": "cobrateam/splinter",
+   "what": "Drives web browsers through a simple Python API for testing web apps.",
+   "category": "Testing and debugging",
+   "state": "quiet",
+   "changed": "2025-08-16",
+   "stars": 2745,
+   "lic": "BSD-3-Clause",
+   "packages": [
+    "pypi:splinter"
+   ],
+   "heirs": [
+    {
+     "name": "microsoft/playwright-python",
+     "kind": "same job",
+     "why": "Modern Python browser automation with a simple API and active development.",
+     "stars": 15214,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "seleniumbase/SeleniumBase",
+     "kind": "same job",
+     "why": "Python browser testing framework with pytest integration and richer features.",
+     "stars": 13362,
+     "changed": "2026-12-24"
+    },
+    {
+     "name": "yashaka/selene",
+     "kind": "same job",
+     "why": "Python browser UI testing library with a concise, user focused API.",
+     "stars": 734,
+     "changed": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "name": "codemirror/codemirror5",
+   "what": "Embeds a syntax-highlighted code editor in web pages.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-04-16",
+   "stars": 27160,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "microsoft/monaco-editor",
+     "kind": "same job",
+     "why": "The editor inside VS Code, for web pages, heavier.",
+     "stars": 47104,
+     "changed": "2026-12-31"
+    }
+   ],
+   "note": "Lives on as CodeMirror 6 at [code.haverbeke.berlin](https://code.haverbeke.berlin/codemirror/codemirror5)."
+  },
+  {
+   "name": "CodeSeven/toastr",
+   "what": "Shows customizable non-blocking toast notifications in web pages using jQuery.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-12-21",
+   "stars": 12069,
+   "lic": "MIT",
+   "packages": [
+    "npm:toastr"
+   ],
+   "heirs": [
+    {
+     "name": "sweetalert2/sweetalert2",
+     "kind": "same job",
+     "why": "Toasts and dialogs, with no jQuery dependency.",
+     "stars": 18106,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "notiflix/Notiflix",
+     "kind": "same job",
+     "why": "JavaScript toasts with no dependencies, no jQuery, and a different API.",
+     "stars": 693,
+     "changed": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "name": "codota/TabNine",
+   "what": "Provides AI-powered code completions for developers across many languages and editors.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-09-04",
+   "stars": 10746,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "continuedev/continue",
+     "kind": "same job",
+     "why": "Open source coding agent with completions across editors and models.",
+     "stars": 36760,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "twinnydotdev/twinny",
+     "kind": "same job",
+     "why": "VS Code AI assistant with code completion, chat, and local models.",
+     "stars": 3733,
+     "changed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "name": "containrrr/watchtower",
+   "what": "Updates running Docker containers automatically when their base images change.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2025-12-17",
+   "stars": 24534,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:containrrr/watchtower",
+    "docker:ghcr.io/containrrr/watchtower"
+   ],
+   "heirs": [
+    {
+     "name": "nicholas-fedor/watchtower",
+     "kind": "fork",
+     "why": "The same tool carried on, same flags.",
+     "stars": 5056,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "crazy-max/diun",
+     "kind": "same job",
+     "why": "Only tells you about new images, you update yourself.",
+     "stars": 5208,
+     "changed": "2026-12-13"
+    },
+    {
+     "name": "shizunge/gantry",
+     "kind": "same job",
+     "why": "For Docker Swarm services.",
+     "stars": 91,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "cool-RR/PySnooper",
+   "what": "Logs Python function execution line by line and variable changes via decorator.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2026-06-08",
+   "stars": 16556,
+   "lic": "MIT",
+   "packages": [
+    "pypi:pysnooper"
+   ],
+   "heirs": [
+    {
+     "name": "ochinimus/lineatim",
+     "kind": "same job",
+     "why": "Same idea with async support, by the maker of this list.",
+     "stars": 0,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "gruns/icecream",
+     "kind": "same job",
+     "why": "Prints single values, not every line.",
+     "stars": 10110,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "ctripcorp/flybirds",
+   "what": "Lets teams write natural-language BDD UI tests that run across mobile and web.",
+   "category": "Testing and debugging",
+   "state": "quiet",
+   "changed": "2025-08-27",
+   "stars": 917,
+   "lic": "MIT",
+   "packages": [
+    "pypi:flybirds"
+   ],
+   "heirs": [
+    {
+     "name": "appium/appium",
+     "kind": "same job",
+     "why": "Drives phones and browsers, you write the tests in code.",
+     "stars": 22400,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mobile-dev-inc/Maestro",
+     "kind": "same job",
+     "why": "UI tests for phone and web in short YAML files.",
+     "stars": 16917,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "daytonaio/daytona",
+   "what": "Runs AI-generated code in isolated, fast, persistent sandbox computers for agents and developers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-12-30",
+   "stars": 71023,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "andylizf/open-daytona",
+     "kind": "same job",
+     "why": "Hosted by you, and works with the Daytona Python SDK.",
+     "stars": 358,
+     "changed": "2026-12-09"
+    },
+    {
+     "name": "e2b-dev/E2B",
+     "kind": "same job",
+     "why": "Secure sandboxed environments with tools for agent code execution.",
+     "stars": 15442,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "perplexityai/SPACE",
+     "kind": "same job",
+     "why": "Sandboxes with pluggable runtimes for isolated agent and user code.",
+     "stars": 2214,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "denoland/celld",
+   "what": "Runs self-hosted distributed Durable Objects for stateful serverless apps.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-12-10",
+   "stars": 6428,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "cloudflare/workerd",
+     "kind": "same job",
+     "why": "The runtime underneath, on one machine only.",
+     "stars": 9959,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "dip/cmdk",
+   "what": "Provides an unstyled React command menu that filters and sorts items automatically.",
+   "category": "Web and interface parts",
+   "state": "quiet",
+   "changed": "2025-10-29",
+   "stars": 13619,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "downshift-js/downshift",
+     "kind": "same job",
+     "why": "React primitives for accessible combobox and dropdown menus.",
+     "stars": 12298,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "algolia/autocomplete",
+     "kind": "same job",
+     "why": "Fast autocomplete library for building search and command menus.",
+     "stars": 5274,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "dnschneid/crouton",
+   "what": "Runs Ubuntu, Debian, or Kali Linux chroots alongside Chromium OS on Chromebooks.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-03-30",
+   "stars": 8561,
+   "lic": "BSD-3-Clause",
+   "packages": [],
+   "heirs": [],
+   "note": "ChromeOS has its own Linux environment built in."
+  },
+  {
+   "name": "doctrine/common",
+   "what": "Provides PHP utility classes and extensions to core language functionality.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-12-13",
+   "stars": 5790,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [],
+   "note": "Split into smaller packages: doctrine/persistence, doctrine/event-manager, doctrine/collections."
+  },
+  {
+   "name": "dream-num/Luckysheet",
+   "what": "Builds Excel-like online spreadsheets in web apps with pure frontend JavaScript.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-08-19",
+   "stars": 16607,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "dream-num/univer",
+     "kind": "successor",
+     "why": "Official successor from the same makers, a TypeScript SDK for spreadsheets.",
+     "stars": 32810,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "handsontable/handsontable",
+     "kind": "same job",
+     "why": "Data grid with a spreadsheet look for web apps, and commercial support.",
+     "stars": 22090,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "dremio/dremio-oss",
+   "what": "Queries and analyzes data across many sources for self-service analytics.",
+   "category": "Data and databases",
+   "state": "quiet",
+   "changed": "2025-09-26",
+   "stars": 1497,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:dremio/dremio-oss"
+   ],
+   "heirs": [
+    {
+     "name": "trinodb/trino",
+     "kind": "same job",
+     "why": "Distributed SQL engine querying many sources, written in Java for analytics.",
+     "stars": 13634,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "prestodb/presto",
+     "kind": "same job",
+     "why": "Same Presto SQL engine lineage, querying diverse data sources in Java.",
+     "stars": 16788,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "apache/drill",
+     "kind": "same job",
+     "why": "SQL query layer with no fixed schema, over self describing sources.",
+     "stars": 2024,
+     "changed": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "EmbarkStudios/kajiya",
+   "what": "Renders real-time global illumination for graphics researchers and enthusiasts.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2025-07-07",
+   "stars": 5335,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "EmbarkStudios/rust-gpu",
+   "what": "Compiles Rust code into GPU shaders for graphics and compute.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-10-31",
+   "stars": 7546,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Rust-GPU/rust-gpu",
+     "kind": "successor",
+     "why": "Named in the README, same project continued under a new org.",
+     "stars": 3507,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "enzymejs/enzyme",
+   "what": "Renders React components in tests and asserts on their output.",
+   "category": "Testing and debugging",
+   "state": "quiet",
+   "changed": "2025-10-22",
+   "stars": 19785,
+   "lic": "MIT",
+   "packages": [
+    "npm:enzyme-adapter-react-13",
+    "npm:enzyme-adapter-react-14",
+    "npm:enzyme-adapter-react-15",
+    "npm:enzyme-adapter-react-16"
+   ],
+   "heirs": [
+    {
+     "name": "testing-library/react-testing-library",
+     "kind": "same job",
+     "why": "The usual way today, tests what the user sees.",
+     "stars": 19716,
+     "changed": "2026-08-27"
+    }
+   ]
+  },
+  {
+   "name": "esengine/DeepSeek-Reasonix",
+   "what": "Reads, edits, and runs code in your project as an AI coding agent.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-11-12",
+   "stars": 35808,
+   "lic": "MIT",
+   "packages": [
+    "npm:reasonix"
+   ],
+   "heirs": [
+    {
+     "name": "cline/cline",
+     "kind": "same job",
+     "why": "TypeScript, not Go, autonomous coding agent for IDE, CLI, and SDK.",
+     "stars": 72462,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "QwenLM/qwen-code",
+     "kind": "same job",
+     "why": "Terminal and IDE coding agent with MCP, subagents, and many models.",
+     "stars": 31726,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "continuedev/continue",
+     "kind": "same job",
+     "why": "Coding agent for IDE and CLI workflows, open source.",
+     "stars": 36760,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Exafunction/windsurf.vim",
+   "what": "Provides AI code autocompletion inside Vim and Neovim editors.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-03-31",
+   "stars": 5114,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "github/copilot.vim",
+     "kind": "same job",
+     "why": "Completion for Vim and Neovim with GitHub Copilot.",
+     "stars": 11737,
+     "changed": "2026-08-11"
+    }
+   ]
+  },
+  {
+   "name": "facebookresearch/AnimatedDrawings",
+   "what": "Animates children's drawings of human figures using motion capture data.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2025-09-03",
+   "stars": 12816,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "facebookresearch/fairseq",
+   "what": "Trains custom neural sequence models for translation, summarization, and text generation.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-09-30",
+   "stars": 32194,
+   "lic": "MIT",
+   "packages": [
+    "pypi:fairseq"
+   ],
+   "heirs": [
+    {
+     "name": "facebookresearch/fairseq2",
+     "kind": "successor",
+     "why": "Official FAIR successor toolkit, but a rewrite with different APIs.",
+     "stars": 1164,
+     "changed": "2026-11-19"
+    },
+    {
+     "name": "OpenNMT/OpenNMT-py",
+     "kind": "same job",
+     "why": "PyTorch toolkit for training translation and language models.",
+     "stars": 7022,
+     "changed": "2026-12-22"
+    },
+    {
+     "name": "huggingface/transformers",
+     "kind": "same job",
+     "why": "Trains and tunes sequence models with a far broader scope.",
+     "stars": 170544,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "facebookresearch/moco",
+   "what": "Trains image models without labels using momentum contrast in PyTorch.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-02-03",
+   "stars": 5140,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "open-mmlab/mmselfsup",
+     "kind": "same job",
+     "why": "PyTorch toolbox with MoCo and other methods that learn without labels.",
+     "stars": 3307,
+     "changed": "2026-12-22"
+    },
+    {
+     "name": "vturrisi/solo-learn",
+     "kind": "same job",
+     "why": "PyTorch Lightning library offering MoCo among many SSL methods.",
+     "stars": 1587,
+     "changed": "2026-12-07"
+    },
+    {
+     "name": "lightly-ai/lightly",
+     "kind": "same job",
+     "why": "Python SSL library with MoCo contrastive methods for images.",
+     "stars": 3852,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "facebookresearch/ParlAI",
+   "what": "Trains and evaluates dialogue AI models on many open datasets.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-07-30",
+   "stars": 10617,
+   "lic": "MIT",
+   "packages": [
+    "pypi:parlai"
+   ],
+   "heirs": [
+    {
+     "name": "RasaHQ/rasa",
+     "kind": "same job",
+     "why": "Python dialogue framework, but focused on deployed assistants, not research datasets.",
+     "stars": 21426,
+     "changed": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "name": "faustomorales/keras-ocr",
+   "what": "Detects and reads text in images for Python OCR pipelines.",
+   "category": "AI and language models",
+   "state": "quiet",
+   "changed": "2025-09-22",
+   "stars": 1471,
+   "lic": "MIT",
+   "packages": [
+    "pypi:keras-ocr"
+   ],
+   "heirs": [
+    {
+     "name": "PaddlePaddle/PaddleOCR",
+     "kind": "same job",
+     "why": "Python OCR toolkit for images and PDFs, broader language support.",
+     "stars": 95226,
+     "changed": "2026-12-03"
+    },
+    {
+     "name": "JaidedAI/EasyOCR",
+     "kind": "same job",
+     "why": "Python OCR library, simpler API but different models.",
+     "stars": 30259,
+     "changed": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "name": "filebrowser/filebrowser",
+   "what": "Serves a directory as a browsable web file manager for self-hosters.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-07-31",
+   "stars": 35792,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:filebrowser/filebrowser"
+   ],
+   "heirs": [
+    {
+     "name": "gtsteffaniak/filebrowser",
+     "kind": "fork",
+     "why": "Fork of File Browser, same Go web file manager.",
+     "stars": 9810,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mickael-kerjean/filestash",
+     "kind": "same job",
+     "why": "Web file manager for SFTP, S3 and many more.",
+     "stars": 15004,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "FlowiseAI/Flowise",
+   "what": "Builds AI agents and chatflows with a drag-and-drop node editor.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-08-13",
+   "stars": 55636,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:flowiseai/flowise",
+    "pypi:flowise"
+   ],
+   "heirs": [
+    {
+     "name": "langflow-ai/langflow",
+     "kind": "same job",
+     "why": "Visual builder for AI agents and workflows with drag and drop.",
+     "stars": 157609,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "langgenius/dify",
+     "kind": "same job",
+     "why": "Visual agentic workflow builder with RAG and model support.",
+     "stars": 164024,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "n8n-io/n8n",
+     "kind": "same job",
+     "why": "Visual workflow automation with native AI agent nodes.",
+     "stars": 216111,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "fluent-ffmpeg/node-fluent-ffmpeg",
+   "what": "Wraps ffmpeg command-line calls in a fluent JavaScript API for Node.js.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2025-05-22",
+   "stars": 8223,
+   "lic": "MIT",
+   "packages": [
+    "npm:fluent-ffmpeg",
+    "npm:node-fluent-ffmpeg"
+   ],
+   "heirs": [
+    {
+     "name": "Vanilagy/mediabunny",
+     "kind": "same job",
+     "why": "Reads, cuts and converts media in TypeScript, without ffmpeg.",
+     "stars": 7723,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "ffmpegwasm/ffmpeg.wasm",
+     "kind": "same job",
+     "why": "Ffmpeg itself, running in the browser.",
+     "stars": 18136,
+     "changed": "2026-12-30"
+    }
+   ],
+   "note": "Its README says it no longer works with recent ffmpeg versions."
+  },
+  {
+   "name": "flutter-team-archive/engine",
+   "what": "Provides the runtime, graphics, I/O, and Dart toolchain that Flutter apps run on.",
+   "category": "Mobile",
+   "state": "archived",
+   "changed": "2025-02-25",
+   "stars": 7550,
+   "lic": "BSD-3-Clause",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "flutter/flutter",
+     "kind": "successor",
+     "why": "The engine now lives inside this repository.",
+     "stars": 181940,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "foundation/foundation-emails",
+   "what": "Builds responsive HTML emails that render consistently across email clients.",
+   "category": "Messages, mail and chat",
+   "state": "archived",
+   "changed": "2026-12-18",
+   "stars": 7784,
+   "lic": "MIT",
+   "packages": [
+    "npm:foundation-emails"
+   ],
+   "heirs": [
+    {
+     "name": "foundation/inky",
+     "kind": "successor",
+     "why": "Named as the successor, with responsive CSS and inlining.",
+     "stars": 713,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mjmlio/mjml",
+     "kind": "same job",
+     "why": "Same job: markup compiled to responsive email HTML for all clients.",
+     "stars": 18333,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "frappe/books",
+   "what": "Manages invoices, payments, and reports for small businesses offline.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-10-02",
+   "stars": 5019,
+   "lic": "AGPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "frappe/frappe-books",
+     "kind": "successor",
+     "why": "Named in the README as the official replacement.",
+     "stars": 114,
+     "changed": "2026-12-26"
+    },
+    {
+     "name": "Gnucash/gnucash",
+     "kind": "same job",
+     "why": "Offline desktop accounting with double entry for small businesses.",
+     "stars": 4475,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "ledger/ledger",
+     "kind": "same job",
+     "why": "Offline accounting with double entry, but command line not desktop GUI.",
+     "stars": 6094,
+     "changed": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "name": "gaia-pipeline/gaia",
+   "what": "Runs automation pipelines written in any language via gRPC plugins.",
+   "category": "Automation and scraping",
+   "state": "archived",
+   "changed": "2026-01-10",
+   "stars": 5206,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:gaiapipeline/gaia"
+   ],
+   "heirs": [
+    {
+     "name": "dagger/dagger",
+     "kind": "successor",
+     "why": "Named in the README as the replacement for this project.",
+     "stars": 16890,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "geldata/gel",
+   "what": "Stores data in Postgres with a graph-relational model and query language.",
+   "category": "Data and databases",
+   "state": "quiet",
+   "changed": "2025-12-24",
+   "stars": 14185,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:gel",
+    "pypi:gel"
+   ],
+   "heirs": [
+    {
+     "name": "supabase/supabase",
+     "kind": "same job",
+     "why": "Postgres with an API and sign-in, plain SQL instead of EdgeQL.",
+     "stars": 116676,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "surrealdb/surrealdb",
+     "kind": "same job",
+     "why": "One database for tables and graphs with its own query language.",
+     "stars": 33483,
+     "changed": "2026-12-06"
+    }
+   ]
+  },
+  {
+   "name": "github/semantic",
+   "what": "Parses and compares source code across many languages for analysis.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-04-01",
+   "stars": 9041,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "tree-sitter/tree-sitter",
+     "kind": "same job",
+     "why": "Incremental multi-language parser used to build code analysis tools.",
+     "stars": 27902,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ast-grep/ast-grep",
+     "kind": "same job",
+     "why": "Structural search and rewrite across many languages via ASTs.",
+     "stars": 17294,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "gjTool/pdfh5",
+   "what": "Displays PDF files in web and mobile pages with gesture zoom.",
+   "category": "Documents and notes",
+   "state": "quiet",
+   "changed": "2025-10-19",
+   "stars": 1099,
+   "lic": "MIT",
+   "packages": [
+    "npm:pdfh5"
+   ],
+   "heirs": [
+    {
+     "name": "mozilla/pdf.js",
+     "kind": "same job",
+     "why": "Renders PDFs in browsers and needs viewer setup for gestures.",
+     "stars": 54345,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "GlareDB/glaredb",
+   "what": "Runs fast, lightweight SQL analytics queries for data analysts and developers.",
+   "category": "Data and databases",
+   "state": "quiet",
+   "changed": "2025-11-14",
+   "stars": 1017,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "duckdb/duckdb",
+     "kind": "same job",
+     "why": "SQL analytics inside your own program, one small library.",
+     "stars": 44698,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "apache/datafusion",
+     "kind": "same job",
+     "why": "Rust SQL query engine for analytics, a library not a full database.",
+     "stars": 9860,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "chdb-io/chdb",
+     "kind": "same job",
+     "why": "In-process OLAP SQL engine, embeddable like GlareDB.",
+     "stars": 2944,
+     "changed": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "name": "go-yaml/yaml",
+   "what": "Encodes and decodes YAML values in Go programs.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-04-01",
+   "stars": 7017,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "yaml/go-yaml",
+     "kind": "successor",
+     "why": "Carried on by the YAML organization, same API.",
+     "stars": 592,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "goccy/go-yaml",
+     "kind": "same job",
+     "why": "Written anew, with better error messages.",
+     "stars": 2250,
+     "changed": "2026-04-11"
+    }
+   ]
+  },
+  {
+   "name": "gomodule/redigo",
+   "what": "Provides a Go client library for talking to Redis and Valkey servers.",
+   "category": "Data and databases",
+   "state": "quiet",
+   "changed": "2025-11-02",
+   "stars": 9832,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "redis/go-redis",
+     "kind": "same job",
+     "why": "The Go client made by Redis itself.",
+     "stars": 22299,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "redis/rueidis",
+     "kind": "same job",
+     "why": "Go Redis client with different API and extra features.",
+     "stars": 3001,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "google/gemma_pytorch",
+   "what": "Runs Google's Gemma language models for inference in PyTorch.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-05-30",
+   "stars": 5709,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "huggingface/transformers",
+     "kind": "same job",
+     "why": "Python library loading and running Gemma models for inference.",
+     "stars": 170544,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ggml-org/llama.cpp",
+     "kind": "same job",
+     "why": "Runs Gemma inference on CPU or GPU, written in C and C++.",
+     "stars": 141380,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "vllm-project/vllm",
+     "kind": "same job",
+     "why": "Python inference engine serving Gemma models at higher throughput.",
+     "stars": 99950,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "google/glog",
+   "what": "Logs messages from C++ applications using stream-style macros.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-05-17",
+   "stars": 7352,
+   "lic": "BSD-3-Clause",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "abseil/abseil-cpp",
+     "kind": "successor",
+     "why": "Google's own logging lives here now.",
+     "stars": 18273,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "gabime/spdlog",
+     "kind": "same job",
+     "why": "Fast header-only C++ logging.",
+     "stars": 29959,
+     "changed": "2026-12-12"
+    },
+    {
+     "name": "odygrd/quill",
+     "kind": "same job",
+     "why": "Low-latency asynchronous C++ logging library for applications.",
+     "stars": 3119,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "google/gumbo-parser",
+   "what": "Parses HTML5 documents into a tree for C programs and bindings.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-01-21",
+   "stars": 5179,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "lexbor/lexbor",
+     "kind": "same job",
+     "why": "C HTML5 parser and DOM library for C programs.",
+     "stars": 2168,
+     "changed": "2026-12-29"
+    }
+   ],
+   "note": "Goes on at [Codeberg](https://codeberg.org/gumbo-parser/gumbo-parser)."
+  },
+  {
+   "name": "google/latexify_py",
+   "what": "Converts Python source code or AST into LaTeX math expressions.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-02-13",
+   "stars": 7598,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:latexify-py"
+   ],
+   "heirs": [
+    {
+     "name": "connorferster/handcalcs",
+     "kind": "same job",
+     "why": "Shows Python calculations as LaTeX with the numbers filled in.",
+     "stars": 5819,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "google/mtail",
+   "what": "Extracts metrics from application logs for timeseries databases.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-03-19",
+   "stars": 4027,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:google/mtail"
+   ],
+   "heirs": [
+    {
+     "name": "fluent/fluent-bit",
+     "kind": "same job",
+     "why": "Parses logs and emits metrics to Prometheus and other backends.",
+     "stars": 8284,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "open-telemetry/opentelemetry-collector",
+     "kind": "same job",
+     "why": "Log receiver with processors and metric exporters, broader config.",
+     "stars": 7935,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "vectordotdev/vector",
+     "kind": "same job",
+     "why": "Turns logs into metrics with its own small language.",
+     "stars": 23236,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "google/pytype",
+   "what": "Finds type errors in Python code by static analysis and inference.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-03-16",
+   "stars": 5029,
+   "lic": "NOASSERTION",
+   "packages": [
+    "pypi:pytype"
+   ],
+   "heirs": [
+    {
+     "name": "python/mypy",
+     "kind": "same job",
+     "why": "Static type checker, different inference engine, much the same workflow.",
+     "stars": 20799,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "microsoft/pyright",
+     "kind": "same job",
+     "why": "Static type checker, stricter and built into editors, with different defaults.",
+     "stars": 15795,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "pyrefly-org/pyrefly",
+     "kind": "same job",
+     "why": "Very fast checker in Rust that infers types too.",
+     "stars": 7313,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "google/trax",
+   "what": "Builds and trains neural network models in Python with clear code.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-09-26",
+   "stars": 8297,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:trax"
+   ],
+   "heirs": [
+    {
+     "name": "keras-team/keras",
+     "kind": "same job",
+     "why": "Higher level Python deep learning API for building and training models.",
+     "stars": 64500,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "pytorch/pytorch",
+     "kind": "same job",
+     "why": "Python deep learning framework for defining and training networks.",
+     "stars": 106587,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "google/wire",
+   "what": "Generates Go code that connects components using compile-time dependency injection.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-08-22",
+   "stars": 14355,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "goforj/wire",
+     "kind": "fork",
+     "why": "Fork of Wire with the same code generation.",
+     "stars": 355,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mazrean/kessoku",
+     "kind": "same job",
+     "why": "Go code generator for dependency injection, positioned as the next Wire.",
+     "stars": 144,
+     "changed": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "google/zx",
+   "what": "Runs shell commands from JavaScript with cross-platform wrappers for scripting.",
+   "category": "Automation and scraping",
+   "state": "archived",
+   "changed": "2026-12-11",
+   "stars": 45893,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:zx"
+   ],
+   "heirs": [
+    {
+     "name": "sindresorhus/execa",
+     "kind": "same job",
+     "why": "Runs child processes from Node.js with promises and portable handling.",
+     "stars": 7736,
+     "changed": "2026-11-18"
+    },
+    {
+     "name": "shelljs/shelljs",
+     "kind": "same job",
+     "why": "Portable Unix shell commands callable from JavaScript scripts.",
+     "stars": 14393,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "GoogleChromeLabs/ProjectVisBug",
+   "what": "Edits and inspects live webpages in the browser like a design tool.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-08-03",
+   "stars": 5764,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "GoogleCloudPlatform/agent-starter-pack",
+   "what": "Scaffolds production-ready AI agent projects for Google Cloud with CI/CD and observability.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-11-15",
+   "stars": 6600,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:agent-starter-pack"
+   ],
+   "heirs": [
+    {
+     "name": "google/agents-cli",
+     "kind": "successor",
+     "why": "Named in the README as the successor, a Google Cloud agent tool.",
+     "stars": 6673,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "GoogleCloudPlatform/terraformer",
+   "what": "Generates Terraform configuration and state from existing cloud infrastructure.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-03-16",
+   "stars": 14530,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [],
+   "note": "Terraform imports existing resources itself, with `import` blocks and `-generate-config-out`."
+  },
+  {
+   "name": "GoogleContainerTools/kaniko",
+   "what": "Builds container images from Dockerfiles inside Kubernetes without a Docker daemon.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-06-03",
+   "stars": 15737,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:gcr.io/kaniko-project/executor"
+   ],
+   "heirs": [
+    {
+     "name": "osscontainertools/kaniko",
+     "kind": "fork",
+     "why": "Fork of the same Kaniko code, offered as a direct replacement.",
+     "stars": 487,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "chainguard-forks/kaniko",
+     "kind": "fork",
+     "why": "Another Kaniko fork with the same build behavior.",
+     "stars": 1011,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "moby/buildkit",
+     "kind": "same job",
+     "why": "Docker's builder, runs without root in Kubernetes.",
+     "stars": 10512,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "googlecreativelab/anypixel",
+   "what": "Lets developers build large interactive displays where each pixel is web-controlled.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-08-18",
+   "stars": 6424,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "googollee/go-socket.io",
+   "what": "Provides a Socket.IO server library for Go realtime applications.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-12-07",
+   "stars": 5754,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "sshaplygin/go-socket.io",
+     "kind": "successor",
+     "why": "Named in the README as the successor, same Go Socket.IO server code.",
+     "stars": 3,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "doquangtan/socket.io-golang",
+     "kind": "same job",
+     "why": "Go Socket.IO server library for realtime apps, with a different codebase.",
+     "stars": 71,
+     "changed": "2026-10-28"
+    },
+    {
+     "name": "zishang520/socket.io",
+     "kind": "same job",
+     "why": "Socket.IO server for Go, supports current clients.",
+     "stars": 554,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "graphql/graphql-playground",
+   "what": "Provides an interactive browser IDE for exploring GraphQL schemas and running queries.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-05-04",
+   "stars": 8806,
+   "lic": "MIT",
+   "packages": [
+    "npm:graphql-playground-html",
+    "npm:graphql-playground-middleware-express",
+    "npm:graphql-playground-react",
+    "repo:graphcool/graphql-playground"
+   ],
+   "heirs": [
+    {
+     "name": "graphql/graphiql",
+     "kind": "successor",
+     "why": "Named as the place where the GraphQL IDE goes on.",
+     "stars": 16966,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "altair-graphql/altair",
+     "kind": "same job",
+     "why": "GraphQL client IDE with many features for queries and subscriptions.",
+     "stars": 5440,
+     "changed": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "name": "gsd-build/get-shit-done",
+   "what": "Provides spec-driven prompts and context engineering for Claude Code users.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-05-31",
+   "stars": 63980,
+   "lic": "MIT",
+   "packages": [
+    "npm:get-shit-done-cc"
+   ],
+   "heirs": [
+    {
+     "name": "open-gsd/gsd-core",
+     "kind": "successor",
+     "why": "Named in the README as the active home for GSD.",
+     "stars": 12746,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "Fission-AI/OpenSpec",
+     "kind": "same job",
+     "why": "Specs first workflow for AI coding assistants.",
+     "stars": 78128,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "gsd-build/gsd-2",
+   "what": "Keeps AI agents working autonomously on long tasks using specs and context.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-05-22",
+   "stars": 7698,
+   "lic": "MIT",
+   "packages": [
+    "npm:gsd-pi"
+   ],
+   "heirs": [
+    {
+     "name": "open-gsd/gsd-pi",
+     "kind": "successor",
+     "why": "Named in the README as the active home for GSD 2.",
+     "stars": 1463,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "guardrails-ai/guardrails",
+   "what": "Validates LLM inputs and outputs and generates structured data.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-12-29",
+   "stars": 7728,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:guardrails-ai"
+   ],
+   "heirs": [
+    {
+     "name": "NVIDIA-NeMo/Guardrails",
+     "kind": "same job",
+     "why": "Python library adding programmable safety controls to LLM apps.",
+     "stars": 7904,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "openai/openai-guardrails-python",
+     "kind": "same job",
+     "why": "Python guardrails for LLM input/output validation and safety.",
+     "stars": 287,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "567-labs/instructor",
+     "kind": "same job",
+     "why": "Python structured outputs and validation for LLM responses.",
+     "stars": 14233,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "gwuhaolin/livego",
+   "what": "Runs a self-hosted live video streaming server for RTMP, HLS, and HTTP-FLV.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-12-05",
+   "stars": 10174,
+   "lic": "MIT",
+   "packages": [
+    "docker:gwuhaolin/livego"
+   ],
+   "heirs": [
+    {
+     "name": "bluenviron/mediamtx",
+     "kind": "same job",
+     "why": "Go server that takes RTMP in and serves HLS and WebRTC.",
+     "stars": 21049,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ossrs/srs",
+     "kind": "same job",
+     "why": "C++ server covering RTMP, HLS, HTTP FLV and WebRTC.",
+     "stars": 29545,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ZLMediaKit/ZLMediaKit",
+     "kind": "same job",
+     "why": "C++ server with RTMP, HLS, HTTP FLV and WebRTC support.",
+     "stars": 17882,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "h2oai/h2ogpt",
+   "what": "Lets users privately chat with local LLMs over their own documents and media.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-10-09",
+   "stars": 11902,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "zylon-ai/private-gpt",
+     "kind": "same job",
+     "why": "Python private RAG chat over local models and documents.",
+     "stars": 57703,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "Mintplex-Labs/anything-llm",
+     "kind": "same job",
+     "why": "Document chat workspaces running locally with any LLM backend.",
+     "stars": 69826,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "open-webui/open-webui",
+     "kind": "same job",
+     "why": "Chat interface for local models, with less focus on documents.",
+     "stars": 162576,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "Hammerspoon/hammerspoon",
+   "what": "Automates macOS desktop tasks through Lua scripts exposing system APIs.",
+   "category": "Automation and scraping",
+   "state": "archived",
+   "changed": "2026-12-24",
+   "stars": 16634,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Hammerspoon/Hammerspoon2",
+     "kind": "successor",
+     "why": "Official v2 rewrite in Swift by the same project.",
+     "stars": 364,
+     "changed": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "harshjv/github-repo-size",
+   "what": "Shows GitHub repository size in the repo summary for GitHub users.",
+   "category": "Browser extensions",
+   "state": "archived",
+   "changed": "2025-08-17",
+   "stars": 1314,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "hashicorp/terraform-cdk",
+   "what": "Defines cloud infrastructure in TypeScript and other languages, provisioning it with Terraform.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-11-18",
+   "stars": 5047,
+   "lic": "MPL-2.0",
+   "packages": [
+    "npm:cdktf",
+    "npm:cdktf-cli"
+   ],
+   "heirs": [
+    {
+     "name": "open-constructs/cdk-terrain",
+     "kind": "fork",
+     "why": "Community fork continuing CDKTF with the same code.",
+     "stars": 294,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "pulumi/pulumi",
+     "kind": "same job",
+     "why": "Infrastructure defined in real languages, using its own engine.",
+     "stars": 26049,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "higgsfield-ai/higgsfield",
+   "what": "Orchestrates GPUs across many nodes to train very large machine learning models.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-10-26",
+   "stars": 6504,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "ray-project/ray",
+     "kind": "same job",
+     "why": "Distributed compute engine for scaling ML training across clusters.",
+     "stars": 44663,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "deepspeedai/DeepSpeed",
+     "kind": "same job",
+     "why": "Distributed training library for very large models across GPUs.",
+     "stars": 43531,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "NVIDIA/Megatron-LM",
+     "kind": "same job",
+     "why": "Training of very large models on many GPUs.",
+     "stars": 18943,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "Homebrew/homebrew-bundle",
+   "what": "Declares and installs macOS apps and tools from a Brewfile manifest.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-04-22",
+   "stars": 5437,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Homebrew/brew",
+     "kind": "successor",
+     "why": "Brewfile support merged into brew itself, with the same commands.",
+     "stars": 50682,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "horovod/horovod",
+   "what": "Scales single-GPU deep learning training across many GPUs and hosts.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-09-17",
+   "stars": 14658,
+   "lic": "NOASSERTION",
+   "packages": [
+    "pypi:horovod"
+   ],
+   "heirs": [
+    {
+     "name": "deepspeedai/DeepSpeed",
+     "kind": "same job",
+     "why": "PyTorch only, with a different API and no TensorFlow, Keras, or MXNet.",
+     "stars": 43531,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "pytorch/pytorch",
+     "kind": "same job",
+     "why": "Native DDP and FSDP for PyTorch users, not TensorFlow or Keras.",
+     "stars": 106587,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "huggingface/ml-intern",
+   "what": "Lets people use machine learning tools through a chat interface.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-10-22",
+   "stars": 10733,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "huggingface/chat-ui",
+     "kind": "successor",
+     "why": "Named in the README as the place ML Intern moved to.",
+     "stars": 11100,
+     "changed": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "huggingface/text-generation-inference",
+   "what": "Serves large language models for high-performance text generation.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-03-21",
+   "stars": 10856,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:ghcr.io/huggingface/text-generation-inference"
+   ],
+   "heirs": [
+    {
+     "name": "vllm-project/vllm",
+     "kind": "successor",
+     "why": "Named in the README, a server for most open models.",
+     "stars": 99950,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "sgl-project/sglang",
+     "kind": "same job",
+     "why": "Fast server for large models that also spans many machines.",
+     "stars": 40346,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "idootop/mi-gpt",
+   "what": "Connects Xiaomi smart speakers to ChatGPT and Doubao for voice conversations.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-04-04",
+   "stars": 12507,
+   "lic": "MIT",
+   "packages": [
+    "docker:idootop/mi-gpt",
+    "npm:mi-gpt"
+   ],
+   "heirs": [
+    {
+     "name": "yihong0618/xiaogpt",
+     "kind": "same job",
+     "why": "Python tool linking Xiaomi speakers to ChatGPT and other LLMs.",
+     "stars": 7214,
+     "changed": "2026-11-20"
+    },
+    {
+     "name": "open-speaker-llm/xiaomi_ai_llm",
+     "kind": "same job",
+     "why": "Connects Xiaomi speakers to LLMs while keeping their native controls.",
+     "stars": 134,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "IndieKKY/bilibili-subtitle",
+   "what": "Lists Bilibili video subtitles with click-to-seek, download, summarize and translate.",
+   "category": "Browser extensions",
+   "state": "quiet",
+   "changed": "2025-11-04",
+   "stars": 1202,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "inkonchain/ink-kit",
+   "what": "Provides React UI components, layouts, themes, and wallet connection for onchain apps.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-10-20",
+   "stars": 36198,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "rainbow-me/rainbowkit",
+     "kind": "successor",
+     "why": "Named in the README, wallet connection only.",
+     "stars": 2839,
+     "changed": "2026-10-01"
+    },
+    {
+     "name": "ant-design/ant-design-web3",
+     "kind": "same job",
+     "why": "React components and wallet connection for dapps.",
+     "stars": 1147,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "shadcn-ui/ui",
+     "kind": "same job",
+     "why": "General UI components only, with no wallet connection included.",
+     "stars": 132117,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "input-leap/input-leap",
+   "what": "Shares one keyboard and mouse across multiple computers over a network.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-12-01",
+   "stars": 8288,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "deskflow/deskflow",
+     "kind": "successor",
+     "why": "The project the whole Synergy, Barrier and Input Leap family comes from.",
+     "stars": 33096,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "feschber/lan-mouse",
+     "kind": "same job",
+     "why": "Shares mouse and keyboard over the network, written in Rust.",
+     "stars": 5632,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "insin/nwb",
+   "what": "Builds and configures JavaScript apps and libraries without manual setup.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-02-15",
+   "stars": 5517,
+   "lic": "NOASSERTION",
+   "packages": [
+    "npm:nwb"
+   ],
+   "heirs": [
+    {
+     "name": "vitejs/vite",
+     "kind": "successor",
+     "why": "Named in the README as the best implementation of nwb's goal.",
+     "stars": 85180,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "parcel-bundler/parcel",
+     "kind": "same job",
+     "why": "Zero-configuration web build tool for apps and libraries.",
+     "stars": 44037,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "webpack/webpack",
+     "kind": "same job",
+     "why": "Bundles JavaScript apps and libraries, but needs configuration.",
+     "stars": 66017,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "intel/ipex-llm",
+   "what": "Speeds up LLM inference and finetuning on Intel GPUs, NPUs, and CPUs.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-01-28",
+   "stars": 8844,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:ipex-llm",
+    "repo:intel-analytics/ipex-llm"
+   ],
+   "heirs": [
+    {
+     "name": "openvinotoolkit/openvino",
+     "kind": "same job",
+     "why": "Intel's own toolkit for its CPUs, GPUs and NPUs.",
+     "stars": 13968,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ggml-org/llama.cpp",
+     "kind": "same job",
+     "why": "Runs LLM inference locally, including Intel GPU and CPU backends.",
+     "stars": 141380,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "iotsound/iotsound",
+   "what": "Turns a Raspberry Pi into a multi-room audio streamer for old speakers.",
+   "category": "Audio, video and images",
+   "state": "quiet",
+   "changed": "2025-08-13",
+   "stars": 2634,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "byrdsandbytes/beatnik-pi",
+     "kind": "same job",
+     "why": "Pi multiroom streamer via Snapcast and camillaDSP, without AirPlay or Spotify.",
+     "stars": 509,
+     "changed": "2026-12-21"
+    },
+    {
+     "name": "rern/rAudio",
+     "kind": "same job",
+     "why": "Pi player with AirPlay, Bluetooth, Spotify Connect, multi-room and DSP.",
+     "stars": 440,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "snapcast/snapcast",
+     "kind": "same job",
+     "why": "Only the multi-room part, playing in step on every device.",
+     "stars": 8163,
+     "changed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "name": "jagenjo/webglstudio.js",
+   "what": "Edits 3D scenes, shaders, and interactive web content in a browser.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-07-14",
+   "stars": 5332,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "playcanvas/editor",
+     "kind": "same job",
+     "why": "Full 3D editor in the browser with its own engine.",
+     "stars": 1404,
+     "changed": "2026-12-23"
+    },
+    {
+     "name": "gavinyork/zephyr3d",
+     "kind": "same job",
+     "why": "Browser 3D engine with visual editor and node-graph materials.",
+     "stars": 145,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "jamesstringer90/Easy-GPU-PV",
+   "what": "Automates creating Hyper-V virtual machines with partitioned GPUs on Windows.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-11-17",
+   "stars": 5565,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "jamesstringer90/appsandbox",
+     "kind": "successor",
+     "why": "Same maker, one GPU shared across VMs, wider Windows and macOS support.",
+     "stars": 1293,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "jianchang512/clone-voice",
+   "what": "Clones a voice and synthesizes speech through a web interface.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2025-08-29",
+   "stars": 8955,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+     "kind": "same job",
+     "why": "Changes one voice into another, without text to speech.",
+     "stars": 39879,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "izwi-ai/izwi",
+     "kind": "same job",
+     "why": "Self-hosted voice cloning with web UI and TTS.",
+     "stars": 519,
+     "changed": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "jina-ai/serve",
+   "what": "Builds and deploys multimodal AI services over gRPC, HTTP and WebSockets.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-03-24",
+   "stars": 21835,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:jina",
+    "repo:jina-ai/jina"
+   ],
+   "heirs": [
+    {
+     "name": "bentoml/BentoML",
+     "kind": "same job",
+     "why": "Python framework serving AI models as HTTP/gRPC APIs.",
+     "stars": 9001,
+     "changed": "2026-12-10"
+    },
+    {
+     "name": "kserve/kserve",
+     "kind": "same job",
+     "why": "Kubernetes inference platform, but Go and cluster-oriented.",
+     "stars": 6360,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "triton-inference-server/server",
+     "kind": "same job",
+     "why": "Serves models over HTTP and gRPC, but is C++ and config-driven.",
+     "stars": 11228,
+     "changed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "name": "jopohl/urh",
+   "what": "Reverse-engineers wireless protocols from software-defined radio signal captures.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2025-12-19",
+   "stars": 12658,
+   "lic": "GPL-3.0",
+   "packages": [
+    "pypi:urh"
+   ],
+   "heirs": [
+    {
+     "name": "PentHertz/urh-ng",
+     "kind": "fork",
+     "why": "Carries the same program on, still a beta.",
+     "stars": 172,
+     "changed": "2026-07-10"
+    }
+   ]
+  },
+  {
+   "name": "Jounce/Surge",
+   "what": "Provides fast matrix, signal, and image math for Swift using Accelerate.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-12-10",
+   "stars": 5322,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "AlexanderTar/LASwift",
+     "kind": "successor",
+     "why": "Named in the README, covers linear algebra.",
+     "stars": 149,
+     "changed": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "name": "jupyterlab/jupyterlab-latex",
+   "what": "Edits LaTeX documents inside JupyterLab with live PDF preview.",
+   "category": "Documents and notes",
+   "state": "quiet",
+   "changed": "2025-12-17",
+   "stars": 683,
+   "lic": "BSD-3-Clause",
+   "packages": [
+    "npm:@jupyterlab/latex",
+    "pypi:jupyterlab-latex"
+   ],
+   "heirs": [
+    {
+     "name": "James-Yu/LaTeX-Workshop",
+     "kind": "same job",
+     "why": "Live preview in VS Code, not in JupyterLab.",
+     "stars": 12465,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "overleaf/overleaf",
+     "kind": "same job",
+     "why": "LaTeX editor in the browser, can run on your own server.",
+     "stars": 18466,
+     "changed": "2026-09-17"
+    }
+   ]
+  },
+  {
+   "name": "kentcdodds/cross-env",
+   "what": "Sets environment variables in npm scripts the same way on Windows and POSIX.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-11-16",
+   "stars": 6518,
+   "lic": "MIT",
+   "packages": [
+    "npm:cross-env"
+   ],
+   "heirs": [],
+   "note": "Finished rather than broken: it still works. Node reads variables from a file with `--env-file`."
+  },
+  {
+   "name": "kevinshen56714/SkyOffice",
+   "what": "Lets remote teams walk a 2D office with proximity video chat.",
+   "category": "Messages, mail and chat",
+   "state": "quiet",
+   "changed": "2025-12-20",
+   "stars": 1325,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "workadventure/workadventure",
+     "kind": "same job",
+     "why": "Same 2D virtual office with proximity chat, under active development.",
+     "stars": 6011,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "keystonejs/keystone-classic",
+   "what": "Builds Node.js CMS and web apps with an auto-generated admin UI.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-09-14",
+   "stars": 14471,
+   "lic": "MIT",
+   "packages": [
+    "npm:keystone-classic"
+   ],
+   "heirs": [
+    {
+     "name": "keystonejs/keystone",
+     "kind": "successor",
+     "why": "Same makers' successor, now TypeScript, GraphQL and React based.",
+     "stars": 10013,
+     "changed": "2026-12-10"
+    },
+    {
+     "name": "strapi/strapi",
+     "kind": "same job",
+     "why": "Node.js headless CMS with admin UI and custom content types.",
+     "stars": 73660,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "payloadcms/payload",
+     "kind": "same job",
+     "why": "Node.js CMS with admin panel and code-first content modeling.",
+     "stars": 46423,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "klange/toaruos",
+   "what": "Builds a hobby operating system with its own kernel and desktop.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-11-09",
+   "stars": 6868,
+   "lic": "NCSA",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "managarm/managarm",
+     "kind": "same job",
+     "why": "Hobby OS with own kernel, drivers and desktop for tinkerers.",
+     "stars": 2020,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "SerenityOS/serenity",
+     "kind": "same job",
+     "why": "Hobby OS with own kernel, drivers, and GUI, actively developed.",
+     "stars": 34134,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "redox-os/redox",
+     "kind": "same job",
+     "why": "Hobby OS with own kernel and userland, Rust instead of C.",
+     "stars": 16873,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "Klavis-AI/klavis",
+   "what": "Provides prebuilt MCP server integrations and sandboxes for AI agents.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-11-05",
+   "stars": 5820,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:strata-mcp"
+   ],
+   "heirs": [
+    {
+     "name": "modelcontextprotocol/servers",
+     "kind": "same job",
+     "why": "Example servers of the protocol, you run them yourself.",
+     "stars": 93333,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ComposioHQ/composio",
+     "kind": "same job",
+     "why": "Ready connections to hundreds of apps for agents.",
+     "stars": 31832,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "kubernetes-retired/dashboard",
+   "what": "Provides a web UI to manage and troubleshoot Kubernetes clusters.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-01-21",
+   "stars": 15386,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:kubernetesui/dashboard"
+   ],
+   "heirs": [
+    {
+     "name": "kubernetes-sigs/headlamp",
+     "kind": "successor",
+     "why": "Named as the successor, a replacement Kubernetes web UI.",
+     "stars": 7849,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "kubernetes/ingress-nginx",
+   "what": "Routes external HTTP traffic into Kubernetes clusters using NGINX as reverse proxy.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-03-23",
+   "stars": 19409,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:registry.k8s.io/ingress-nginx/controller"
+   ],
+   "heirs": [
+    {
+     "name": "nginx/kubernetes-ingress",
+     "kind": "same job",
+     "why": "The NGINX company's controller, with different annotations.",
+     "stars": 5133,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "nginx/nginx-gateway-fabric",
+     "kind": "same job",
+     "why": "NGINX controller for the newer Gateway API.",
+     "stars": 1220,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "traefik/traefik",
+     "kind": "same job",
+     "why": "Supports Ingress and Gateway API, and reads many nginx annotations.",
+     "stars": 66278,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "langchain-ai/local-deep-researcher",
+   "what": "Runs local LLM web research cycles and writes cited markdown reports.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-10-15",
+   "stars": 9447,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "assafelovic/gpt-researcher",
+     "kind": "same job",
+     "why": "Autonomous deep research agent writing cited reports, but not fully local.",
+     "stars": 31422,
+     "changed": "2026-12-27"
+    },
+    {
+     "name": "dzhng/deep-research",
+     "kind": "same job",
+     "why": "Iterative web research assistant, but TypeScript not Python.",
+     "stars": 20029,
+     "changed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "name": "langchain-ai/open-canvas",
+   "what": "Lets users write and edit documents and code with AI agents.",
+   "category": "Documents and notes",
+   "state": "archived",
+   "changed": "2026-02-25",
+   "stars": 5474,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "CopilotKit/open-multi-agent-canvas",
+     "kind": "same job",
+     "why": "TypeScript multi-agent chat canvas for documents and research.",
+     "stars": 566,
+     "changed": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "langchain-ai/open_deep_research",
+   "what": "Runs configurable deep research agents across many models and search tools.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-08-10",
+   "stars": 12671,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "assafelovic/gpt-researcher",
+     "kind": "same job",
+     "why": "Python autonomous deep research agent across any LLM provider.",
+     "stars": 31422,
+     "changed": "2026-12-27"
+    },
+    {
+     "name": "dzhng/deep-research",
+     "kind": "same job",
+     "why": "Iterative deep research combining search, scraping, and LLMs.",
+     "stars": 20029,
+     "changed": "2026-12-24"
+    },
+    {
+     "name": "togethercomputer/open_deep_research",
+     "kind": "same job",
+     "why": "Small Python research agent of Together AI.",
+     "stars": 383,
+     "changed": "2026-10-31"
+    }
+   ]
+  },
+  {
+   "name": "langchain-ai/opengpts",
+   "what": "Lets developers build and self-host customizable GPT-like assistants with configurable models and tools.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-06-26",
+   "stars": 6685,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "LibreChat-AI/LibreChat",
+     "kind": "same job",
+     "why": "Self-hosted chat with your own assistants and tools.",
+     "stars": 48785,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "langgenius/dify",
+     "kind": "same job",
+     "why": "Builds assistants with tools and documents in a web page.",
+     "stars": 164024,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "langchain-ai/langgraph",
+     "kind": "same job",
+     "why": "The library underneath, no ready app.",
+     "stars": 47053,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "LeDragoX/Win-Debloat-Tools",
+   "what": "Strips Windows bloatware and telemetry with automated PowerShell scripts.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-10-29",
+   "stars": 6326,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Raphire/Win11Debloat",
+     "kind": "same job",
+     "why": "Interactive PowerShell script removing apps, telemetry and ads.",
+     "stars": 67810,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "ChrisTitusTech/winutil",
+     "kind": "same job",
+     "why": "More interactive PowerShell utility for tweaks, debloat and installs.",
+     "stars": 69432,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "linkedin/oncall",
+   "what": "Schedules on-call shifts and feeds ownership data to paging systems.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-08-20",
+   "stars": 1261,
+   "lic": "BSD-2-Clause",
+   "packages": [
+    "pypi:oncall"
+   ],
+   "heirs": [
+    {
+     "name": "target/goalert",
+     "kind": "same job",
+     "why": "On-call schedules and alerts by SMS, call and app.",
+     "stars": 2922,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "lllyasviel/FramePack",
+   "what": "Generates long videos from images or text on consumer GPUs.",
+   "category": "AI and language models",
+   "state": "quiet",
+   "changed": "2025-10-16",
+   "stars": 17624,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Comfy-Org/ComfyUI",
+     "kind": "same job",
+     "why": "Runs the current video models on consumer cards.",
+     "stars": 154057,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "huggingface/diffusers",
+     "kind": "same job",
+     "why": "Python library with video models, no ready app.",
+     "stars": 35213,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "localstack/localstack",
+   "what": "Emulates AWS cloud services locally so developers can test cloud and serverless apps offline.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2026-03-23",
+   "stars": 65072,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:localstack/localstack",
+    "pypi:localstack"
+   ],
+   "heirs": [
+    {
+     "name": "getmoto/moto",
+     "kind": "same job",
+     "why": "Fakes AWS for tests, also as a server of its own.",
+     "stars": 8788,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "stackshy/cloudemu",
+     "kind": "same job",
+     "why": "Docker-based local emulator for AWS and other clouds.",
+     "stars": 434,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "LonamiWebs/Telethon",
+   "what": "Lets Python code act as a Telegram user or bot via MTProto.",
+   "category": "Messages, mail and chat",
+   "state": "archived",
+   "changed": "2026-02-21",
+   "stars": 12067,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "hydrogram/hydrogram",
+     "kind": "same job",
+     "why": "Another Telegram library for users and bots.",
+     "stars": 248,
+     "changed": "2026-10-29"
+    }
+   ],
+   "note": "Goes on at [Codeberg](https://codeberg.org/Lonami/Telethon)."
+  },
+  {
+   "name": "lost-pixel/lost-pixel",
+   "what": "Runs visual regression tests on Storybook stories and app pages.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2026-04-22",
+   "stars": 1681,
+   "lic": "MIT",
+   "packages": [
+    "npm:lost-pixel"
+   ],
+   "heirs": [
+    {
+     "name": "garris/BackstopJS",
+     "kind": "same job",
+     "why": "Compares screenshots of pages, without Storybook.",
+     "stars": 7206,
+     "changed": "2026-10-10"
+    },
+    {
+     "name": "oblador/loki",
+     "kind": "same job",
+     "why": "Visual regression testing for Storybook, same workflow and platform.",
+     "stars": 1914,
+     "changed": "2026-10-29"
+    }
+   ]
+  },
+  {
+   "name": "magenta/magenta",
+   "what": "Helps artists and musicians generate music and art with deep learning models.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-01-06",
+   "stars": 19766,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:magenta"
+   ],
+   "heirs": [
+    {
+     "name": "magenta/magenta-realtime",
+     "kind": "successor",
+     "why": "Newer work of the same team: music played live by a model.",
+     "stars": 2297,
+     "changed": "2026-12-18"
+    },
+    {
+     "name": "magenta/ddsp",
+     "kind": "same job",
+     "why": "Sound synthesis of the same team, narrower.",
+     "stars": 3419,
+     "changed": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "name": "marqo-ai/marqo",
+   "what": "Provides AI-native search and personalization for ecommerce brands.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-09-03",
+   "stars": 5020,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:marqoai/marqo"
+   ],
+   "heirs": [
+    {
+     "name": "meilisearch/meilisearch",
+     "kind": "same job",
+     "why": "Search by words and by meaning for shops and sites.",
+     "stars": 60382,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "typesense/typesense",
+     "kind": "same job",
+     "why": "Fast product search that forgives typos.",
+     "stars": 27310,
+     "changed": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "name": "material-components/material-components-web",
+   "what": "Provides customizable Material Design UI components for web developers.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-01-13",
+   "stars": 17013,
+   "lic": "MIT",
+   "packages": [
+    "npm:@material/textfield",
+    "npm:material-components-web"
+   ],
+   "heirs": [
+    {
+     "name": "material-components/material-web",
+     "kind": "successor",
+     "why": "Google's own web components, in maintenance mode.",
+     "stars": 11582,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "MatsuriDayo/NekoBoxForAndroid",
+   "what": "Routes Android app traffic through proxy protocols using sing-box.",
+   "category": "Mobile",
+   "state": "archived",
+   "changed": "2026-02-09",
+   "stars": 23808,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "2dust/v2rayNG",
+     "kind": "same job",
+     "why": "Android proxy client using Xray or v2fly cores, not the original engine.",
+     "stars": 68895,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "MetaCubeX/ClashMetaForAndroid",
+     "kind": "same job",
+     "why": "Android tunnel client with rule routing, different core and config style.",
+     "stars": 52723,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "MauricioRobayo/nextjs-google-analytics",
+   "what": "Adds Google Analytics tracking to Next.js apps via Script component.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-08-03",
+   "stars": 545,
+   "lic": "MIT",
+   "packages": [
+    "npm:nextjs-google-analytics"
+   ],
+   "heirs": [
+    {
+     "name": "vercel/next.js",
+     "kind": "same job",
+     "why": "Its own package @next/third-parties has a GoogleAnalytics component.",
+     "stars": 144200,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "maybe-finance/maybe",
+   "what": "Tracks budgets, accounts, and net worth in a self-hosted personal finance app.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-07-24",
+   "stars": 54124,
+   "lic": "AGPL-3.0",
+   "packages": [
+    "docker:ghcr.io/maybe-finance/maybe"
+   ],
+   "heirs": [
+    {
+     "name": "we-promise/sure",
+     "kind": "fork",
+     "why": "Community fork that carries on Maybe, the personal finance app.",
+     "stars": 19834,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "actualbudget/actual",
+     "kind": "same job",
+     "why": "Personal finance app that stores data locally, with budgets and accounts.",
+     "stars": 31144,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "firefly-iii/firefly-iii",
+     "kind": "same job",
+     "why": "Personal finances manager you host yourself, with budgets and accounts.",
+     "stars": 25625,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "mesop-dev/mesop",
+   "what": "Builds reactive web apps and demos in pure Python.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-09-26",
+   "stars": 6561,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:mesop"
+   ],
+   "heirs": [
+    {
+     "name": "reflex-dev/reflex",
+     "kind": "same job",
+     "why": "Reactive web apps written only in Python, with components and state.",
+     "stars": 29128,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "streamlit/streamlit",
+     "kind": "same job",
+     "why": "Apps written only in Python, with simpler scripting and less component control.",
+     "stars": 47110,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "zauberzeug/nicegui",
+     "kind": "same job",
+     "why": "Web pages in plain Python, good for tools and devices.",
+     "stars": 16434,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "meta/flipper",
+   "what": "Lets mobile developers inspect and debug apps from a desktop interface.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2026-10-26",
+   "stars": 13436,
+   "lic": "MIT",
+   "packages": [
+    "npm:flipper-plugin",
+    "npm:react-native-flipper",
+    "repo:facebook/flipper"
+   ],
+   "heirs": [
+    {
+     "name": "microsoft/vscode-react-native",
+     "kind": "same job",
+     "why": "Debugs React Native apps from VS Code.",
+     "stars": 2738,
+     "changed": "2026-12-31"
+    }
+   ],
+   "note": "React Native has its own DevTools built in."
+  },
+  {
+   "name": "meta/pyre-check",
+   "what": "Checks large Python codebases for type errors and security issues.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-06-26",
+   "stars": 7179,
+   "lic": "MIT",
+   "packages": [
+    "pypi:pyre-check",
+    "repo:facebook/pyre-check"
+   ],
+   "heirs": [
+    {
+     "name": "pyrefly-org/pyrefly",
+     "kind": "successor",
+     "why": "Named in the README as Meta's new checker written in Rust.",
+     "stars": 7313,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "microsoft/pyright",
+     "kind": "same job",
+     "why": "Static type checker for Python with an incremental workflow like Pyre's.",
+     "stars": 15795,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "python/mypy",
+     "kind": "same job",
+     "why": "The long established type checker for Python.",
+     "stars": 20799,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/autogen",
+   "what": "Builds multi-agent AI applications that work autonomously or with humans.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-11-12",
+   "stars": 62032,
+   "lic": "CC-BY-4.0",
+   "packages": [
+    "pypi:autogenstudio"
+   ],
+   "heirs": [
+    {
+     "name": "microsoft/agent-framework",
+     "kind": "successor",
+     "why": "Microsoft names it the successor with Python and .NET support for enterprises.",
+     "stars": 565,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "openai/openai-agents-python",
+     "kind": "same job",
+     "why": "Lightweight Python framework for multi agent workflows and orchestration.",
+     "stars": 31703,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "crewAIInc/crewAI",
+     "kind": "same job",
+     "why": "Python framework for orchestrating several agents.",
+     "stars": 62433,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/azuredatastudio",
+   "what": "Manages and queries SQL Server and cloud databases from a desktop app.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-02-28",
+   "stars": 7665,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "microsoft/vscode",
+     "kind": "successor",
+     "why": "Microsoft points users to VS Code with database extensions instead.",
+     "stars": 194892,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "dbeaver/dbeaver",
+     "kind": "same job",
+     "why": "Cross-platform SQL client connecting to SQL Server and cloud databases.",
+     "stars": 52865,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "beekeeper-studio/beekeeper-studio",
+     "kind": "same job",
+     "why": "Desktop SQL GUI with SQL Server support on Windows, macOS, Linux.",
+     "stars": 24024,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/botframework-sdk",
+   "what": "Builds conversational bots with text, cards, and guided interactions.",
+   "category": "Messages, mail and chat",
+   "state": "archived",
+   "changed": "2025-12-29",
+   "stars": 7806,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "microsoft/Agents",
+     "kind": "successor",
+     "why": "Official Microsoft successor, JavaScript included.",
+     "stars": 1135,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "botpress/botpress",
+     "kind": "same job",
+     "why": "TypeScript platform for building conversational agents and integrations.",
+     "stars": 15042,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/cpprestsdk",
+   "what": "Builds asynchronous HTTP clients and servers in modern C++.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-06-01",
+   "stars": 8233,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "libcpr/cpr",
+     "kind": "same job",
+     "why": "C++ HTTP client library with simple synchronous and async API.",
+     "stars": 7502,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "yhirose/cpp-httplib",
+     "kind": "same job",
+     "why": "Header-only C++ library providing both HTTP client and server.",
+     "stars": 17065,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "boostorg/beast",
+     "kind": "same job",
+     "why": "HTTP and WebSocket on Boost.Asio, at a lower level.",
+     "stars": 4845,
+     "changed": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/react-native-code-push",
+   "what": "Ships over-the-air JavaScript and image updates to React Native apps without store resubmission.",
+   "category": "Mobile",
+   "state": "archived",
+   "changed": "2025-05-20",
+   "stars": 9102,
+   "lic": "NOASSERTION",
+   "packages": [
+    "npm:react-native-code-push"
+   ],
+   "heirs": [
+    {
+     "name": "revopush/react-native-code-push",
+     "kind": "fork",
+     "why": "Fork of the CodePush SDK with a migration path from App Center.",
+     "stars": 52,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "gronxb/hot-updater",
+     "kind": "same job",
+     "why": "Self-hosted OTA updates for React Native apps.",
+     "stars": 1892,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "react-native-update/react-native-update",
+     "kind": "same job",
+     "why": "OTA hot updates for React Native, Hermes patches, rollback, staged rollout.",
+     "stars": 1984,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/TaskWeaver",
+   "what": "Builds data analytics agents that plan tasks and run Python code.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-03-23",
+   "stars": 6169,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "togethercomputer/open-data-scientist",
+     "kind": "same job",
+     "why": "Python data-analysis agent executing code and producing reports.",
+     "stars": 189,
+     "changed": "2026-10-22"
+    },
+    {
+     "name": "agentscope-ai/QwenPaw-Data",
+     "kind": "same job",
+     "why": "Enterprise data analytics agents with controlled Python execution.",
+     "stars": 446,
+     "changed": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/typescript-go",
+   "what": "Compiles TypeScript to JavaScript and type-checks it for developers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-08-31",
+   "stars": 25991,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:@typescript/native-preview"
+   ],
+   "heirs": [
+    {
+     "name": "microsoft/TypeScript",
+     "kind": "successor",
+     "why": "The Go port became TypeScript itself.",
+     "stars": 112290,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/vscode-copilot-chat",
+   "what": "Adds an AI coding assistant to VS Code that plans, edits, and runs commands.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-05-20",
+   "stars": 9917,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "microsoft/vscode",
+     "kind": "successor",
+     "why": "The extension is part of VS Code itself now.",
+     "stars": 194892,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "continuedev/continue",
+     "kind": "same job",
+     "why": "Open-source VS Code AI agent that edits and runs commands.",
+     "stars": 36760,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "microsoft/winfile",
+   "what": "Restores the classic Windows File Manager as a native desktop app.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-02-22",
+   "stars": 7063,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "files-community/Files",
+     "kind": "same job",
+     "why": "Modern file manager with tabs.",
+     "stars": 47634,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "derceg/explorerplusplus",
+     "kind": "same job",
+     "why": "Lightweight native Windows file manager, closer to classic feel.",
+     "stars": 3380,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "doublecmd/doublecmd",
+     "kind": "same job",
+     "why": "Cross-platform dual-pane file manager, not a direct replacement.",
+     "stars": 5001,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "Midnight-Lizard/Midnight-Lizard",
+   "what": "Applies custom dark, light, or colorful color schemes to all websites.",
+   "category": "Browser extensions",
+   "state": "quiet",
+   "changed": "2025-12-24",
+   "stars": 748,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "darkreader/darkreader",
+     "kind": "same job",
+     "why": "Applies dark and custom themes to all websites in browsers.",
+     "stars": 22729,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "minio/minio",
+   "what": "Stores files as S3-compatible object storage for data-intensive workloads.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-04-24",
+   "stars": 61299,
+   "lic": "AGPL-3.0",
+   "packages": [
+    "docker:minio/minio",
+    "docker:quay.io/minio/minio",
+    "npm:minio",
+    "pypi:minio"
+   ],
+   "heirs": [
+    {
+     "name": "pgsty/silo",
+     "kind": "fork",
+     "why": "MinIO carried on, with new releases.",
+     "stars": 5177,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "seaweedfs/seaweedfs",
+     "kind": "same job",
+     "why": "Go S3-compatible object store for billions of files.",
+     "stars": 36863,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "rustfs/rustfs",
+     "kind": "same job",
+     "why": "S3 storage in Rust, close to MinIO in use.",
+     "stars": 37727,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "mintlify/writer",
+   "what": "Generates AI docstrings and comments for highlighted code in editors.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-06-12",
+   "stars": 3124,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "continuedev/continue",
+     "kind": "same job",
+     "why": "Editor AI assistant that can write docstrings and comments.",
+     "stars": 36760,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "mistralai/mistral-inference",
+   "what": "Runs Mistral language models for GPU inference and text generation.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-06-16",
+   "stars": 10827,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:mistral-inference"
+   ],
+   "heirs": [
+    {
+     "name": "vllm-project/vllm",
+     "kind": "successor",
+     "why": "Named in the README, serves the Mistral models.",
+     "stars": 99950,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "huggingface/transformers",
+     "kind": "same job",
+     "why": "Runs the Mistral models in Python.",
+     "stars": 170544,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "modelscope/facechain",
+   "what": "Generates identity-preserved human portraits from one photo using deep learning.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-06-06",
+   "stars": 9483,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:facechain"
+   ],
+   "heirs": []
+  },
+  {
+   "name": "MoonshotAI/kimi-cli",
+   "what": "Runs an AI agent in the terminal to read code and execute tasks.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-09-22",
+   "stars": 11364,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:kimi-cli",
+    "pypi:kimi-code"
+   ],
+   "heirs": [
+    {
+     "name": "MoonshotAI/kimi-code",
+     "kind": "successor",
+     "why": "Same team's successor terminal agent, written in TypeScript instead of Python.",
+     "stars": 8532,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "openai/codex",
+     "kind": "same job",
+     "why": "Terminal coding agent that reads code and runs commands.",
+     "stars": 140781,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "google-gemini/gemini-cli",
+     "kind": "same job",
+     "why": "Terminal agent for shell and code tasks, from the google-gemini project.",
+     "stars": 110472,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "mosaicml/composer",
+   "what": "Trains PyTorch deep learning models across many GPUs and machines.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-04-29",
+   "stars": 5503,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:composer",
+    "pypi:mosaicml"
+   ],
+   "heirs": [
+    {
+     "name": "Lightning-AI/pytorch-lightning",
+     "kind": "same job",
+     "why": "PyTorch trainer that scales to thousands of GPUs.",
+     "stars": 31562,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "huggingface/accelerate",
+     "kind": "same job",
+     "why": "Launches PyTorch distributed training with minimal code changes.",
+     "stars": 9999,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "deepspeedai/DeepSpeed",
+     "kind": "same job",
+     "why": "Distributed training optimization library for PyTorch users.",
+     "stars": 43531,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "mozilla/DeepSpeech",
+   "what": "Converts speech to text offline in real time for developers building voice interfaces.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-06-19",
+   "stars": 26750,
+   "lic": "MPL-2.0",
+   "packages": [
+    "npm:deepspeech",
+    "pypi:deepspeech"
+   ],
+   "heirs": [
+    {
+     "name": "k2-fsa/sherpa-onnx",
+     "kind": "same job",
+     "why": "Offline C++ speech recognition for embedded devices, Android, and servers.",
+     "stars": 17050,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "alphacep/vosk-api",
+     "kind": "same job",
+     "why": "Offline speech recognition for Android, iOS, Raspberry Pi, and servers.",
+     "stars": 15343,
+     "changed": "2026-12-15"
+    },
+    {
+     "name": "openai/whisper",
+     "kind": "same job",
+     "why": "Offline speech recognition in Python, heavier and not aimed at embedded devices.",
+     "stars": 117073,
+     "changed": "2026-08-31"
+    }
+   ]
+  },
+  {
+   "name": "myreader-io/myGPTReader",
+   "what": "Summarizes web pages, files, and videos in Slack using ChatGPT.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-02-05",
+   "stars": 4389,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "n4ze3m/dialoqbase",
+   "what": "Builds custom chatbots from a personal knowledge base using language models.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-06-29",
+   "stars": 1783,
+   "lic": "MIT",
+   "packages": [
+    "docker:n4ze3m/dialoqbase"
+   ],
+   "heirs": [
+    {
+     "name": "langgenius/dify",
+     "kind": "same job",
+     "why": "Chatbot builder you host yourself, with knowledge base and LLM support.",
+     "stars": 164024,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "pingcap/autoflow",
+     "kind": "same job",
+     "why": "Conversational knowledge base chatbot using PostgreSQL family vector storage.",
+     "stars": 2991,
+     "changed": "2026-12-05"
+    },
+    {
+     "name": "infiniflow/ragflow",
+     "kind": "same job",
+     "why": "Chat over your documents, strong at reading PDFs.",
+     "stars": 97406,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "Netflix/dispatch",
+   "what": "Orchestrates security incident response across Slack, Jira, and other tools.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2025-09-03",
+   "stars": 6469,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:netflix/dispatch"
+   ],
+   "heirs": []
+  },
+  {
+   "name": "nginx/unit",
+   "what": "Runs web apps in eight languages and serves static files.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2025-10-08",
+   "stars": 5522,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:unit"
+   ],
+   "heirs": [
+    {
+     "name": "phusion/passenger",
+     "kind": "same job",
+     "why": "App server for Ruby, Python, and Node, not eight languages.",
+     "stars": 5099,
+     "changed": "2026-12-24"
+    },
+    {
+     "name": "php/frankenphp",
+     "kind": "same job",
+     "why": "Modern app server for PHP only.",
+     "stars": 11619,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "nhn/tui.chart",
+   "what": "Renders interactive statistical charts for web apps in JavaScript, React, and Vue.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-11-13",
+   "stars": 5385,
+   "lic": "MIT",
+   "packages": [
+    "npm:@toast-ui/chart",
+    "npm:@toast-ui/react-chart",
+    "npm:@toast-ui/vue-chart"
+   ],
+   "heirs": [
+    {
+     "name": "naver/billboard.js",
+     "kind": "same job",
+     "why": "Charts on top of D3 with a simple API.",
+     "stars": 6032,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "apache/echarts",
+     "kind": "same job",
+     "why": "TypeScript browser charting library covering the same statistical chart types.",
+     "stars": 68173,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "chartjs/Chart.js",
+     "kind": "same job",
+     "why": "Simple canvas charts, easy to start with.",
+     "stars": 67930,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "nhn/tui.editor",
+   "what": "Embeds a Markdown and WYSIWYG editor in web apps.",
+   "category": "Documents and notes",
+   "state": "archived",
+   "changed": "2026-11-15",
+   "stars": 17968,
+   "lic": "MIT",
+   "packages": [
+    "npm:@toast-ui/editor",
+    "npm:@toast-ui/editor-plugin-chart",
+    "npm:@toast-ui/editor-plugin-code-syntax-highlight",
+    "npm:@toast-ui/editor-plugin-color-syntax",
+    "npm:@toast-ui/editor-plugin-table-merged-cell",
+    "npm:@toast-ui/editor-plugin-uml",
+    "npm:@toast-ui/react-editor",
+    "npm:@toast-ui/vue-editor"
+   ],
+   "heirs": [
+    {
+     "name": "Milkdown/milkdown",
+     "kind": "same job",
+     "why": "TypeScript WYSIWYG Markdown editor framework for web apps.",
+     "stars": 12164,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mdx-editor/editor",
+     "kind": "same job",
+     "why": "React Markdown rich text editor component for embedding in apps.",
+     "stars": 3741,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "ueberdosis/tiptap",
+     "kind": "same job",
+     "why": "Headless rich text editor, Markdown through an extension.",
+     "stars": 39428,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "nilbuild/pennywise",
+   "what": "Opens websites or media in a small always-on-top floating window.",
+   "category": "Desktop apps",
+   "state": "quiet",
+   "changed": "2025-12-22",
+   "stars": 3877,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "nilsherzig/LLocalSearch",
+   "what": "Runs LLM agents locally to search the web and answer questions privately.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-03-24",
+   "stars": 5920,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:nilsherzig/llocalsearch"
+   ],
+   "heirs": [
+    {
+     "name": "open-webui/open-webui",
+     "kind": "same job",
+     "why": "Chat with local models that can search the web.",
+     "stars": 162576,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "ItzCrazyKns/Vane",
+     "kind": "same job",
+     "why": "Answers from the web with sources, runs on local models.",
+     "stars": 38734,
+     "changed": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "name": "nodegit/nodegit",
+   "what": "Provides Node.js bindings to libgit2 for programmatic Git operations.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-11-12",
+   "stars": 5744,
+   "lic": "MIT",
+   "packages": [
+    "npm:nodegit"
+   ],
+   "heirs": [
+    {
+     "name": "toss/es-git",
+     "kind": "same job",
+     "why": "Modern libgit2 bindings for Node, its own API.",
+     "stars": 334,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "isomorphic-git/isomorphic-git",
+     "kind": "same job",
+     "why": "Pure JavaScript Git for Node, no native bindings needed.",
+     "stars": 8418,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "steveukx/git-js",
+     "kind": "same job",
+     "why": "Calls the git program you have installed.",
+     "stars": 3863,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "nvie/gitflow",
+   "what": "Adds Git commands for Vincent Driessen's branching model release workflow.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-10-14",
+   "stars": 26735,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "gittower/git-flow-next",
+     "kind": "same job",
+     "why": "The git flow commands, written anew in Go.",
+     "stars": 499,
+     "changed": "2026-09-08"
+    }
+   ]
+  },
+  {
+   "name": "nylas/nylas-mail",
+   "what": "Offers an extensible desktop email client for power users on Electron.",
+   "category": "Messages, mail and chat",
+   "state": "archived",
+   "changed": "2026-06-25",
+   "stars": 24705,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Foundry376/Mailspring",
+     "kind": "fork",
+     "why": "Made from Nylas Mail by one of its authors.",
+     "stars": 18162,
+     "changed": "2026-12-24"
+    },
+    {
+     "name": "hkdb/aerion",
+     "kind": "same job",
+     "why": "Lightweight open-source desktop email client, different codebase and language.",
+     "stars": 1129,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "oakserver/oak",
+   "what": "Builds HTTP servers and routers with middleware across Deno, Node, Bun and Workers.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-11-02",
+   "stars": 5398,
+   "lic": "MIT",
+   "packages": [
+    "npm:@oakserver/oak"
+   ],
+   "heirs": [
+    {
+     "name": "honojs/hono",
+     "kind": "same job",
+     "why": "Web-standards HTTP framework running on Deno, Node, Bun and Workers.",
+     "stars": 33748,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "omacom/omakub",
+   "what": "Sets up a fresh Ubuntu install as a configured web development system.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-04-03",
+   "stars": 8008,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "omacom/omarchy",
+     "kind": "successor",
+     "why": "The same idea by the same maker, on Arch Linux.",
+     "stars": 49246,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "openai/gym",
+   "what": "Provides a standard API and environments for reinforcement learning research.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-03-26",
+   "stars": 37230,
+   "lic": "NOASSERTION",
+   "packages": [
+    "pypi:gym"
+   ],
+   "heirs": [
+    {
+     "name": "Farama-Foundation/Gymnasium",
+     "kind": "successor",
+     "why": "Official continuation of Gym's API and environments.",
+     "stars": 12973,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "openapi-ts/openapi-typescript",
+   "what": "Generates TypeScript types and fast fetchers from OpenAPI 3 schemas.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-11-29",
+   "stars": 8451,
+   "lic": "MIT",
+   "packages": [
+    "npm:openapi-fetch",
+    "npm:openapi-typescript"
+   ],
+   "heirs": [
+    {
+     "name": "hey-api/hey-api",
+     "kind": "same job",
+     "why": "Types and clients from OpenAPI files, many plugins.",
+     "stars": 5666,
+     "changed": "2026-11-08"
+    },
+    {
+     "name": "orval-labs/orval",
+     "kind": "same job",
+     "why": "Generates typed TypeScript clients from OpenAPI v3 or Swagger v2.",
+     "stars": 6752,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "acacode/swagger-typescript-api",
+     "kind": "same job",
+     "why": "Generates TypeScript types and fetch/axios clients from OpenAPI specs.",
+     "stars": 4128,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "openark/orchestrator",
+   "what": "Manages MySQL replication topologies and automates high availability failover.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2025-02-18",
+   "stars": 5756,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "percona/orchestrator",
+     "kind": "successor",
+     "why": "Named in the README, the fork that Percona works on.",
+     "stars": 278,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "opencode-ai/opencode",
+   "what": "Lets developers chat with an AI, edit code, and run commands in a terminal.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-09-18",
+   "stars": 13976,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "charmbracelet/crush",
+     "kind": "successor",
+     "why": "The project moved here under a new name.",
+     "stars": 29908,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "anomalyco/opencode",
+     "kind": "same job",
+     "why": "Another agent with the same name, written in TypeScript.",
+     "stars": 238122,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "parcelvoy/platform",
+   "what": "Sends data-driven emails, SMS, and push notifications through journeys and campaigns.",
+   "category": "Messages, mail and chat",
+   "state": "archived",
+   "changed": "2025-09-04",
+   "stars": 539,
+   "lic": "MIT",
+   "packages": [
+    "docker:parcelvoy/platform"
+   ],
+   "heirs": [
+    {
+     "name": "mautic/mautic",
+     "kind": "same job",
+     "why": "Marketing automation with campaigns, emails, and multi-channel journeys.",
+     "stars": 11311,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "novuhq/novu",
+     "kind": "same job",
+     "why": "Notification infrastructure for email, SMS, push across channels.",
+     "stars": 40564,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "pedronauck/docz",
+   "what": "Builds live-reloading documentation websites from MDX files for developers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-11-21",
+   "stars": 23545,
+   "lic": "MIT",
+   "packages": [
+    "npm:docz",
+    "npm:gatsby-theme-docz",
+    "repo:doczjs/docz"
+   ],
+   "heirs": [
+    {
+     "name": "meta/docusaurus",
+     "kind": "same job",
+     "why": "Documentation sites from MDX files.",
+     "stars": 67033,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "storybookjs/storybook",
+     "kind": "same job",
+     "why": "Shows components live, documentation in MDX possible.",
+     "stars": 92117,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "peripheryapp/periphery",
+   "what": "Finds unused declarations in Swift projects.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-08-12",
+   "stars": 6173,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "tiny-earth-moon/outskirts",
+     "kind": "fork",
+     "why": "Free fork of the last open version, still small.",
+     "stars": 26,
+     "changed": "2026-12-30"
+    }
+   ],
+   "note": "A commercial product now."
+  },
+  {
+   "name": "phw/peek",
+   "what": "Records screen areas as animated GIFs or silent WebM videos.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2025-09-24",
+   "stars": 10535,
+   "lic": "GPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "SeaDve/Kooha",
+     "kind": "same job",
+     "why": "Simple screen recorder for Linux, GIF and WebM.",
+     "stars": 3598,
+     "changed": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "picocss/pico",
+   "what": "Styles plain semantic HTML so it looks clean and responsive.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-10-04",
+   "stars": 16781,
+   "lic": "MIT",
+   "packages": [
+    "npm:@picocss/pico"
+   ],
+   "heirs": [
+    {
+     "name": "milligram/milligram",
+     "kind": "same job",
+     "why": "Minimal CSS framework for semantic HTML, with a classless approach.",
+     "stars": 10214,
+     "changed": "2026-09-01"
+    },
+    {
+     "name": "andybrewer/mvp",
+     "kind": "same job",
+     "why": "Classless minimalist stylesheet for plain HTML.",
+     "stars": 5127,
+     "changed": "2026-09-14"
+    },
+    {
+     "name": "xz/new.css",
+     "kind": "same job",
+     "why": "Classless CSS framework styling modern sites from bare HTML.",
+     "stars": 4044,
+     "changed": "2026-11-10"
+    }
+   ]
+  },
+  {
+   "name": "Pikaday/Pikaday",
+   "what": "Provides a lightweight dependency-free datepicker widget for web forms.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-08-11",
+   "stars": 8054,
+   "lic": "NOASSERTION",
+   "packages": [
+    "npm:pikaday"
+   ],
+   "heirs": [
+    {
+     "name": "uvarov-frontend/vanilla-calendar-pro",
+     "kind": "same job",
+     "why": "Date and time picker without a framework.",
+     "stars": 1357,
+     "changed": "2026-12-11"
+    },
+    {
+     "name": "jquery/jquery-ui",
+     "kind": "same job",
+     "why": "Datepicker widget, but requires jQuery and heavier setup.",
+     "stars": 11331,
+     "changed": "2026-09-13"
+    }
+   ]
+  },
+  {
+   "name": "plandex-ai/plandex",
+   "what": "Plans and executes large multi-file coding tasks from the terminal with review sandbox.",
+   "category": "Developer tools",
+   "state": "quiet",
+   "changed": "2025-10-03",
+   "stars": 15943,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "QwenLM/qwen-code",
+     "kind": "same job",
+     "why": "Same terminal coding job with subagents, MCP and multiple model support.",
+     "stars": 31726,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "cline/cline",
+     "kind": "same job",
+     "why": "Autonomous coding agent offering CLI and IDE plan and execute workflows.",
+     "stars": 72462,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "Aider-AI/aider",
+     "kind": "same job",
+     "why": "Edits code in the terminal and commits every change.",
+     "stars": 50657,
+     "changed": "2026-05-22"
+    }
+   ]
+  },
+  {
+   "name": "PleasePrompto/notebooklm-skill",
+   "what": "Lets Claude Code query NotebookLM notebooks for citation-backed answers.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-09-10",
+   "stars": 7808,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "teng-lin/notebooklm-py",
+     "kind": "same job",
+     "why": "Python API and agent skill for NotebookLM queries.",
+     "stars": 20698,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "claude-world/notebooklm-skill",
+     "kind": "same job",
+     "why": "Claude Code skill integrating NotebookLM research workflows.",
+     "stars": 524,
+     "changed": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "name": "pocketbase/pocketbase",
+   "what": "Self-hosted backend with database, auth, files and admin UI for developers.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-10-26",
+   "stars": 61674,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [],
+   "note": "Not stopped, only moved: [ganigeorgiev.com](https://ganigeorgiev.com/pocketbase/pocketbase)."
+  },
+  {
+   "name": "PojavLauncherTeam/PojavLauncher",
+   "what": "Launches Minecraft Java Edition on Android and iOS, including modded versions.",
+   "category": "Mobile",
+   "state": "archived",
+   "changed": "2025-09-23",
+   "stars": 9616,
+   "lic": "LGPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "AngelAuraMC/Amethyst-Android",
+     "kind": "successor",
+     "why": "Successor built on the same PojavLauncher base, Android only.",
+     "stars": 2587,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "AngelAuraMC/Amethyst-iOS",
+     "kind": "successor",
+     "why": "Same team's successor covering iPhone and iPad.",
+     "stars": 1850,
+     "changed": "2026-10-17"
+    },
+    {
+     "name": "ZalithLauncher/ZalithLauncher2",
+     "kind": "same job",
+     "why": "Another launcher for Java Edition on Android, own code.",
+     "stars": 2549,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "ponzu-cms/ponzu",
+   "what": "Builds content-managed JSON APIs with an admin dashboard and automatic HTTPS.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-11-17",
+   "stars": 5753,
+   "lic": "BSD-3-Clause",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "directus/directus",
+     "kind": "same job",
+     "why": "Headless CMS with instant APIs and admin UI, TypeScript not Go.",
+     "stars": 39734,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "strapi/strapi",
+     "kind": "same job",
+     "why": "Headless CMS with admin dashboard and JSON APIs, TypeScript stack.",
+     "stars": 73660,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "pot-app/pot-desktop",
+   "what": "Translates selected text and recognizes text in screenshots on desktop.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2026-07-04",
+   "stars": 19255,
+   "lic": "GPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "1003129155/jietuba",
+     "kind": "same job",
+     "why": "Screenshot tool with OCR and translation, Windows and macOS.",
+     "stars": 711,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "OneMoreGres/ScreenTranslator",
+     "kind": "same job",
+     "why": "Captures screen, OCRs and translates text, same desktop workflow.",
+     "stars": 1325,
+     "changed": "2026-09-02"
+    }
+   ]
+  },
+  {
+   "name": "processing/p5.js-sound",
+   "what": "Adds audio playback, effects, recording, analysis and synthesis to p5.js sketches.",
+   "category": "Audio, video and images",
+   "state": "quiet",
+   "changed": "2025-09-05",
+   "stars": 912,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "processing/p5.sound.js",
+     "kind": "successor",
+     "why": "Named in the README as the official replacement.",
+     "stars": 61,
+     "changed": "2026-12-11"
+    },
+    {
+     "name": "Tonejs/Tone.js",
+     "kind": "same job",
+     "why": "Web Audio framework for interactive music, not tied to p5.js.",
+     "stars": 15222,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "ProseMirror/prosemirror",
+   "what": "Provides a toolkit for building custom rich text editors with schemas and collaboration.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-04-01",
+   "stars": 8681,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [],
+   "note": "Not stopped, only moved: [code.haverbeke.berlin](https://code.haverbeke.berlin/prosemirror/prosemirror)."
+  },
+  {
+   "name": "pydantic/FastUI",
+   "what": "Builds web UIs from Pydantic models in Python without JavaScript.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-04-01",
+   "stars": 8903,
+   "lic": "MIT",
+   "packages": [
+    "npm:@pydantic/fastui",
+    "npm:@pydantic/fastui-bootstrap",
+    "npm:@pydantic/fastui-prebuilt",
+    "pypi:fastui"
+   ],
+   "heirs": [
+    {
+     "name": "reflex-dev/reflex",
+     "kind": "same job",
+     "why": "Whole web apps written in Python only.",
+     "stars": 29128,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "streamlit/streamlit",
+     "kind": "same job",
+     "why": "Python only UI building with scripts, not model based declarations.",
+     "stars": 47110,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "gradio-app/gradio",
+     "kind": "same job",
+     "why": "Python UI components without JS, aimed at ML demos.",
+     "stars": 44450,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "python-eel/Eel",
+   "what": "Builds simple offline HTML/JS GUI apps with Python backend access.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-06-22",
+   "stars": 6700,
+   "lic": "MIT",
+   "packages": [
+    "pypi:eel"
+   ],
+   "heirs": [
+    {
+     "name": "r0x0r/pywebview",
+     "kind": "same job",
+     "why": "A native window for HTML and JS with Python behind it.",
+     "stars": 6214,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "redpanda-data/redpanda",
+   "what": "Streams data for developers using the Kafka API without ZooKeeper or JVM.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-11-12",
+   "stars": 12657,
+   "lic": null,
+   "packages": [
+    "docker:docker.redpanda.com/redpandadata/redpanda",
+    "docker:redpandadata/redpanda"
+   ],
+   "heirs": [
+    {
+     "name": "apache/kafka",
+     "kind": "same job",
+     "why": "Same Kafka API and protocol, but brokers run on the JVM.",
+     "stars": 34575,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "apache/pulsar",
+     "kind": "same job",
+     "why": "Another streaming platform with its own clients.",
+     "stars": 15432,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "redux-offline/redux-offline",
+   "what": "Persists Redux state so apps work offline with optimistic updates.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-02-26",
+   "stars": 6124,
+   "lic": "MIT",
+   "packages": [
+    "npm:@redux-offline/redux-offline"
+   ],
+   "heirs": [
+    {
+     "name": "TanStack/query",
+     "kind": "same job",
+     "why": "Keeps server data and queues changes while offline.",
+     "stars": 50941,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "rengwuxian/MaterialEditText",
+   "what": "Provides Material Design text fields with floating labels and validation for Android.",
+   "category": "Mobile",
+   "state": "archived",
+   "changed": "2026-03-28",
+   "stars": 6063,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "material-components/material-components-android",
+     "kind": "same job",
+     "why": "Google's own text fields with floating labels, in maintenance mode.",
+     "stars": 17519,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "reorproject/reor",
+   "what": "Locally runs AI to link notes and answer questions.",
+   "category": "Documents and notes",
+   "state": "archived",
+   "changed": "2025-05-13",
+   "stars": 8519,
+   "lic": "AGPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "siyuan-note/siyuan",
+     "kind": "same job",
+     "why": "Self hosted privacy first knowledge workspace with AI agents.",
+     "stars": 47921,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "team-reflect/reflect-open",
+     "kind": "same job",
+     "why": "Local first AI Markdown notes with linking and chat.",
+     "stars": 1668,
+     "changed": "2026-12-26"
+    },
+    {
+     "name": "logseq/logseq",
+     "kind": "same job",
+     "why": "Linked local notes, AI through plugins.",
+     "stars": 46114,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "reworkd/AgentGPT",
+   "what": "Lets users create and run autonomous AI agents that pursue goals in a browser.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-04-29",
+   "stars": 36258,
+   "lic": "GPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Significant-Gravitas/AutoGPT",
+     "kind": "same job",
+     "why": "Builds and runs agents in a web page you host yourself.",
+     "stars": 188842,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "rhasspy/piper",
+   "what": "Converts text to speech locally using neural models for developers and hobbyists.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-08-26",
+   "stars": 11364,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "OHF-Voice/piper1-gpl",
+     "kind": "successor",
+     "why": "Named as the successor, the same C++ local neural speech engine.",
+     "stars": 6842,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ayutaz/piper-plus",
+     "kind": "fork",
+     "why": "A fork of Piper that adds more languages and bindings.",
+     "stars": 258,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "OHF-Voice/wyoming-piper",
+     "kind": "same job",
+     "why": "Serves the same Piper TTS engine over the Wyoming protocol.",
+     "stars": 240,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "RightNow-AI/openfang",
+   "what": "Runs scheduled autonomous AI agents that research, monitor, and report results.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-12-22",
+   "stars": 18287,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "khoj-ai/khoj",
+     "kind": "same job",
+     "why": "Schedules agents, automations, and research reports for personal use.",
+     "stars": 38577,
+     "changed": "2026-12-20"
+    },
+    {
+     "name": "MervinPraison/PraisonAI",
+     "kind": "same job",
+     "why": "Runs scheduled agent teams with spend caps, on your own server.",
+     "stars": 10657,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "ROCm/legacy-rocm-build",
+   "what": "Builds and packages AMD's ROCm GPU computing software stack for HPC and AI.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-10-14",
+   "stars": 6795,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "ROCm/TheRock",
+     "kind": "successor",
+     "why": "Named in the README as the replacement build system.",
+     "stars": 1523,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "RooCodeInc/Roo-Code",
+   "what": "Gives developers AI coding agents in their editor for code generation, refactoring, and debugging.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-05-15",
+   "stars": 24212,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Zoo-Code-Org/Zoo-Code",
+     "kind": "successor",
+     "why": "Named in the README, carries Roo Code on.",
+     "stars": 2226,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "cline/cline",
+     "kind": "same job",
+     "why": "A TypeScript VS Code agent that codes autonomously in your editor.",
+     "stars": 72462,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "continuedev/continue",
+     "kind": "same job",
+     "why": "A TypeScript open source coding agent for your IDE.",
+     "stars": 36760,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "RyotaUshio/obsidian-pdf-plus",
+   "what": "Annotates and views PDFs inside Obsidian using markdown links and highlights.",
+   "category": "Documents and notes",
+   "state": "quiet",
+   "changed": "2025-08-30",
+   "stars": 2592,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "elias-sundqvist/obsidian-annotator",
+     "kind": "same job",
+     "why": "Annotates PDFs and EPUBs in Obsidian, but without links across the vault.",
+     "stars": 1800,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "salesforce/BLIP",
+   "what": "Trains and runs vision-language models for image understanding and captioning research.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-03-03",
+   "stars": 5696,
+   "lic": "BSD-3-Clause",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "huggingface/transformers",
+     "kind": "same job",
+     "why": "Contains the BLIP models, ready to run and train.",
+     "stars": 170544,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mlfoundations/open_clip",
+     "kind": "same job",
+     "why": "A Python vision language pretraining option using CLIP style models, not BLIP.",
+     "stars": 14347,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "salesforce/LAVIS",
+   "what": "Provides pretrained models and tools for building vision-language AI applications.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-09-18",
+   "stars": 11248,
+   "lic": "BSD-3-Clause",
+   "packages": [
+    "pypi:salesforce-lavis"
+   ],
+   "heirs": [
+    {
+     "name": "huggingface/transformers",
+     "kind": "same job",
+     "why": "Offers vision language models and inference tooling in Python.",
+     "stars": 170544,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mlfoundations/open_clip",
+     "kind": "same job",
+     "why": "Covers CLIP style image text models, a narrower range than LAVIS.",
+     "stars": 14347,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "Sanster/IOPaint",
+   "what": "Removes or replaces objects in images using AI inpainting models.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2025-04-29",
+   "stars": 23266,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:iopaint"
+   ],
+   "heirs": [
+    {
+     "name": "Comfy-Org/ComfyUI",
+     "kind": "same job",
+     "why": "Uses current inpainting models in ComfyUI, with more setup needed.",
+     "stars": 154057,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "sdelements/lets-chat",
+   "what": "Runs a self-hosted chat server with rooms, file uploads, and LDAP login.",
+   "category": "Messages, mail and chat",
+   "state": "archived",
+   "changed": "2025-11-15",
+   "stars": 9779,
+   "lic": "MIT",
+   "packages": [
+    "docker:sdelements/lets-chat"
+   ],
+   "heirs": [
+    {
+     "name": "zulip/zulip",
+     "kind": "same job",
+     "why": "Team chat you host yourself, with rooms, uploads, and LDAP auth.",
+     "stars": 26585,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mattermost/mattermost",
+     "kind": "same job",
+     "why": "Team chat you host yourself, with channels, files, and LDAP or SSO.",
+     "stars": 39998,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "RocketChat/Rocket.Chat",
+     "kind": "same job",
+     "why": "Team chat you host yourself, with rooms, uploads, and LDAP.",
+     "stars": 46937,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "selectize/selectize.js",
+   "what": "Provides a jQuery-based custom select box with autocomplete, tagging, and keyboard navigation.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-04-15",
+   "stars": 12992,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:@selectize/selectize",
+    "npm:selectize.js"
+   ],
+   "heirs": [
+    {
+     "name": "orchidjs/tom-select",
+     "kind": "fork",
+     "why": "Made from Selectize, works without jQuery.",
+     "stars": 2251,
+     "changed": "2026-12-25"
+    },
+    {
+     "name": "Choices-js/Choices",
+     "kind": "same job",
+     "why": "A vanilla JavaScript select and text input plugin with tagging and autocomplete.",
+     "stars": 6817,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "select2/select2",
+     "kind": "same job",
+     "why": "The other large jQuery select box, a separate project.",
+     "stars": 25887,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "serge-chat/serge",
+   "what": "Runs local LLaMA models through llama.cpp with a dockerized web chat UI.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-11-21",
+   "stars": 5677,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:ghcr.io/serge-chat/serge"
+   ],
+   "heirs": [
+    {
+     "name": "open-webui/open-webui",
+     "kind": "same job",
+     "why": "Chat UI you host for local models, in Docker, built with Svelte.",
+     "stars": 162576,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "oobabooga/textgen",
+     "kind": "same job",
+     "why": "Web page for local models, llama.cpp included.",
+     "stars": 47777,
+     "changed": "2026-08-17"
+    }
+   ]
+  },
+  {
+   "name": "shoelace-style/shoelace",
+   "what": "Provides framework-agnostic accessible web components customizable with CSS for building user interfaces.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-05-14",
+   "stars": 13809,
+   "lic": "MIT",
+   "packages": [
+    "npm:@shoelace-style/shoelace"
+   ],
+   "heirs": [
+    {
+     "name": "shoelace-style/webawesome",
+     "kind": "successor",
+     "why": "Official successor from the same makers.",
+     "stars": 1433,
+     "changed": "2026-12-21"
+    },
+    {
+     "name": "vaadin/web-components",
+     "kind": "same job",
+     "why": "Standards based web components styled with CSS, usable in any framework.",
+     "stars": 588,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "patternfly/patternfly-elements",
+     "kind": "same job",
+     "why": "Accessible web components for any framework.",
+     "stars": 396,
+     "changed": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "name": "Shopify/draggable",
+   "what": "Adds customizable drag-and-drop behavior to web interfaces for JavaScript developers.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-12-01",
+   "stars": 18439,
+   "lic": "MIT",
+   "packages": [
+    "npm:@shopify/draggable"
+   ],
+   "heirs": [
+    {
+     "name": "atlassian/pragmatic-drag-and-drop",
+     "kind": "same job",
+     "why": "Drag and drop library that works with any tech stack.",
+     "stars": 12810,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "clauderic/dnd-kit",
+     "kind": "same job",
+     "why": "Drag and drop toolkit, mostly used with React.",
+     "stars": 18274,
+     "changed": "2026-12-21"
+    },
+    {
+     "name": "SortableJS/Sortable",
+     "kind": "same job",
+     "why": "Sortable lists with no framework needed, and very small.",
+     "stars": 31204,
+     "changed": "2026-03-24"
+    }
+   ]
+  },
+  {
+   "name": "Shopify/polaris-react-archive",
+   "what": "Provides React components implementing Shopify's Polaris design system for admin interfaces.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-09-11",
+   "stars": 6145,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [],
+   "note": "Deprecated by Shopify, no React version follows."
+  },
+  {
+   "name": "shuttle-hq/shuttle",
+   "what": "Deploys Rust backends with automatic resource provisioning and no infrastructure config files.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-01-09",
+   "stars": 6896,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "coollabsio/coolify",
+     "kind": "same job",
+     "why": "Deploys apps and databases to your own server, in any language.",
+     "stars": 68868,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "siddharthvaddem/openscreen",
+   "what": "Records screens and edits polished product demo videos with zooms and captions.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2026-10-17",
+   "stars": 40023,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "getopenscreen/openscreen",
+     "kind": "successor",
+     "why": "Named as the successor, same TypeScript demo recorder and editor.",
+     "stars": 10302,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "siglens/siglens",
+   "what": "Ingests logs, metrics and traces into one binary for cheaper observability.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-03-12",
+   "stars": 1776,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:siglens/siglens"
+   ],
+   "heirs": [
+    {
+     "name": "SigNoz/signoz",
+     "kind": "same job",
+     "why": "OpenTelemetry native logs, metrics and traces, but a different stack.",
+     "stars": 32924,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "openobserve/openobserve",
+     "kind": "same job",
+     "why": "Single platform for logs, metrics and traces, pitched on lower cost.",
+     "stars": 23567,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ClickHouse/ClickStack",
+     "kind": "same job",
+     "why": "Unified platform for logs, metrics and traces, on a different stack.",
+     "stars": 10200,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "simov/markdown-viewer",
+   "what": "Renders Markdown files in the browser with themes, highlighting, and math.",
+   "category": "Browser extensions",
+   "state": "quiet",
+   "changed": "2025-12-29",
+   "stars": 1763,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "markdown-viewer/markdown-viewer-extension",
+     "kind": "same job",
+     "why": "Browser extension rendering Markdown with diagrams, math, and highlighting.",
+     "stars": 1911,
+     "changed": "2026-12-27"
+    },
+    {
+     "name": "Cimbali/markdown-viewer",
+     "kind": "same job",
+     "why": "Firefox extension that shows Markdown files as pages.",
+     "stars": 176,
+     "changed": "2026-09-30"
+    }
+   ]
+  },
+  {
+   "name": "skmail/responsive-viewer",
+   "what": "Shows a website at several screen sizes in one browser view.",
+   "category": "Browser extensions",
+   "state": "quiet",
+   "changed": "2025-10-12",
+   "stars": 849,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "responsively-org/responsively-app",
+     "kind": "same job",
+     "why": "Browser showing multiple device viewports side by side for responsive development.",
+     "stars": 25669,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "skydive-project/skydive",
+   "what": "Collects network topology and flows for operators and developers to analyze.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-09-19",
+   "stars": 3410,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:skydive/skydive"
+   ],
+   "heirs": [
+    {
+     "name": "ntop/ntopng",
+     "kind": "same job",
+     "why": "Watches hosts and flows, but has no topology map.",
+     "stars": 8445,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "cilium/hubble",
+     "kind": "same job",
+     "why": "Shows who talks to whom, for Kubernetes networks with Cilium.",
+     "stars": 4426,
+     "changed": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "name": "slatedocs/slate",
+   "what": "Generates static API documentation websites from Markdown files for developers.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-02-01",
+   "stars": 35946,
+   "lic": null,
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Redocly/redoc",
+     "kind": "same job",
+     "why": "The same three columns, made from an OpenAPI file.",
+     "stars": 26084,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "scalar/scalar",
+     "kind": "same job",
+     "why": "API pages with a client to try calls.",
+     "stars": 16623,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "docsifyjs/docsify",
+     "kind": "same job",
+     "why": "Generates static documentation sites from Markdown for developers.",
+     "stars": 31626,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "solana-labs/solana",
+   "what": "Runs Solana blockchain validators and provides Rust tooling for decentralized apps.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2025-01-22",
+   "stars": 14971,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "anza-xyz/agave",
+     "kind": "successor",
+     "why": "Named in the README, the same Rust validator and RPC client.",
+     "stars": 2029,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "songquanpeng/message-pusher",
+   "what": "Self-hosted service sending notifications to many channels via API.",
+   "category": "Messages, mail and chat",
+   "state": "quiet",
+   "changed": "2025-11-22",
+   "stars": 3894,
+   "lic": "MIT",
+   "packages": [
+    "docker:ghcr.io/songquanpeng/message-pusher",
+    "docker:justsong/message-pusher"
+   ],
+   "heirs": [
+    {
+     "name": "binwiederhier/ntfy",
+     "kind": "same job",
+     "why": "Push server you host yourself, with an HTTP API and many clients.",
+     "stars": 36477,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "gotify/server",
+     "kind": "same job",
+     "why": "Server you host yourself, pushing messages to apps over WebSocket.",
+     "stars": 16658,
+     "changed": "2026-12-26"
+    },
+    {
+     "name": "caronc/apprise-api",
+     "kind": "same job",
+     "why": "One address for more than a hundred services.",
+     "stars": 1406,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "SPlayer-Dev/SPlayer",
+   "what": "Plays music from local libraries and media servers with synced lyrics.",
+   "category": "Audio, video and images",
+   "state": "archived",
+   "changed": "2026-06-10",
+   "stars": 7323,
+   "lic": "AGPL-3.0",
+   "packages": [
+    "docker:ghcr.io/imsyy/splayer",
+    "docker:imsyy/splayer"
+   ],
+   "heirs": [
+    {
+     "name": "SPlayer-Dev/SPlayer-Next",
+     "kind": "successor",
+     "why": "Named as the successor, the same TypeScript desktop player with lyrics.",
+     "stars": 1909,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "Psysonic/psysonic",
+     "kind": "same job",
+     "why": "TypeScript desktop player for Navidrome and Subsonic with lyrics and library.",
+     "stars": 635,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "spring-attic/spring-authorization-server",
+   "what": "Adds OAuth 2.1 and OpenID Connect authorization server features to Spring apps.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-08-26",
+   "stars": 5081,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "spring-projects/spring-security",
+     "kind": "successor",
+     "why": "The server is now part of Spring Security.",
+     "stars": 9689,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "keycloak/keycloak",
+     "kind": "same job",
+     "why": "A finished identity server that runs on its own.",
+     "stars": 38827,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "sqlpad/sqlpad",
+   "what": "Lets teams write SQL queries and visualize results across databases.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2025-08-23",
+   "stars": 5175,
+   "lic": "MIT",
+   "packages": [
+    "docker:sqlpad/sqlpad"
+   ],
+   "heirs": [
+    {
+     "name": "apache/superset",
+     "kind": "same job",
+     "why": "Web SQL editor and dashboarding across many databases.",
+     "stars": 76157,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "metabase/metabase",
+     "kind": "same job",
+     "why": "Web BI tool for querying databases and building charts.",
+     "stars": 51193,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "StackExchange/blackbox",
+   "what": "Encrypts selected repository files with GPG so secrets stay safe at rest.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-11-05",
+   "stars": 6753,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "sobolevn/git-secret",
+     "kind": "same job",
+     "why": "Bash tool storing private data in git with GPG per user.",
+     "stars": 4066,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "getsops/sops",
+     "kind": "same job",
+     "why": "Manages secrets in git with a different format and GPG support.",
+     "stars": 24198,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "steipete/Aspects",
+   "what": "Adds code before, after, or instead of existing methods per class or instance.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-11-25",
+   "stars": 8404,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "stitchesjs/stitches",
+   "what": "Writes component styles in JavaScript with variants and server-side rendering.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2025-02-10",
+   "stars": 7748,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "chakra-ui/panda",
+     "kind": "same job",
+     "why": "Styles in TypeScript with variants, built ahead of time.",
+     "stars": 6292,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "vanilla-extract-css/vanilla-extract",
+     "kind": "same job",
+     "why": "Typed CSS files with variants, nothing at run time.",
+     "stars": 10462,
+     "changed": "2026-12-24"
+    },
+    {
+     "name": "callstack/linaria",
+     "kind": "same job",
+     "why": "Zero-runtime CSS-in-JS with colocated styles for React.",
+     "stars": 12364,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "supertone-oss-archive/supertonic",
+   "what": "Runs multilingual text-to-speech locally on devices via ONNX.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-09-09",
+   "stars": 13752,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "k2-fsa/sherpa-onnx",
+     "kind": "same job",
+     "why": "Offline ONNX speech for embedded devices and phones.",
+     "stars": 17050,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "TabbyML/tabby",
+   "what": "Provides self-hosted AI code completion and chat for developers.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-06-30",
+   "stars": 33904,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:tabbyml/tabby"
+   ],
+   "heirs": [
+    {
+     "name": "TabbyML/pochi",
+     "kind": "successor",
+     "why": "Named in the README, the same team's new coding agent.",
+     "stars": 132,
+     "changed": "2026-12-11"
+    },
+    {
+     "name": "continuedev/continue",
+     "kind": "same job",
+     "why": "Open source coding agent with completion and chat, self-hostable.",
+     "stars": 36760,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "twinnydotdev/twinny",
+     "kind": "same job",
+     "why": "Self-hosted AI coding assistant with completion, chat, local models.",
+     "stars": 3733,
+     "changed": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "name": "tambo-ai/tambo",
+   "what": "Lets React developers build AI agents that render and control UI components.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-12-22",
+   "stars": 11225,
+   "lic": "MIT",
+   "packages": [
+    "npm:@tambo-ai/react",
+    "npm:tambo"
+   ],
+   "heirs": [
+    {
+     "name": "CopilotKit/CopilotKit",
+     "kind": "same job",
+     "why": "React generative UI for agents with a different API.",
+     "stars": 39477,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "a2ui-project/a2ui",
+     "kind": "same job",
+     "why": "Agents stream layout data rendered as native React components.",
+     "stars": 20631,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "taoshihan1991/goflylivechat",
+   "what": "Runs a self-hosted live chat customer support system in Go.",
+   "category": "Messages, mail and chat",
+   "state": "quiet",
+   "changed": "2025-09-04",
+   "stars": 2607,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "chatwoot/chatwoot",
+     "kind": "same job",
+     "why": "Live chat and support desk across channels, written in Ruby, not Go.",
+     "stars": 42137,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "useopendesk/opendesk",
+     "kind": "same job",
+     "why": "Go support inbox plus live chat, self-hosted for teams.",
+     "stars": 554,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "tealeg/xlsx",
+   "what": "Reads and writes XLSX spreadsheet files for Go developers.",
+   "category": "Documents and notes",
+   "state": "archived",
+   "changed": "2025-08-13",
+   "stars": 5985,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "qax-os/excelize",
+     "kind": "same job",
+     "why": "Go library for reading and writing XLSX files.",
+     "stars": 21198,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "unidoc/unioffice",
+     "kind": "same job",
+     "why": "Pure Go library also handling XLSX plus docx and pptx.",
+     "stars": 4952,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "TechEmpower/FrameworkBenchmarks",
+   "what": "Benchmarks web framework performance across many languages for developers comparing frameworks.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2026-03-24",
+   "stars": 8094,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:techempower/tfb"
+   ],
+   "heirs": [
+    {
+     "name": "the-benchmarker/web-frameworks",
+     "kind": "same job",
+     "why": "Compares web frameworks of many languages.",
+     "stars": 7104,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "tenable/terrascan",
+   "what": "Scans infrastructure as code for security and compliance violations before provisioning.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-11-20",
+   "stars": 5204,
+   "lic": "Apache-2.0",
+   "packages": [
+    "docker:tenable/terrascan"
+   ],
+   "heirs": [
+    {
+     "name": "bridgecrewio/checkov",
+     "kind": "same job",
+     "why": "Scans IaC for misconfigurations across Terraform, CloudFormation, Kubernetes.",
+     "stars": 9263,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "aquasecurity/trivy",
+     "kind": "same job",
+     "why": "Detects IaC misconfigurations plus vulnerabilities and secrets.",
+     "stars": 41521,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "open-policy-agent/conftest",
+     "kind": "same job",
+     "why": "Policy tests on config files, but requires writing Rego rules.",
+     "stars": 3330,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "Tencent/wepy",
+   "what": "Builds WeChat mini programs with Vue-like component-based JavaScript code.",
+   "category": "Mobile",
+   "state": "archived",
+   "changed": "2026-03-18",
+   "stars": 22480,
+   "lic": "NOASSERTION",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "dcloudio/uni-app",
+     "kind": "same job",
+     "why": "Framework based on Vue also targets WeChat mini programs and more platforms.",
+     "stars": 41712,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "NervJS/taro",
+     "kind": "same job",
+     "why": "Mini program framework using React or Vue, not just Vue style.",
+     "stars": 37787,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "tensorflow/rust",
+   "what": "Provides Rust bindings to run TensorFlow machine learning models.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2025-01-12",
+   "stars": 5481,
+   "lic": "Apache-2.0",
+   "packages": [
+    "crates:tensorflow"
+   ],
+   "heirs": [
+    {
+     "name": "pykeio/ort",
+     "kind": "same job",
+     "why": "Runs ONNX models, TensorFlow ones after a conversion.",
+     "stars": 2679,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "huggingface/candle",
+     "kind": "same job",
+     "why": "Machine learning in Rust itself, no TensorFlow models.",
+     "stars": 21622,
+     "changed": "2026-12-17"
+    },
+    {
+     "name": "LaurentMazare/tch-rs",
+     "kind": "same job",
+     "why": "Bindings to PyTorch instead of TensorFlow.",
+     "stars": 5542,
+     "changed": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "name": "tensorzero/tensorzero",
+   "what": "Combines LLM gateway, tracing, evals, optimization and experiments for AI engineers.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-06-11",
+   "stars": 11704,
+   "lic": "Apache-2.0",
+   "packages": [
+    "npm:tensorzero",
+    "pypi:tensorzero"
+   ],
+   "heirs": [
+    {
+     "name": "langfuse/langfuse",
+     "kind": "same job",
+     "why": "Gateway, observability, evals and prompt management in one platform.",
+     "stars": 39253,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "mlflow/mlflow",
+     "kind": "same job",
+     "why": "Debug, evaluate, monitor and optimize LLM apps in one platform.",
+     "stars": 30916,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "testing-library/testing-playground",
+   "what": "Lets developers try DOM queries and see how aria attributes affect matching.",
+   "category": "Testing and debugging",
+   "state": "quiet",
+   "changed": "2025-09-01",
+   "stars": 811,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": []
+  },
+  {
+   "name": "thedevdojo/voyager",
+   "what": "Provides an admin panel and CRUD system for Laravel applications.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-02-07",
+   "stars": 11763,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "filamentphp/filament",
+     "kind": "same job",
+     "why": "Laravel admin framework with CRUD resources.",
+     "stars": 32816,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "Laravel-Backpack/CRUD",
+     "kind": "same job",
+     "why": "Laravel admin panel with CRUD generation and the BREAD concept.",
+     "stars": 3377,
+     "changed": "2026-12-23"
+    },
+    {
+     "name": "orchidsoftware/platform",
+     "kind": "same job",
+     "why": "Laravel package for admin panels and back-office CRUD screens.",
+     "stars": 4792,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "timarney/react-app-rewired",
+   "what": "Lets developers customize create-react-app's webpack config without ejecting.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-11-19",
+   "stars": 9830,
+   "lic": "MIT",
+   "packages": [
+    "npm:react-app-rewired"
+   ],
+   "heirs": [
+    {
+     "name": "vitejs/vite",
+     "kind": "same job",
+     "why": "Create React App itself is retired, most projects move here.",
+     "stars": 85180,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "timescale/pgai",
+   "what": "Syncs vector embeddings from PostgreSQL data for RAG and semantic search.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-05-27",
+   "stars": 5783,
+   "lic": "PostgreSQL",
+   "packages": [
+    "pypi:pgai"
+   ],
+   "heirs": [
+    {
+     "name": "pgvector/pgvector",
+     "kind": "same job",
+     "why": "Stores and searches the vectors, you compute them yourself.",
+     "stars": 24161,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "transformerlab/transformerlab-app",
+   "what": "Lets AI researchers train, fine-tune, evaluate and chat with models locally or on clusters.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-12-13",
+   "stars": 5195,
+   "lic": "AGPL-3.0",
+   "packages": [
+    "pypi:transformerlab"
+   ],
+   "heirs": [
+    {
+     "name": "hiyouga/LlamaFactory",
+     "kind": "same job",
+     "why": "Trains, tests and chats with models in a web page.",
+     "stars": 76758,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "axolotl-ai-cloud/axolotl",
+     "kind": "same job",
+     "why": "Training from a config file, no web page.",
+     "stars": 12838,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "transitive-bullshit/agentic",
+   "what": "Lets developers publish and monetize MCP servers and OpenAPI tools for LLM agents.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-02-11",
+   "stars": 18070,
+   "lic": "NOASSERTION",
+   "packages": [
+    "npm:@agentic/core",
+    "npm:@agentic/platform"
+   ],
+   "heirs": [
+    {
+     "name": "mcp-use/mcp-use",
+     "kind": "same job",
+     "why": "Builds MCP servers and clients, no billing.",
+     "stars": 11120,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "punkpeye/fastmcp",
+     "kind": "same job",
+     "why": "Builds MCP servers in TypeScript, no billing.",
+     "stars": 3296,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "triggerdotdev/jsonhero-web",
+   "what": "Browses, searches, and navigates JSON files in a clean web UI.",
+   "category": "Developer tools",
+   "state": "quiet",
+   "changed": "2025-11-28",
+   "stars": 10900,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "PaulJuliusMartinez/jless",
+     "kind": "same job",
+     "why": "Folds and searches JSON in the terminal.",
+     "stars": 5545,
+     "changed": "2026-12-20"
+    },
+    {
+     "name": "AykutSarac/jsoncrack.com",
+     "kind": "same job",
+     "why": "Shows JSON as a graph in the browser.",
+     "stars": 44741,
+     "changed": "2026-12-13"
+    }
+   ]
+  },
+  {
+   "name": "TryGhost/node-sqlite3",
+   "what": "Provides asynchronous SQLite3 database bindings for Node.js applications.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-06-27",
+   "stars": 6404,
+   "lic": "BSD-3-Clause",
+   "packages": [
+    "npm:sqlite3"
+   ],
+   "heirs": [
+    {
+     "name": "WiseLibs/better-sqlite3",
+     "kind": "same job",
+     "why": "Faster and synchronous, so your calls change.",
+     "stars": 7578,
+     "changed": "2026-11-14"
+    }
+   ],
+   "note": "Node has its own `node:sqlite` module now."
+  },
+  {
+   "name": "vanna-ai/vanna",
+   "what": "Lets developers query SQL databases in natural language with permissions and streaming UI.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-02-02",
+   "stars": 23760,
+   "lic": "MIT",
+   "packages": [
+    "pypi:vanna"
+   ],
+   "heirs": [
+    {
+     "name": "Canner/WrenAI",
+     "kind": "same job",
+     "why": "Governed text to SQL with dashboards, SQL and Python for developers.",
+     "stars": 18666,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "eosphoros-ai/DB-GPT",
+     "kind": "same job",
+     "why": "Python data agents turning questions into SQL over databases.",
+     "stars": 20468,
+     "changed": "2026-12-28"
+    },
+    {
+     "name": "dataease/SQLBot",
+     "kind": "same job",
+     "why": "Text to SQL chat over your databases, self-hosted.",
+     "stars": 7383,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "vercel/hyper",
+   "what": "Runs a terminal emulator built with web technologies.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2026-11-04",
+   "stars": 44702,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "Eugeny/tabby",
+     "kind": "same job",
+     "why": "Terminal built with web technology too, for all systems.",
+     "stars": 76023,
+     "changed": "2026-12-23"
+    },
+    {
+     "name": "ghostty-org/ghostty",
+     "kind": "same job",
+     "why": "Fast native terminal for macOS and Linux.",
+     "stars": 65622,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "wezterm/wezterm",
+     "kind": "same job",
+     "why": "Native terminal for all systems, set up in Lua.",
+     "stars": 30182,
+     "changed": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "name": "versotile-org/verso",
+   "what": "Builds an experimental browser on the Servo engine to test embedding.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-10-08",
+   "stars": 5366,
+   "lic": "Apache-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "servo/servo",
+     "kind": "same job",
+     "why": "The engine itself, with a small example browser.",
+     "stars": 39301,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "vmware-tanzu/kubeapps",
+   "what": "Lets Kubernetes users browse, deploy, and manage Helm charts and operators via a web UI.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-01-13",
+   "stars": 5083,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:bitnami/kubeapps"
+   ],
+   "heirs": [
+    {
+     "name": "SAP/kubeapps",
+     "kind": "successor",
+     "why": "Named as the successor, a fork with the same Helm web UI.",
+     "stars": 32,
+     "changed": "2026-12-03"
+    },
+    {
+     "name": "komodorio/helm-dashboard",
+     "kind": "same job",
+     "why": "Shows and manages installed charts, no app catalog.",
+     "stars": 5881,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "volatilityfoundation/volatility",
+   "what": "Extracts digital artifacts from RAM images for forensic analysts.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2025-05-16",
+   "stars": 8060,
+   "lic": "GPL-2.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "volatilityfoundation/volatility3",
+     "kind": "successor",
+     "why": "Official next generation from the same foundation, rewritten in Python 3.",
+     "stars": 4735,
+     "changed": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "name": "VulcanJS/Vulcan",
+   "what": "Builds full-stack React and GraphQL web apps on Meteor.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-07-22",
+   "stars": 7875,
+   "lic": "MIT",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "meteor/meteor",
+     "kind": "same job",
+     "why": "Same Meteor platform, but you rebuild the app structure yourself.",
+     "stars": 44776,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "weaveworks/grafanalib",
+   "what": "Builds Grafana dashboards from Python scripts for version control.",
+   "category": "Servers, hosting and monitoring",
+   "state": "quiet",
+   "changed": "2025-12-08",
+   "stars": 1977,
+   "lic": "Apache-2.0",
+   "packages": [
+    "pypi:grafanalib"
+   ],
+   "heirs": [
+    {
+     "name": "grafana/grafana-foundation-sdk",
+     "kind": "same job",
+     "why": "Dashboards as code by Grafana itself, Python included.",
+     "stars": 277,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "weaviate/Verba",
+   "what": "Chat with your documents using retrieval-augmented generation over Weaviate.",
+   "category": "AI and language models",
+   "state": "archived",
+   "changed": "2026-06-08",
+   "stars": 7674,
+   "lic": "BSD-3-Clause",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "open-webui/open-webui",
+     "kind": "same job",
+     "why": "Chat UI with RAG over documents, self-hosted, many models.",
+     "stars": 162576,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "zylon-ai/private-gpt",
+     "kind": "same job",
+     "why": "Local RAG chat over your files, Python, self-hosted.",
+     "stars": 57703,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "infiniflow/ragflow",
+     "kind": "same job",
+     "why": "Chat over your documents, strong at reading PDFs.",
+     "stars": 97406,
+     "changed": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "name": "web3/web3.js",
+   "what": "Lets JavaScript and TypeScript developers call Ethereum nodes over JSON RPC.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-03-05",
+   "stars": 19873,
+   "lic": "NOASSERTION",
+   "packages": [
+    "npm:web3",
+    "repo:chainsafe/web3.js"
+   ],
+   "heirs": [
+    {
+     "name": "wevm/viem",
+     "kind": "same job",
+     "why": "Typed and small, the common choice today.",
+     "stars": 3649,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "ethers-io/ethers.js",
+     "kind": "same job",
+     "why": "The same Ethereum work in TypeScript, widely used.",
+     "stars": 8733,
+     "changed": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "name": "welldone-software/why-did-you-render",
+   "what": "Warns React developers about avoidable component re-renders.",
+   "category": "Testing and debugging",
+   "state": "archived",
+   "changed": "2026-04-15",
+   "stars": 12519,
+   "lic": "MIT",
+   "packages": [
+    "npm:@welldone-software/why-did-you-render"
+   ],
+   "heirs": [
+    {
+     "name": "aidenybai/react-scan",
+     "kind": "same job",
+     "why": "Marks components on the page that render too often.",
+     "stars": 21883,
+     "changed": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "name": "Whisky-App/Whisky",
+   "what": "Runs Windows apps and games on Apple Silicon Macs via a Wine-based graphical wrapper.",
+   "category": "Desktop apps",
+   "state": "archived",
+   "changed": "2025-05-11",
+   "stars": 15016,
+   "lic": "GPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "frankea/Whisky",
+     "kind": "fork",
+     "why": "Fork of the same app, carried on by the community.",
+     "stars": 1349,
+     "changed": "2026-12-30"
+    },
+    {
+     "name": "gauthierpiarrette/highball",
+     "kind": "same job",
+     "why": "Swift Wine wrapper for Windows games on Apple Silicon, open compatibility database.",
+     "stars": 2587,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "wsdjeg/SpaceVim",
+   "what": "Configures Vim and Neovim with modular layers for plugin management.",
+   "category": "Developer tools",
+   "state": "archived",
+   "changed": "2025-02-17",
+   "stars": 20132,
+   "lic": "GPL-3.0",
+   "packages": [],
+   "heirs": [
+    {
+     "name": "LazyVim/LazyVim",
+     "kind": "same job",
+     "why": "Ready setup for Neovim with extras to switch on.",
+     "stars": 28127,
+     "changed": "2026-12-26"
+    },
+    {
+     "name": "AstroNvim/AstroNvim",
+     "kind": "same job",
+     "why": "Ready Neovim setup with community packs.",
+     "stars": 14505,
+     "changed": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "name": "YoRyan/mailrise",
+   "what": "Turns incoming emails into Apprise push notifications for home labs.",
+   "category": "Messages, mail and chat",
+   "state": "quiet",
+   "changed": "2025-11-24",
+   "stars": 1628,
+   "lic": "MIT",
+   "packages": [
+    "docker:yoryan/mailrise"
+   ],
+   "heirs": [
+    {
+     "name": "binwiederhier/ntfy",
+     "kind": "same job",
+     "why": "Mail server built in turns incoming mail into push messages.",
+     "stars": 36477,
+     "changed": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "name": "zcash/zcash",
+   "what": "Runs a full Zcash node and wallet for private cryptocurrency payments.",
+   "category": "Servers, hosting and monitoring",
+   "state": "archived",
+   "changed": "2026-07-19",
+   "stars": 5499,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:electriccoinco/zcashd"
+   ],
+   "heirs": [
+    {
+     "name": "ZcashFoundation/zebra",
+     "kind": "successor",
+     "why": "Full node in Rust, the wallet is a separate program.",
+     "stars": 650,
+     "changed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "name": "zedeus/nitter",
+   "what": "Browses Twitter without JavaScript, ads, or tracking via self-hosted instances.",
+   "category": "Web and interface parts",
+   "state": "archived",
+   "changed": "2026-10-09",
+   "stars": 14433,
+   "lic": "AGPL-3.0",
+   "packages": [],
+   "heirs": [],
+   "note": "Archived after legal letters from X Corp. in August 2026."
+  },
+  {
+   "name": "zincsearch/zincsearch",
+   "what": "Indexes data and offers Elasticsearch-compatible APIs for lightweight full-text search.",
+   "category": "Data and databases",
+   "state": "archived",
+   "changed": "2026-09-16",
+   "stars": 17906,
+   "lic": "NOASSERTION",
+   "packages": [
+    "docker:zincsearch/zincsearch"
+   ],
+   "heirs": [
+    {
+     "name": "openobserve/openobserve",
+     "kind": "successor",
+     "why": "Named in the README for log search users, with a different focus.",
+     "stars": 23567,
+     "changed": "2026-12-31"
+    },
+    {
+     "name": "meilisearch/meilisearch",
+     "kind": "same job",
+     "why": "Lightweight search API for apps, not compatible with Elasticsearch.",
+     "stars": 60382,
+     "changed": "2026-12-29"
+    },
+    {
+     "name": "typesense/typesense",
+     "kind": "same job",
+     "why": "Fast search API that tolerates typos, easier than Elasticsearch, not API compatible.",
+     "stars": 27310,
+     "changed": "2026-12-14"
+    }
+   ]
+  }
+ ]
+}
