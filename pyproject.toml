@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heredes"
+dynamic = ["version"]
+description = "Is a project you use archived? Here is who carries on."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["archived", "abandoned", "unmaintained", "dependencies", "alternatives", "open source"]
+
+[project.urls]
+Homepage = "https://github.com/ochinimus/heredes"
+
+[project.scripts]
+heredes = "heredes:main"
+
+[tool.setuptools]
+py-modules = ["heredes"]
+
+[tool.setuptools.dynamic]
+version = { attr = "heredes.__version__" }
